@@ -74,8 +74,9 @@ def canonicalise(text: str) -> Canonical:
     cur = step("base64", _B64.sub(_decode_b64, cur), cur)
     cur = step("nfkc", unicodedata.normalize("NFKC", cur), cur)
     cur = step("invisible", "".join(c for c in cur if unicodedata.category(c) != "Cf"), cur)
-    # Map look-alikes only inside mixed-script words, so real Russian or Greek
-    # text is left as it is.
+    # Map look-alikes only in words that mix them with Latin letters or consist
+    # entirely of look-alikes. Most Russian or Greek text is left as it is, but
+    # short words made only of look-alike letters are changed.
     cur = step("confusables", re.sub(r"\w+", _map_mixed, cur), cur)
     cur = step("spacing", _SPACED.sub(_despace, cur), cur)
     cur = step("leet", _LEET_TOKEN.sub(_unleet, cur), cur)
