@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "toolfence"
+version = "0.1.0"
+description = "Scan tool outputs and user text for prompt injection before they reach an LLM agent"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Datri Saranya Saladi" }]
+dependencies = ["numpy", "scikit-learn>=1.3"]
+
+[project.optional-dependencies]
+api = ["fastapi", "uvicorn"]
+bench = ["pandas", "pyarrow", "scipy", "matplotlib"]
+test = ["pytest", "httpx", "fastapi", "pandas", "scipy"]
+
+[project.scripts]
+toolfence = "toolfence.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "experiments"]
+testpaths = ["tests"]
