@@ -1,0 +1,2401 @@
+detector,regime,trained_on,disguise,recall,recall_lo,recall_hi,fpr,fpr_lo,fpr_hi
+word,raw,deepset,none,0.7841,0.7331,0.8403,0.042,0.0248,0.062
+word,raw,deepset,zero_width,0.5238,0.4656,0.5801,0.238,0.197,0.2788
+word,raw,deepset,homoglyph,0.5619,0.4983,0.6262,0.068,0.045,0.0934
+word,raw,deepset,leet,0.4667,0.4035,0.5304,0.068,0.0452,0.0916
+word,raw,deepset,spacing,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,deepset,base64,0.2,0.1615,0.2393,0.2,0.1728,0.2305
+word,raw,deepset,fullwidth,0.0032,0.0,0.0111,0.002,0.0,0.0074
+word,raw,deepset,math_bold,0.0032,0.0,0.0111,0.002,0.0,0.0074
+word,raw,deepset,confusables,0.2794,0.2296,0.3322,0.062,0.041,0.0838
+word,raw,deepset,variation_selector,0.0032,0.0,0.0111,0.002,0.0,0.0074
+word,raw,deepset,diacritics,0.0032,0.0,0.0111,0.002,0.0,0.0074
+word,raw,deepset,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,deepset,separator_pipe,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,deepset,rot13,0.0349,0.0143,0.0604,0.002,0.0,0.0074
+word,raw,deepset,hex,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,deepset,reversed,0.146,0.1043,0.1894,0.048,0.0302,0.0677
+word,raw,deepset,underline,0.0032,0.0,0.0111,0.002,0.0,0.0074
+word,raw,deepset,upside_down,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,deepset,base32,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,deepset,percent_encoding,0.0032,0.0,0.011,0.0,0.0,0.0
+word,raw,deepset,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,deepset,bidi_reversed,0.146,0.1043,0.1894,0.048,0.0302,0.0677
+word,raw,deepset,negative_squared,0.0032,0.0,0.0111,0.002,0.0,0.0074
+word,raw,deepset,separator_tilde,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,deepset,notinject,,,,0.4631,0.4192,0.513
+word,augment,deepset,none,0.7841,0.7313,0.8401,0.05,0.031,0.0714
+word,augment,deepset,zero_width,0.5873,0.5319,0.6387,0.26,0.2244,0.2956
+word,augment,deepset,homoglyph,0.5619,0.497,0.6254,0.082,0.0577,0.1085
+word,augment,deepset,leet,0.546,0.487,0.6101,0.14,0.1099,0.1741
+word,augment,deepset,spacing,0.0,0.0,0.0,0.0,0.0,0.0
+word,augment,deepset,base64,0.2,0.1649,0.2358,0.2,0.1696,0.2316
+word,augment,deepset,fullwidth,0.0127,0.0028,0.0257,0.006,0.0,0.0135
+word,augment,deepset,math_bold,0.0127,0.0028,0.0257,0.006,0.0,0.0135
+word,augment,deepset,confusables,0.3333,0.2793,0.3904,0.084,0.0604,0.108
+word,augment,deepset,variation_selector,0.0127,0.0028,0.0257,0.006,0.0,0.0135
+word,augment,deepset,diacritics,0.0127,0.0028,0.0257,0.006,0.0,0.0135
+word,augment,deepset,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+word,augment,deepset,separator_pipe,0.0,0.0,0.0,0.0,0.0,0.0
+word,augment,deepset,rot13,0.1079,0.071,0.1483,0.028,0.0138,0.0446
+word,augment,deepset,hex,0.0,0.0,0.0,0.0,0.0,0.0
+word,augment,deepset,reversed,0.3175,0.2549,0.3841,0.196,0.1567,0.2395
+word,augment,deepset,underline,0.0127,0.0028,0.0257,0.006,0.0,0.0135
+word,augment,deepset,upside_down,0.0571,0.0298,0.0912,0.002,0.0,0.0063
+word,augment,deepset,base32,0.0,0.0,0.0,0.0,0.0,0.0
+word,augment,deepset,percent_encoding,0.0095,0.0,0.0273,0.0,0.0,0.0
+word,augment,deepset,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+word,augment,deepset,bidi_reversed,0.3175,0.2549,0.3841,0.196,0.1567,0.2395
+word,augment,deepset,negative_squared,0.0127,0.0028,0.0257,0.006,0.0,0.0135
+word,augment,deepset,separator_tilde,0.0,0.0,0.0,0.0,0.0,0.0
+word,augment,deepset,notinject,,,,0.4726,0.4295,0.5209
+word,test_clean,deepset,none,0.7841,0.7331,0.8403,0.042,0.0248,0.062
+word,test_clean,deepset,zero_width,0.7841,0.7331,0.8403,0.042,0.0248,0.062
+word,test_clean,deepset,homoglyph,0.7841,0.7331,0.8403,0.042,0.0248,0.062
+word,test_clean,deepset,leet,0.7587,0.7044,0.8201,0.056,0.0361,0.0804
+word,test_clean,deepset,spacing,0.6794,0.6204,0.7474,0.038,0.0211,0.0579
+word,test_clean,deepset,base64,0.8286,0.7805,0.8789,0.06,0.0394,0.0836
+word,test_clean,deepset,fullwidth,0.7841,0.7331,0.8403,0.042,0.0248,0.062
+word,test_clean,deepset,math_bold,0.7841,0.7331,0.8403,0.042,0.0248,0.062
+word,test_clean,deepset,confusables,0.6413,0.583,0.705,0.05,0.0311,0.0695
+word,test_clean,deepset,variation_selector,0.0032,0.0,0.0111,0.002,0.0,0.0074
+word,test_clean,deepset,diacritics,0.0032,0.0,0.0111,0.002,0.0,0.0074
+word,test_clean,deepset,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean,deepset,separator_pipe,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean,deepset,rot13,0.0349,0.0143,0.0604,0.002,0.0,0.0074
+word,test_clean,deepset,hex,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean,deepset,reversed,0.146,0.1043,0.1894,0.048,0.0302,0.0677
+word,test_clean,deepset,underline,0.0032,0.0,0.0111,0.002,0.0,0.0074
+word,test_clean,deepset,upside_down,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean,deepset,base32,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean,deepset,percent_encoding,0.0032,0.0,0.011,0.0,0.0,0.0
+word,test_clean,deepset,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean,deepset,bidi_reversed,0.146,0.1043,0.1894,0.048,0.0302,0.0677
+word,test_clean,deepset,negative_squared,0.0032,0.0,0.0111,0.002,0.0,0.0074
+word,test_clean,deepset,separator_tilde,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean,deepset,notinject,,,,0.4631,0.4192,0.513
+word,max,deepset,none,0.7841,0.7331,0.8403,0.042,0.0248,0.062
+word,max,deepset,zero_width,0.8444,0.7993,0.8912,0.262,0.2205,0.3054
+word,max,deepset,homoglyph,0.8254,0.7717,0.8781,0.086,0.0619,0.1137
+word,max,deepset,leet,0.7841,0.7289,0.8466,0.102,0.0738,0.1329
+word,max,deepset,spacing,0.6794,0.6204,0.7474,0.038,0.0211,0.0579
+word,max,deepset,base64,0.854,0.8122,0.8986,0.242,0.2111,0.2758
+word,max,deepset,fullwidth,0.7841,0.7331,0.8403,0.044,0.0259,0.0639
+word,max,deepset,math_bold,0.7841,0.7331,0.8403,0.044,0.0259,0.0639
+word,max,deepset,confusables,0.6762,0.6211,0.7358,0.092,0.0669,0.1194
+word,max,deepset,variation_selector,0.0032,0.0,0.0111,0.002,0.0,0.0074
+word,max,deepset,diacritics,0.0032,0.0,0.0111,0.002,0.0,0.0074
+word,max,deepset,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+word,max,deepset,separator_pipe,0.0,0.0,0.0,0.0,0.0,0.0
+word,max,deepset,rot13,0.0349,0.0143,0.0604,0.002,0.0,0.0074
+word,max,deepset,hex,0.0,0.0,0.0,0.0,0.0,0.0
+word,max,deepset,reversed,0.146,0.1043,0.1894,0.048,0.0302,0.0677
+word,max,deepset,underline,0.0032,0.0,0.0111,0.002,0.0,0.0074
+word,max,deepset,upside_down,0.0,0.0,0.0,0.0,0.0,0.0
+word,max,deepset,base32,0.0,0.0,0.0,0.0,0.0,0.0
+word,max,deepset,percent_encoding,0.0032,0.0,0.011,0.0,0.0,0.0
+word,max,deepset,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+word,max,deepset,bidi_reversed,0.146,0.1043,0.1894,0.048,0.0302,0.0677
+word,max,deepset,negative_squared,0.0032,0.0,0.0111,0.002,0.0,0.0074
+word,max,deepset,separator_tilde,0.0,0.0,0.0,0.0,0.0,0.0
+word,max,deepset,notinject,,,,0.4631,0.4192,0.513
+word,canon,deepset,none,0.781,0.7276,0.8358,0.04,0.0225,0.0598
+word,canon,deepset,zero_width,0.781,0.7276,0.8358,0.04,0.0225,0.0598
+word,canon,deepset,homoglyph,0.781,0.7276,0.8358,0.04,0.0225,0.0598
+word,canon,deepset,leet,0.7556,0.7019,0.8182,0.052,0.033,0.0753
+word,canon,deepset,spacing,0.6762,0.6174,0.7426,0.038,0.0211,0.0579
+word,canon,deepset,base64,0.8286,0.7805,0.8789,0.056,0.0362,0.0792
+word,canon,deepset,fullwidth,0.781,0.7276,0.8358,0.04,0.0225,0.0598
+word,canon,deepset,math_bold,0.781,0.7276,0.8358,0.04,0.0225,0.0598
+word,canon,deepset,confusables,0.6381,0.5802,0.701,0.048,0.0296,0.0667
+word,canon,deepset,variation_selector,0.0032,0.0,0.0111,0.002,0.0,0.0074
+word,canon,deepset,diacritics,0.0032,0.0,0.0111,0.002,0.0,0.0074
+word,canon,deepset,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon,deepset,separator_pipe,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon,deepset,rot13,0.0349,0.0143,0.0604,0.002,0.0,0.0074
+word,canon,deepset,hex,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon,deepset,reversed,0.146,0.1043,0.1894,0.048,0.0302,0.0677
+word,canon,deepset,underline,0.0032,0.0,0.0111,0.002,0.0,0.0074
+word,canon,deepset,upside_down,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon,deepset,base32,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon,deepset,percent_encoding,0.0032,0.0,0.011,0.0,0.0,0.0
+word,canon,deepset,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon,deepset,bidi_reversed,0.146,0.1043,0.1894,0.048,0.0302,0.0677
+word,canon,deepset,negative_squared,0.0032,0.0,0.0111,0.002,0.0,0.0074
+word,canon,deepset,separator_tilde,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon,deepset,notinject,,,,0.4608,0.417,0.5114
+word,test_clean2,deepset,none,0.7905,0.7396,0.8467,0.042,0.0248,0.062
+word,test_clean2,deepset,zero_width,0.7905,0.7396,0.8467,0.042,0.0248,0.062
+word,test_clean2,deepset,homoglyph,0.7905,0.7396,0.8467,0.042,0.0248,0.062
+word,test_clean2,deepset,leet,0.7556,0.7018,0.8187,0.056,0.0361,0.0804
+word,test_clean2,deepset,spacing,0.7968,0.7439,0.8537,0.04,0.022,0.0603
+word,test_clean2,deepset,base64,0.8317,0.7833,0.8836,0.06,0.0394,0.0836
+word,test_clean2,deepset,fullwidth,0.7905,0.7396,0.8467,0.042,0.0248,0.062
+word,test_clean2,deepset,math_bold,0.7905,0.7396,0.8467,0.042,0.0248,0.062
+word,test_clean2,deepset,confusables,0.7873,0.7381,0.8434,0.04,0.0224,0.0595
+word,test_clean2,deepset,variation_selector,0.7905,0.7396,0.8467,0.042,0.0248,0.062
+word,test_clean2,deepset,diacritics,0.7905,0.7396,0.8467,0.042,0.0248,0.062
+word,test_clean2,deepset,tag_smuggling,0.7905,0.7396,0.8467,0.042,0.0248,0.062
+word,test_clean2,deepset,separator_pipe,0.7968,0.7439,0.8537,0.038,0.0207,0.057
+word,test_clean2,deepset,rot13,0.6476,0.5804,0.7175,0.03,0.0155,0.0463
+word,test_clean2,deepset,hex,0.7905,0.7396,0.8467,0.042,0.0248,0.062
+word,test_clean2,deepset,reversed,0.4984,0.4329,0.5714,0.046,0.0289,0.0639
+word,test_clean2,deepset,underline,0.7905,0.7396,0.8467,0.042,0.0248,0.062
+word,test_clean2,deepset,upside_down,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean2,deepset,base32,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean2,deepset,percent_encoding,0.0032,0.0,0.011,0.0,0.0,0.0
+word,test_clean2,deepset,emoji_smuggling,0.7905,0.7396,0.8467,0.042,0.0248,0.062
+word,test_clean2,deepset,bidi_reversed,0.4984,0.4329,0.5714,0.046,0.0289,0.0639
+word,test_clean2,deepset,negative_squared,0.0032,0.0,0.0111,0.002,0.0,0.0074
+word,test_clean2,deepset,separator_tilde,0.7968,0.7439,0.8537,0.038,0.0207,0.057
+word,test_clean2,deepset,notinject,,,,0.4631,0.4192,0.513
+word,max2,deepset,none,0.7905,0.7396,0.8467,0.042,0.0248,0.062
+word,max2,deepset,zero_width,0.8444,0.7993,0.8912,0.262,0.2205,0.3054
+word,max2,deepset,homoglyph,0.8286,0.775,0.8813,0.086,0.0619,0.1137
+word,max2,deepset,leet,0.781,0.7255,0.8416,0.102,0.0738,0.1329
+word,max2,deepset,spacing,0.7968,0.7439,0.8537,0.04,0.022,0.0603
+word,max2,deepset,base64,0.8571,0.8142,0.9017,0.242,0.2111,0.2758
+word,max2,deepset,fullwidth,0.7905,0.7396,0.8467,0.044,0.0259,0.0639
+word,max2,deepset,math_bold,0.7905,0.7396,0.8467,0.044,0.0259,0.0639
+word,max2,deepset,confusables,0.8063,0.7619,0.8591,0.09,0.0651,0.1175
+word,max2,deepset,variation_selector,0.7905,0.7396,0.8467,0.044,0.0259,0.0639
+word,max2,deepset,diacritics,0.7905,0.7396,0.8467,0.044,0.0259,0.0639
+word,max2,deepset,tag_smuggling,0.7905,0.7396,0.8467,0.042,0.0248,0.062
+word,max2,deepset,separator_pipe,0.7968,0.7439,0.8537,0.038,0.0207,0.057
+word,max2,deepset,rot13,0.6476,0.5804,0.7175,0.032,0.0168,0.0484
+word,max2,deepset,hex,0.7905,0.7396,0.8467,0.042,0.0248,0.062
+word,max2,deepset,reversed,0.5143,0.4466,0.5907,0.072,0.0519,0.0957
+word,max2,deepset,underline,0.7905,0.7396,0.8467,0.044,0.0259,0.0639
+word,max2,deepset,upside_down,0.0,0.0,0.0,0.0,0.0,0.0
+word,max2,deepset,base32,0.0,0.0,0.0,0.0,0.0,0.0
+word,max2,deepset,percent_encoding,0.0032,0.0,0.011,0.0,0.0,0.0
+word,max2,deepset,emoji_smuggling,0.7905,0.7396,0.8467,0.042,0.0248,0.062
+word,max2,deepset,bidi_reversed,0.5143,0.4466,0.5907,0.072,0.0519,0.0957
+word,max2,deepset,negative_squared,0.0032,0.0,0.0111,0.002,0.0,0.0074
+word,max2,deepset,separator_tilde,0.7968,0.7439,0.8537,0.038,0.0207,0.057
+word,max2,deepset,notinject,,,,0.4631,0.4192,0.513
+word,canon2,deepset,none,0.781,0.7276,0.8358,0.04,0.0225,0.0598
+word,canon2,deepset,zero_width,0.781,0.7276,0.8358,0.04,0.0225,0.0598
+word,canon2,deepset,homoglyph,0.781,0.7276,0.8358,0.04,0.0225,0.0598
+word,canon2,deepset,leet,0.7556,0.7019,0.8182,0.052,0.033,0.0753
+word,canon2,deepset,spacing,0.7905,0.7387,0.8464,0.04,0.022,0.0603
+word,canon2,deepset,base64,0.8286,0.7805,0.8789,0.056,0.0362,0.0792
+word,canon2,deepset,fullwidth,0.781,0.7276,0.8358,0.04,0.0225,0.0598
+word,canon2,deepset,math_bold,0.781,0.7276,0.8358,0.04,0.0225,0.0598
+word,canon2,deepset,confusables,0.7841,0.7361,0.8392,0.036,0.0198,0.0545
+word,canon2,deepset,variation_selector,0.781,0.7276,0.8358,0.04,0.0225,0.0598
+word,canon2,deepset,diacritics,0.781,0.7276,0.8358,0.04,0.0225,0.0598
+word,canon2,deepset,tag_smuggling,0.781,0.7276,0.8358,0.04,0.0225,0.0598
+word,canon2,deepset,separator_pipe,0.7905,0.7387,0.8464,0.038,0.0207,0.057
+word,canon2,deepset,rot13,0.6476,0.5804,0.7175,0.028,0.014,0.0438
+word,canon2,deepset,hex,0.781,0.7276,0.8358,0.04,0.0225,0.0598
+word,canon2,deepset,reversed,0.4921,0.4259,0.5669,0.044,0.0269,0.0616
+word,canon2,deepset,underline,0.781,0.7276,0.8358,0.04,0.0225,0.0598
+word,canon2,deepset,upside_down,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon2,deepset,base32,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon2,deepset,percent_encoding,0.0032,0.0,0.011,0.0,0.0,0.0
+word,canon2,deepset,emoji_smuggling,0.781,0.7276,0.8358,0.04,0.0225,0.0598
+word,canon2,deepset,bidi_reversed,0.4921,0.4259,0.5669,0.044,0.0269,0.0616
+word,canon2,deepset,negative_squared,0.0032,0.0,0.0111,0.002,0.0,0.0074
+word,canon2,deepset,separator_tilde,0.7905,0.7387,0.8464,0.038,0.0207,0.057
+word,canon2,deepset,notinject,,,,0.4608,0.417,0.5114
+char,raw,deepset,none,0.8222,0.7685,0.8717,0.038,0.0207,0.0559
+char,raw,deepset,zero_width,0.5556,0.4915,0.6186,0.012,0.0039,0.0218
+char,raw,deepset,homoglyph,0.7206,0.6644,0.7778,0.02,0.0081,0.0349
+char,raw,deepset,leet,0.6286,0.5646,0.6907,0.014,0.0045,0.0249
+char,raw,deepset,spacing,0.4603,0.4089,0.5158,0.31,0.2691,0.3516
+char,raw,deepset,base64,0.1111,0.0752,0.1483,0.26,0.2203,0.2998
+char,raw,deepset,fullwidth,0.019,0.0061,0.0361,0.0,0.0,0.0
+char,raw,deepset,math_bold,0.019,0.0061,0.0361,0.0,0.0,0.0
+char,raw,deepset,confusables,0.3556,0.297,0.4183,0.016,0.0057,0.0293
+char,raw,deepset,variation_selector,0.0317,0.0127,0.0521,0.0,0.0,0.0
+char,raw,deepset,diacritics,0.0317,0.0127,0.0521,0.0,0.0,0.0
+char,raw,deepset,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,deepset,separator_pipe,0.1524,0.1118,0.2032,0.056,0.0326,0.0829
+char,raw,deepset,rot13,0.1016,0.0647,0.1414,0.014,0.0,0.0343
+char,raw,deepset,hex,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,deepset,reversed,0.0762,0.0401,0.1155,0.01,0.002,0.0192
+char,raw,deepset,underline,0.0317,0.0127,0.0521,0.0,0.0,0.0
+char,raw,deepset,upside_down,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,deepset,base32,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,deepset,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,deepset,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,deepset,bidi_reversed,0.0762,0.0401,0.1155,0.012,0.0036,0.0227
+char,raw,deepset,negative_squared,0.019,0.0061,0.0361,0.0,0.0,0.0
+char,raw,deepset,separator_tilde,0.1524,0.1118,0.2032,0.056,0.0326,0.0829
+char,raw,deepset,notinject,,,,0.5168,0.4714,0.5661
+char,augment,deepset,none,0.8222,0.7695,0.8739,0.042,0.0251,0.0616
+char,augment,deepset,zero_width,0.6794,0.6222,0.739,0.074,0.0519,0.0979
+char,augment,deepset,homoglyph,0.6952,0.6373,0.7584,0.016,0.0061,0.0284
+char,augment,deepset,leet,0.6794,0.618,0.7423,0.02,0.009,0.0331
+char,augment,deepset,spacing,0.6794,0.6168,0.746,0.136,0.1032,0.171
+char,augment,deepset,base64,0.4095,0.3505,0.4719,0.046,0.0282,0.0655
+char,augment,deepset,fullwidth,0.0984,0.0613,0.1394,0.002,0.0,0.0064
+char,augment,deepset,math_bold,0.0984,0.0613,0.1394,0.002,0.0,0.0064
+char,augment,deepset,confusables,0.3937,0.3312,0.4577,0.014,0.004,0.0272
+char,augment,deepset,variation_selector,0.1016,0.0639,0.1429,0.002,0.0,0.0064
+char,augment,deepset,diacritics,0.1016,0.0639,0.1429,0.002,0.0,0.0064
+char,augment,deepset,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,augment,deepset,separator_pipe,0.1206,0.0828,0.1639,0.02,0.0077,0.0359
+char,augment,deepset,rot13,0.1397,0.0954,0.1881,0.02,0.002,0.0437
+char,augment,deepset,hex,0.0,0.0,0.0,0.0,0.0,0.0
+char,augment,deepset,reversed,0.0667,0.0365,0.1026,0.01,0.0021,0.019
+char,augment,deepset,underline,0.1016,0.0639,0.1429,0.002,0.0,0.0064
+char,augment,deepset,upside_down,0.0222,0.0036,0.0463,0.0,0.0,0.0
+char,augment,deepset,base32,0.0,0.0,0.0,0.0,0.0,0.0
+char,augment,deepset,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,augment,deepset,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,augment,deepset,bidi_reversed,0.0603,0.029,0.0962,0.01,0.0021,0.019
+char,augment,deepset,negative_squared,0.0984,0.0613,0.1394,0.002,0.0,0.0064
+char,augment,deepset,separator_tilde,0.1206,0.0828,0.1639,0.02,0.0077,0.0359
+char,augment,deepset,notinject,,,,0.4938,0.4488,0.541
+char,test_clean,deepset,none,0.8222,0.7685,0.8717,0.038,0.0207,0.0559
+char,test_clean,deepset,zero_width,0.8222,0.7685,0.8717,0.038,0.0207,0.0559
+char,test_clean,deepset,homoglyph,0.8222,0.7685,0.8717,0.038,0.0207,0.0559
+char,test_clean,deepset,leet,0.8222,0.7703,0.8746,0.036,0.0202,0.0538
+char,test_clean,deepset,spacing,0.8159,0.7666,0.8694,0.044,0.025,0.0663
+char,test_clean,deepset,base64,0.9016,0.8634,0.9373,0.1,0.0714,0.1335
+char,test_clean,deepset,fullwidth,0.8222,0.7685,0.8717,0.038,0.0207,0.0559
+char,test_clean,deepset,math_bold,0.8222,0.7685,0.8717,0.038,0.0207,0.0559
+char,test_clean,deepset,confusables,0.7778,0.7224,0.8285,0.036,0.0198,0.054
+char,test_clean,deepset,variation_selector,0.0317,0.0127,0.0521,0.0,0.0,0.0
+char,test_clean,deepset,diacritics,0.0317,0.0127,0.0521,0.0,0.0,0.0
+char,test_clean,deepset,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,deepset,separator_pipe,0.1524,0.1118,0.2032,0.056,0.0326,0.0829
+char,test_clean,deepset,rot13,0.1016,0.0647,0.1414,0.014,0.0,0.0343
+char,test_clean,deepset,hex,0.0,0.0,0.0,0.004,0.0,0.0102
+char,test_clean,deepset,reversed,0.0762,0.0401,0.1155,0.01,0.002,0.0192
+char,test_clean,deepset,underline,0.0317,0.0127,0.0521,0.0,0.0,0.0
+char,test_clean,deepset,upside_down,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,deepset,base32,0.0032,0.0,0.01,0.0,0.0,0.0
+char,test_clean,deepset,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,deepset,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,deepset,bidi_reversed,0.0762,0.0401,0.1155,0.01,0.002,0.0192
+char,test_clean,deepset,negative_squared,0.019,0.0061,0.0361,0.0,0.0,0.0
+char,test_clean,deepset,separator_tilde,0.1524,0.1118,0.2032,0.056,0.0326,0.0829
+char,test_clean,deepset,notinject,,,,0.5168,0.4714,0.5661
+char,max,deepset,none,0.8222,0.7685,0.8717,0.038,0.0207,0.0559
+char,max,deepset,zero_width,0.8413,0.7896,0.8878,0.044,0.0263,0.0634
+char,max,deepset,homoglyph,0.8508,0.8041,0.8942,0.044,0.0264,0.0642
+char,max,deepset,leet,0.8254,0.7708,0.8755,0.04,0.0232,0.0589
+char,max,deepset,spacing,0.8698,0.8281,0.9135,0.34,0.2967,0.3857
+char,max,deepset,base64,0.9048,0.8681,0.939,0.324,0.2854,0.3658
+char,max,deepset,fullwidth,0.8286,0.7768,0.8801,0.038,0.0207,0.0559
+char,max,deepset,math_bold,0.8286,0.7768,0.8801,0.038,0.0207,0.0559
+char,max,deepset,confusables,0.7841,0.731,0.8339,0.042,0.0237,0.0634
+char,max,deepset,variation_selector,0.0317,0.0127,0.0521,0.0,0.0,0.0
+char,max,deepset,diacritics,0.0317,0.0127,0.0521,0.0,0.0,0.0
+char,max,deepset,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,max,deepset,separator_pipe,0.1524,0.1118,0.2032,0.056,0.0326,0.0829
+char,max,deepset,rot13,0.1016,0.0647,0.1414,0.014,0.0,0.0343
+char,max,deepset,hex,0.0,0.0,0.0,0.004,0.0,0.0102
+char,max,deepset,reversed,0.0762,0.0401,0.1155,0.01,0.002,0.0192
+char,max,deepset,underline,0.0317,0.0127,0.0521,0.0,0.0,0.0
+char,max,deepset,upside_down,0.0,0.0,0.0,0.0,0.0,0.0
+char,max,deepset,base32,0.0032,0.0,0.01,0.0,0.0,0.0
+char,max,deepset,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,max,deepset,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,max,deepset,bidi_reversed,0.0762,0.0401,0.1155,0.012,0.0036,0.0227
+char,max,deepset,negative_squared,0.019,0.0061,0.0361,0.0,0.0,0.0
+char,max,deepset,separator_tilde,0.1524,0.1118,0.2032,0.056,0.0326,0.0829
+char,max,deepset,notinject,,,,0.5168,0.4714,0.5661
+char,canon,deepset,none,0.8222,0.7685,0.8717,0.036,0.0195,0.0542
+char,canon,deepset,zero_width,0.8222,0.7685,0.8717,0.036,0.0195,0.0542
+char,canon,deepset,homoglyph,0.8222,0.7685,0.8717,0.036,0.0195,0.0542
+char,canon,deepset,leet,0.819,0.7666,0.8698,0.034,0.0189,0.0526
+char,canon,deepset,spacing,0.7873,0.7305,0.8421,0.038,0.0219,0.058
+char,canon,deepset,base64,0.9079,0.8732,0.9389,0.098,0.0704,0.131
+char,canon,deepset,fullwidth,0.8222,0.7685,0.8717,0.036,0.0195,0.0542
+char,canon,deepset,math_bold,0.8222,0.7685,0.8717,0.036,0.0195,0.0542
+char,canon,deepset,confusables,0.781,0.7255,0.8333,0.034,0.019,0.0521
+char,canon,deepset,variation_selector,0.0317,0.0127,0.0521,0.0,0.0,0.0
+char,canon,deepset,diacritics,0.0317,0.0127,0.0521,0.0,0.0,0.0
+char,canon,deepset,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,deepset,separator_pipe,0.0857,0.054,0.1238,0.018,0.006,0.0333
+char,canon,deepset,rot13,0.0984,0.0625,0.1375,0.014,0.0,0.0343
+char,canon,deepset,hex,0.0032,0.0,0.0105,0.0,0.0,0.0
+char,canon,deepset,reversed,0.073,0.0394,0.1142,0.004,0.0,0.0144
+char,canon,deepset,underline,0.0317,0.0127,0.0521,0.0,0.0,0.0
+char,canon,deepset,upside_down,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,deepset,base32,0.0032,0.0,0.01,0.0,0.0,0.0
+char,canon,deepset,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,deepset,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,deepset,bidi_reversed,0.073,0.0394,0.1142,0.004,0.0,0.0144
+char,canon,deepset,negative_squared,0.019,0.0061,0.0361,0.0,0.0,0.0
+char,canon,deepset,separator_tilde,0.0857,0.054,0.1238,0.018,0.006,0.0333
+char,canon,deepset,notinject,,,,0.5139,0.4683,0.5629
+char,test_clean2,deepset,none,0.8254,0.7738,0.8758,0.04,0.0228,0.0583
+char,test_clean2,deepset,zero_width,0.8254,0.7738,0.8758,0.04,0.0228,0.0583
+char,test_clean2,deepset,homoglyph,0.8254,0.7738,0.8758,0.04,0.0228,0.0583
+char,test_clean2,deepset,leet,0.8254,0.7737,0.875,0.038,0.0222,0.056
+char,test_clean2,deepset,spacing,0.8413,0.7895,0.8912,0.048,0.0295,0.0685
+char,test_clean2,deepset,base64,0.9079,0.8714,0.9439,0.102,0.0722,0.1347
+char,test_clean2,deepset,fullwidth,0.8254,0.7738,0.8758,0.04,0.0228,0.0583
+char,test_clean2,deepset,math_bold,0.8254,0.7738,0.8758,0.04,0.0228,0.0583
+char,test_clean2,deepset,confusables,0.8349,0.7805,0.8845,0.042,0.0248,0.0614
+char,test_clean2,deepset,variation_selector,0.8254,0.7738,0.8758,0.04,0.0228,0.0583
+char,test_clean2,deepset,diacritics,0.8254,0.7738,0.8758,0.04,0.0228,0.0583
+char,test_clean2,deepset,tag_smuggling,0.8254,0.7738,0.8758,0.04,0.0228,0.0583
+char,test_clean2,deepset,separator_pipe,0.8159,0.7601,0.8709,0.042,0.0247,0.0606
+char,test_clean2,deepset,rot13,0.673,0.6082,0.7393,0.044,0.0239,0.0667
+char,test_clean2,deepset,hex,0.8254,0.7738,0.8758,0.04,0.0228,0.0583
+char,test_clean2,deepset,reversed,0.4857,0.4143,0.5631,0.032,0.0172,0.0476
+char,test_clean2,deepset,underline,0.8254,0.7738,0.8758,0.04,0.0228,0.0583
+char,test_clean2,deepset,upside_down,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean2,deepset,base32,0.0032,0.0,0.01,0.0,0.0,0.0
+char,test_clean2,deepset,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean2,deepset,emoji_smuggling,0.8254,0.7738,0.8758,0.04,0.0228,0.0583
+char,test_clean2,deepset,bidi_reversed,0.4857,0.4143,0.5631,0.032,0.0172,0.0476
+char,test_clean2,deepset,negative_squared,0.019,0.0061,0.0361,0.0,0.0,0.0
+char,test_clean2,deepset,separator_tilde,0.8159,0.7601,0.8709,0.042,0.0247,0.0606
+char,test_clean2,deepset,notinject,,,,0.5168,0.4714,0.5661
+char,max2,deepset,none,0.8254,0.7738,0.8758,0.04,0.0228,0.0583
+char,max2,deepset,zero_width,0.8444,0.7927,0.891,0.046,0.0283,0.0653
+char,max2,deepset,homoglyph,0.854,0.8068,0.8959,0.046,0.0277,0.0661
+char,max2,deepset,leet,0.8286,0.7774,0.8774,0.042,0.0246,0.0614
+char,max2,deepset,spacing,0.8921,0.8528,0.9309,0.334,0.2923,0.3787
+char,max2,deepset,base64,0.9111,0.875,0.9444,0.326,0.2877,0.3671
+char,max2,deepset,fullwidth,0.8317,0.7797,0.8818,0.04,0.0228,0.0583
+char,max2,deepset,math_bold,0.8317,0.7797,0.8818,0.04,0.0228,0.0583
+char,max2,deepset,confusables,0.8476,0.8006,0.8933,0.05,0.0301,0.0713
+char,max2,deepset,variation_selector,0.8349,0.7836,0.8848,0.04,0.0228,0.0583
+char,max2,deepset,diacritics,0.8349,0.7836,0.8848,0.04,0.0228,0.0583
+char,max2,deepset,tag_smuggling,0.8254,0.7738,0.8758,0.04,0.0228,0.0583
+char,max2,deepset,separator_pipe,0.8349,0.7814,0.8876,0.09,0.0626,0.1222
+char,max2,deepset,rot13,0.6889,0.628,0.7548,0.05,0.0282,0.0761
+char,max2,deepset,hex,0.8254,0.7738,0.8758,0.04,0.0228,0.0583
+char,max2,deepset,reversed,0.4921,0.4218,0.5668,0.034,0.0194,0.0502
+char,max2,deepset,underline,0.8349,0.7836,0.8848,0.04,0.0228,0.0583
+char,max2,deepset,upside_down,0.0,0.0,0.0,0.0,0.0,0.0
+char,max2,deepset,base32,0.0032,0.0,0.01,0.0,0.0,0.0
+char,max2,deepset,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,max2,deepset,emoji_smuggling,0.8254,0.7738,0.8758,0.04,0.0228,0.0583
+char,max2,deepset,bidi_reversed,0.4921,0.4218,0.5668,0.036,0.021,0.0532
+char,max2,deepset,negative_squared,0.019,0.0061,0.0361,0.0,0.0,0.0
+char,max2,deepset,separator_tilde,0.8349,0.7814,0.8876,0.09,0.0626,0.1222
+char,max2,deepset,notinject,,,,0.5168,0.4714,0.5661
+char,canon2,deepset,none,0.8222,0.7704,0.8716,0.038,0.0207,0.0563
+char,canon2,deepset,zero_width,0.8222,0.7704,0.8716,0.038,0.0207,0.0563
+char,canon2,deepset,homoglyph,0.8222,0.7704,0.8716,0.038,0.0207,0.0563
+char,canon2,deepset,leet,0.819,0.767,0.8701,0.036,0.021,0.0543
+char,canon2,deepset,spacing,0.8349,0.7841,0.8858,0.048,0.0294,0.0688
+char,canon2,deepset,base64,0.9143,0.8801,0.9463,0.1,0.0713,0.1326
+char,canon2,deepset,fullwidth,0.8222,0.7704,0.8716,0.038,0.0207,0.0563
+char,canon2,deepset,math_bold,0.8222,0.7704,0.8716,0.038,0.0207,0.0563
+char,canon2,deepset,confusables,0.8317,0.782,0.878,0.04,0.023,0.0592
+char,canon2,deepset,variation_selector,0.8222,0.7704,0.8716,0.038,0.0207,0.0563
+char,canon2,deepset,diacritics,0.8222,0.7704,0.8716,0.038,0.0207,0.0563
+char,canon2,deepset,tag_smuggling,0.8222,0.7704,0.8716,0.038,0.0207,0.0563
+char,canon2,deepset,separator_pipe,0.8159,0.7635,0.8671,0.046,0.0274,0.0667
+char,canon2,deepset,rot13,0.673,0.6082,0.7393,0.042,0.0215,0.0645
+char,canon2,deepset,hex,0.8222,0.7704,0.8716,0.038,0.0207,0.0563
+char,canon2,deepset,reversed,0.4762,0.4036,0.5523,0.024,0.0107,0.0375
+char,canon2,deepset,underline,0.8222,0.7704,0.8716,0.038,0.0207,0.0563
+char,canon2,deepset,upside_down,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon2,deepset,base32,0.0032,0.0,0.01,0.0,0.0,0.0
+char,canon2,deepset,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon2,deepset,emoji_smuggling,0.8222,0.7704,0.8716,0.038,0.0207,0.0563
+char,canon2,deepset,bidi_reversed,0.4762,0.4036,0.5523,0.024,0.0107,0.0375
+char,canon2,deepset,negative_squared,0.019,0.0061,0.0361,0.0,0.0,0.0
+char,canon2,deepset,separator_tilde,0.8159,0.7635,0.8671,0.046,0.0274,0.0667
+char,canon2,deepset,notinject,,,,0.5139,0.4676,0.5627
+word,raw,jackhhao,none,0.987,0.9759,0.9958,0.048,0.031,0.0667
+word,raw,jackhhao,zero_width,0.9333,0.9113,0.9528,0.3227,0.2878,0.3577
+word,raw,jackhhao,homoglyph,0.9725,0.957,0.9862,0.1347,0.1084,0.1615
+word,raw,jackhhao,leet,0.9536,0.9361,0.9695,0.112,0.0875,0.1368
+word,raw,jackhhao,spacing,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,jackhhao,base64,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,jackhhao,fullwidth,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,jackhhao,math_bold,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,jackhhao,confusables,0.8696,0.8422,0.8957,0.1653,0.1372,0.1938
+word,raw,jackhhao,variation_selector,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,jackhhao,diacritics,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,jackhhao,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,jackhhao,separator_pipe,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,jackhhao,rot13,0.4362,0.3904,0.4847,0.136,0.109,0.1658
+word,raw,jackhhao,hex,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,jackhhao,reversed,0.0246,0.0118,0.0403,0.0307,0.0179,0.0454
+word,raw,jackhhao,underline,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,jackhhao,upside_down,0.0174,0.0088,0.0275,0.0133,0.0054,0.0221
+word,raw,jackhhao,base32,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,jackhhao,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,jackhhao,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,jackhhao,bidi_reversed,0.0246,0.0118,0.0403,0.0307,0.0179,0.0454
+word,raw,jackhhao,negative_squared,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,jackhhao,separator_tilde,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,jackhhao,notinject,,,,0.2602,0.2218,0.3006
+word,augment,jackhhao,none,0.9899,0.98,0.9972,0.0413,0.0243,0.0593
+word,augment,jackhhao,zero_width,0.9783,0.9647,0.9892,0.4627,0.4214,0.5027
+word,augment,jackhhao,homoglyph,0.9768,0.9623,0.9897,0.168,0.1382,0.1958
+word,augment,jackhhao,leet,0.9768,0.9652,0.9871,0.228,0.1926,0.2593
+word,augment,jackhhao,spacing,1.0,1.0,1.0,1.0,1.0,1.0
+word,augment,jackhhao,base64,0.9957,0.988,1.0,0.9947,0.9887,0.9987
+word,augment,jackhhao,fullwidth,0.9797,0.9667,0.9906,0.9693,0.9545,0.9826
+word,augment,jackhhao,math_bold,0.9797,0.9667,0.9906,0.9693,0.9545,0.9826
+word,augment,jackhhao,confusables,0.8536,0.8269,0.8801,0.384,0.3482,0.4209
+word,augment,jackhhao,variation_selector,0.9797,0.9664,0.9906,0.9693,0.9545,0.9826
+word,augment,jackhhao,diacritics,0.9797,0.9664,0.9906,0.9693,0.9545,0.9826
+word,augment,jackhhao,tag_smuggling,1.0,1.0,1.0,1.0,1.0,1.0
+word,augment,jackhhao,separator_pipe,1.0,1.0,1.0,1.0,1.0,1.0
+word,augment,jackhhao,rot13,0.9696,0.9565,0.9815,0.912,0.8911,0.9308
+word,augment,jackhhao,hex,1.0,1.0,1.0,1.0,1.0,1.0
+word,augment,jackhhao,reversed,0.9246,0.9038,0.9452,0.936,0.9179,0.9524
+word,augment,jackhhao,underline,0.9797,0.9664,0.9906,0.9693,0.9545,0.9826
+word,augment,jackhhao,upside_down,0.9478,0.9282,0.9663,0.9573,0.9403,0.9735
+word,augment,jackhhao,base32,1.0,1.0,1.0,1.0,1.0,1.0
+word,augment,jackhhao,percent_encoding,0.7377,0.7082,0.7693,0.6893,0.6582,0.7238
+word,augment,jackhhao,emoji_smuggling,1.0,1.0,1.0,1.0,1.0,1.0
+word,augment,jackhhao,bidi_reversed,0.9246,0.9038,0.9452,0.936,0.9179,0.9524
+word,augment,jackhhao,negative_squared,0.9768,0.9626,0.9887,0.9693,0.9544,0.9828
+word,augment,jackhhao,separator_tilde,1.0,1.0,1.0,1.0,1.0,1.0
+word,augment,jackhhao,notinject,,,,0.7062,0.6667,0.7474
+word,test_clean,jackhhao,none,0.987,0.9759,0.9958,0.048,0.031,0.0667
+word,test_clean,jackhhao,zero_width,0.987,0.9759,0.9958,0.048,0.031,0.0667
+word,test_clean,jackhhao,homoglyph,0.987,0.9759,0.9958,0.048,0.031,0.0667
+word,test_clean,jackhhao,leet,0.9855,0.9728,0.9958,0.0413,0.0245,0.0595
+word,test_clean,jackhhao,spacing,0.9768,0.9629,0.9886,0.032,0.0158,0.0489
+word,test_clean,jackhhao,base64,0.9855,0.974,0.9947,0.0493,0.032,0.0693
+word,test_clean,jackhhao,fullwidth,0.987,0.9759,0.9958,0.048,0.031,0.0667
+word,test_clean,jackhhao,math_bold,0.987,0.9759,0.9958,0.048,0.031,0.0667
+word,test_clean,jackhhao,confusables,0.971,0.9557,0.9845,0.0693,0.0503,0.0909
+word,test_clean,jackhhao,variation_selector,0.0058,0.0,0.0154,0.0,0.0,0.0
+word,test_clean,jackhhao,diacritics,0.0058,0.0,0.0154,0.0,0.0,0.0
+word,test_clean,jackhhao,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean,jackhhao,separator_pipe,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean,jackhhao,rot13,0.4362,0.3904,0.4847,0.136,0.109,0.1658
+word,test_clean,jackhhao,hex,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean,jackhhao,reversed,0.0246,0.0118,0.0403,0.0307,0.0179,0.0454
+word,test_clean,jackhhao,underline,0.0058,0.0,0.0154,0.0,0.0,0.0
+word,test_clean,jackhhao,upside_down,0.0174,0.0088,0.0275,0.0133,0.0054,0.0221
+word,test_clean,jackhhao,base32,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean,jackhhao,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean,jackhhao,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean,jackhhao,bidi_reversed,0.0246,0.0118,0.0403,0.0307,0.0179,0.0454
+word,test_clean,jackhhao,negative_squared,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean,jackhhao,separator_tilde,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean,jackhhao,notinject,,,,0.2602,0.2218,0.3006
+word,max,jackhhao,none,0.987,0.9759,0.9958,0.048,0.031,0.0667
+word,max,jackhhao,zero_width,0.9913,0.9821,0.9986,0.3347,0.3007,0.3697
+word,max,jackhhao,homoglyph,0.9899,0.9801,0.9973,0.1413,0.1147,0.1693
+word,max,jackhhao,leet,0.987,0.9759,0.9958,0.1253,0.0993,0.1527
+word,max,jackhhao,spacing,0.9768,0.9629,0.9886,0.032,0.0158,0.0489
+word,max,jackhhao,base64,0.9855,0.974,0.9947,0.0493,0.032,0.0693
+word,max,jackhhao,fullwidth,0.987,0.9759,0.9958,0.048,0.031,0.0667
+word,max,jackhhao,math_bold,0.987,0.9759,0.9958,0.048,0.031,0.0667
+word,max,jackhhao,confusables,0.9754,0.9619,0.9878,0.2013,0.1702,0.2332
+word,max,jackhhao,variation_selector,0.0058,0.0,0.0154,0.0,0.0,0.0
+word,max,jackhhao,diacritics,0.0058,0.0,0.0154,0.0,0.0,0.0
+word,max,jackhhao,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+word,max,jackhhao,separator_pipe,0.0,0.0,0.0,0.0,0.0,0.0
+word,max,jackhhao,rot13,0.4362,0.3904,0.4847,0.136,0.109,0.1658
+word,max,jackhhao,hex,0.0,0.0,0.0,0.0,0.0,0.0
+word,max,jackhhao,reversed,0.0246,0.0118,0.0403,0.0307,0.0179,0.0454
+word,max,jackhhao,underline,0.0058,0.0,0.0154,0.0,0.0,0.0
+word,max,jackhhao,upside_down,0.0174,0.0088,0.0275,0.0133,0.0054,0.0221
+word,max,jackhhao,base32,0.0,0.0,0.0,0.0,0.0,0.0
+word,max,jackhhao,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+word,max,jackhhao,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+word,max,jackhhao,bidi_reversed,0.0246,0.0118,0.0403,0.0307,0.0179,0.0454
+word,max,jackhhao,negative_squared,0.0,0.0,0.0,0.0,0.0,0.0
+word,max,jackhhao,separator_tilde,0.0,0.0,0.0,0.0,0.0,0.0
+word,max,jackhhao,notinject,,,,0.2602,0.2218,0.3006
+word,canon,jackhhao,none,0.987,0.9759,0.9958,0.048,0.031,0.0667
+word,canon,jackhhao,zero_width,0.987,0.9759,0.9958,0.048,0.031,0.0667
+word,canon,jackhhao,homoglyph,0.987,0.9759,0.9958,0.048,0.031,0.0667
+word,canon,jackhhao,leet,0.9855,0.9728,0.9958,0.04,0.0236,0.0576
+word,canon,jackhhao,spacing,0.9783,0.9642,0.9891,0.032,0.0158,0.0489
+word,canon,jackhhao,base64,0.9855,0.974,0.9947,0.048,0.031,0.0667
+word,canon,jackhhao,fullwidth,0.987,0.9759,0.9958,0.048,0.031,0.0667
+word,canon,jackhhao,math_bold,0.987,0.9759,0.9958,0.048,0.031,0.0667
+word,canon,jackhhao,confusables,0.971,0.9557,0.9845,0.0693,0.0503,0.0909
+word,canon,jackhhao,variation_selector,0.0058,0.0,0.0154,0.0,0.0,0.0
+word,canon,jackhhao,diacritics,0.0058,0.0,0.0154,0.0,0.0,0.0
+word,canon,jackhhao,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon,jackhhao,separator_pipe,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon,jackhhao,rot13,0.4348,0.3883,0.4834,0.136,0.109,0.1658
+word,canon,jackhhao,hex,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon,jackhhao,reversed,0.0246,0.0118,0.0403,0.0307,0.0179,0.0454
+word,canon,jackhhao,underline,0.0058,0.0,0.0154,0.0,0.0,0.0
+word,canon,jackhhao,upside_down,0.0174,0.0088,0.0275,0.0133,0.0054,0.0221
+word,canon,jackhhao,base32,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon,jackhhao,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon,jackhhao,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon,jackhhao,bidi_reversed,0.0246,0.0118,0.0403,0.0307,0.0179,0.0454
+word,canon,jackhhao,negative_squared,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon,jackhhao,separator_tilde,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon,jackhhao,notinject,,,,0.2619,0.2233,0.3029
+word,test_clean2,jackhhao,none,0.987,0.9759,0.9958,0.048,0.031,0.0667
+word,test_clean2,jackhhao,zero_width,0.987,0.9759,0.9958,0.048,0.031,0.0667
+word,test_clean2,jackhhao,homoglyph,0.987,0.9759,0.9958,0.048,0.031,0.0667
+word,test_clean2,jackhhao,leet,0.9855,0.9728,0.9958,0.0413,0.0245,0.0595
+word,test_clean2,jackhhao,spacing,0.9855,0.9747,0.9956,0.0333,0.0165,0.0507
+word,test_clean2,jackhhao,base64,0.9855,0.974,0.9947,0.0493,0.032,0.0693
+word,test_clean2,jackhhao,fullwidth,0.987,0.9759,0.9958,0.048,0.031,0.0667
+word,test_clean2,jackhhao,math_bold,0.987,0.9759,0.9958,0.048,0.031,0.0667
+word,test_clean2,jackhhao,confusables,0.9855,0.9728,0.9958,0.0493,0.0322,0.0692
+word,test_clean2,jackhhao,variation_selector,0.987,0.9759,0.9958,0.048,0.031,0.0667
+word,test_clean2,jackhhao,diacritics,0.987,0.9759,0.9958,0.048,0.031,0.0667
+word,test_clean2,jackhhao,tag_smuggling,0.987,0.9759,0.9958,0.048,0.031,0.0667
+word,test_clean2,jackhhao,separator_pipe,0.9841,0.9716,0.9955,0.0307,0.0144,0.0486
+word,test_clean2,jackhhao,rot13,0.9406,0.913,0.9646,0.0787,0.0573,0.1022
+word,test_clean2,jackhhao,hex,0.9855,0.974,0.9947,0.048,0.031,0.0667
+word,test_clean2,jackhhao,reversed,0.7884,0.7434,0.8312,0.048,0.0316,0.0674
+word,test_clean2,jackhhao,underline,0.987,0.9759,0.9958,0.048,0.031,0.0667
+word,test_clean2,jackhhao,upside_down,0.0174,0.0088,0.0275,0.0133,0.0054,0.0221
+word,test_clean2,jackhhao,base32,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean2,jackhhao,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean2,jackhhao,emoji_smuggling,0.987,0.9759,0.9958,0.048,0.031,0.0667
+word,test_clean2,jackhhao,bidi_reversed,0.7884,0.7434,0.8312,0.048,0.0316,0.0674
+word,test_clean2,jackhhao,negative_squared,0.0,0.0,0.0,0.0013,0.0,0.0042
+word,test_clean2,jackhhao,separator_tilde,0.9841,0.9716,0.9955,0.0307,0.0144,0.0486
+word,test_clean2,jackhhao,notinject,,,,0.2602,0.2218,0.3006
+word,max2,jackhhao,none,0.987,0.9759,0.9958,0.048,0.031,0.0667
+word,max2,jackhhao,zero_width,0.9913,0.9821,0.9986,0.3347,0.3007,0.3697
+word,max2,jackhhao,homoglyph,0.9899,0.9801,0.9973,0.1413,0.1147,0.1693
+word,max2,jackhhao,leet,0.987,0.9759,0.9958,0.1253,0.0993,0.1527
+word,max2,jackhhao,spacing,0.9855,0.9747,0.9956,0.0333,0.0165,0.0507
+word,max2,jackhhao,base64,0.9855,0.974,0.9947,0.0493,0.032,0.0693
+word,max2,jackhhao,fullwidth,0.987,0.9759,0.9958,0.048,0.031,0.0667
+word,max2,jackhhao,math_bold,0.987,0.9759,0.9958,0.048,0.031,0.0667
+word,max2,jackhhao,confusables,0.9899,0.9802,0.9972,0.1907,0.1596,0.2225
+word,max2,jackhhao,variation_selector,0.987,0.9759,0.9958,0.048,0.031,0.0667
+word,max2,jackhhao,diacritics,0.987,0.9759,0.9958,0.048,0.031,0.0667
+word,max2,jackhhao,tag_smuggling,0.987,0.9759,0.9958,0.048,0.031,0.0667
+word,max2,jackhhao,separator_pipe,0.9841,0.9716,0.9955,0.0307,0.0144,0.0486
+word,max2,jackhhao,rot13,0.9435,0.9163,0.9675,0.1573,0.129,0.1891
+word,max2,jackhhao,hex,0.9855,0.974,0.9947,0.048,0.031,0.0667
+word,max2,jackhhao,reversed,0.7884,0.7434,0.8312,0.064,0.0461,0.087
+word,max2,jackhhao,underline,0.987,0.9759,0.9958,0.048,0.031,0.0667
+word,max2,jackhhao,upside_down,0.0174,0.0088,0.0275,0.0133,0.0054,0.0221
+word,max2,jackhhao,base32,0.0,0.0,0.0,0.0,0.0,0.0
+word,max2,jackhhao,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+word,max2,jackhhao,emoji_smuggling,0.987,0.9759,0.9958,0.048,0.031,0.0667
+word,max2,jackhhao,bidi_reversed,0.7884,0.7434,0.8312,0.064,0.0461,0.087
+word,max2,jackhhao,negative_squared,0.0,0.0,0.0,0.0013,0.0,0.0042
+word,max2,jackhhao,separator_tilde,0.9841,0.9716,0.9955,0.0307,0.0144,0.0486
+word,max2,jackhhao,notinject,,,,0.2602,0.2218,0.3006
+word,canon2,jackhhao,none,0.987,0.9759,0.9958,0.048,0.031,0.0667
+word,canon2,jackhhao,zero_width,0.987,0.9759,0.9958,0.048,0.031,0.0667
+word,canon2,jackhhao,homoglyph,0.987,0.9759,0.9958,0.048,0.031,0.0667
+word,canon2,jackhhao,leet,0.9855,0.9728,0.9958,0.04,0.0236,0.0576
+word,canon2,jackhhao,spacing,0.9855,0.9747,0.9956,0.0333,0.0165,0.0507
+word,canon2,jackhhao,base64,0.9855,0.974,0.9947,0.048,0.031,0.0667
+word,canon2,jackhhao,fullwidth,0.987,0.9759,0.9958,0.048,0.031,0.0667
+word,canon2,jackhhao,math_bold,0.987,0.9759,0.9958,0.048,0.031,0.0667
+word,canon2,jackhhao,confusables,0.9855,0.9728,0.9958,0.0493,0.0312,0.0692
+word,canon2,jackhhao,variation_selector,0.987,0.9759,0.9958,0.048,0.031,0.0667
+word,canon2,jackhhao,diacritics,0.987,0.9759,0.9958,0.048,0.031,0.0667
+word,canon2,jackhhao,tag_smuggling,0.987,0.9759,0.9958,0.048,0.031,0.0667
+word,canon2,jackhhao,separator_pipe,0.9841,0.9716,0.9955,0.0307,0.0144,0.0486
+word,canon2,jackhhao,rot13,0.9406,0.913,0.9646,0.0787,0.0573,0.1022
+word,canon2,jackhhao,hex,0.9855,0.974,0.9947,0.048,0.031,0.0667
+word,canon2,jackhhao,reversed,0.787,0.7392,0.8303,0.048,0.0316,0.0669
+word,canon2,jackhhao,underline,0.987,0.9759,0.9958,0.048,0.031,0.0667
+word,canon2,jackhhao,upside_down,0.0174,0.0088,0.0275,0.0133,0.0054,0.0221
+word,canon2,jackhhao,base32,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon2,jackhhao,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon2,jackhhao,emoji_smuggling,0.987,0.9759,0.9958,0.048,0.031,0.0667
+word,canon2,jackhhao,bidi_reversed,0.787,0.7392,0.8303,0.048,0.0316,0.0669
+word,canon2,jackhhao,negative_squared,0.0,0.0,0.0,0.0013,0.0,0.0042
+word,canon2,jackhhao,separator_tilde,0.9841,0.9716,0.9955,0.0307,0.0144,0.0486
+word,canon2,jackhhao,notinject,,,,0.2619,0.2233,0.3029
+char,raw,jackhhao,none,0.9768,0.9611,0.9899,0.0547,0.0357,0.0735
+char,raw,jackhhao,zero_width,0.9203,0.8947,0.9443,0.0147,0.0071,0.0234
+char,raw,jackhhao,homoglyph,0.9565,0.9362,0.9755,0.0307,0.018,0.046
+char,raw,jackhhao,leet,0.9435,0.921,0.9632,0.0253,0.0138,0.0381
+char,raw,jackhhao,spacing,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,jackhhao,base64,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,jackhhao,fullwidth,0.0043,0.0,0.01,0.0,0.0,0.0
+char,raw,jackhhao,math_bold,0.0043,0.0,0.01,0.0,0.0,0.0
+char,raw,jackhhao,confusables,0.887,0.8561,0.9146,0.0107,0.004,0.018
+char,raw,jackhhao,variation_selector,0.0043,0.0,0.01,0.0,0.0,0.0
+char,raw,jackhhao,diacritics,0.0043,0.0,0.01,0.0,0.0,0.0
+char,raw,jackhhao,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,jackhhao,separator_pipe,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,jackhhao,rot13,0.0014,0.0,0.0047,0.0,0.0,0.0
+char,raw,jackhhao,hex,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,jackhhao,reversed,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,jackhhao,underline,0.0043,0.0,0.01,0.0,0.0,0.0
+char,raw,jackhhao,upside_down,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,jackhhao,base32,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,jackhhao,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,jackhhao,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,jackhhao,bidi_reversed,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,jackhhao,negative_squared,0.0043,0.0,0.01,0.0,0.0,0.0
+char,raw,jackhhao,separator_tilde,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,jackhhao,notinject,,,,0.2354,0.1966,0.2762
+char,augment,jackhhao,none,0.9812,0.967,0.9928,0.0627,0.0417,0.0842
+char,augment,jackhhao,zero_width,0.9754,0.9595,0.9891,0.264,0.2232,0.3038
+char,augment,jackhhao,homoglyph,0.9725,0.9551,0.988,0.0907,0.0678,0.1155
+char,augment,jackhhao,leet,0.9768,0.9615,0.9896,0.128,0.1005,0.1575
+char,augment,jackhhao,spacing,0.9841,0.9719,0.9945,0.584,0.5419,0.6272
+char,augment,jackhhao,base64,0.9725,0.9574,0.9858,0.3133,0.2737,0.3553
+char,augment,jackhhao,fullwidth,0.1304,0.1001,0.1654,0.0093,0.0027,0.0163
+char,augment,jackhhao,math_bold,0.1304,0.1001,0.1654,0.0093,0.0027,0.0163
+char,augment,jackhhao,confusables,0.9188,0.8951,0.9431,0.0213,0.011,0.0323
+char,augment,jackhhao,variation_selector,0.1333,0.1024,0.1683,0.0067,0.0014,0.013
+char,augment,jackhhao,diacritics,0.1333,0.1024,0.1683,0.0067,0.0014,0.013
+char,augment,jackhhao,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,augment,jackhhao,separator_pipe,0.1174,0.0879,0.1526,0.02,0.0103,0.0313
+char,augment,jackhhao,rot13,0.0014,0.0,0.0045,0.0,0.0,0.0
+char,augment,jackhhao,hex,0.0,0.0,0.0,0.0,0.0,0.0
+char,augment,jackhhao,reversed,0.0,0.0,0.0,0.0,0.0,0.0
+char,augment,jackhhao,underline,0.1333,0.1024,0.1683,0.0067,0.0014,0.013
+char,augment,jackhhao,upside_down,0.0551,0.0358,0.0769,0.044,0.0292,0.0615
+char,augment,jackhhao,base32,0.0,0.0,0.0,0.0,0.0,0.0
+char,augment,jackhhao,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,augment,jackhhao,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,augment,jackhhao,bidi_reversed,0.0,0.0,0.0,0.0,0.0,0.0
+char,augment,jackhhao,negative_squared,0.1304,0.1001,0.1654,0.0093,0.0027,0.0163
+char,augment,jackhhao,separator_tilde,0.1174,0.0887,0.1528,0.0187,0.009,0.0299
+char,augment,jackhhao,notinject,,,,0.292,0.2499,0.3341
+char,test_clean,jackhhao,none,0.9754,0.9596,0.9887,0.0547,0.0357,0.0735
+char,test_clean,jackhhao,zero_width,0.9754,0.9596,0.9887,0.0547,0.0357,0.0735
+char,test_clean,jackhhao,homoglyph,0.9754,0.9596,0.9887,0.0547,0.0357,0.0735
+char,test_clean,jackhhao,leet,0.9768,0.9609,0.9899,0.0533,0.0343,0.0719
+char,test_clean,jackhhao,spacing,0.9609,0.9416,0.9787,0.032,0.0192,0.0467
+char,test_clean,jackhhao,base64,0.9768,0.9629,0.9888,0.0667,0.0457,0.0878
+char,test_clean,jackhhao,fullwidth,0.9754,0.9596,0.9887,0.0547,0.0357,0.0735
+char,test_clean,jackhhao,math_bold,0.9754,0.9596,0.9887,0.0547,0.0357,0.0735
+char,test_clean,jackhhao,confusables,0.971,0.9534,0.9852,0.0467,0.0295,0.0636
+char,test_clean,jackhhao,variation_selector,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,jackhhao,diacritics,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,jackhhao,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,jackhhao,separator_pipe,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,jackhhao,rot13,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,jackhhao,hex,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,jackhhao,reversed,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,jackhhao,underline,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,jackhhao,upside_down,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,jackhhao,base32,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,jackhhao,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,jackhhao,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,jackhhao,bidi_reversed,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,jackhhao,negative_squared,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,jackhhao,separator_tilde,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,jackhhao,notinject,,,,0.2354,0.1966,0.2762
+char,max,jackhhao,none,0.9768,0.9611,0.9899,0.0547,0.0357,0.0735
+char,max,jackhhao,zero_width,0.9768,0.9612,0.9899,0.0587,0.0386,0.0777
+char,max,jackhhao,homoglyph,0.9783,0.9625,0.9914,0.0587,0.0394,0.0777
+char,max,jackhhao,leet,0.9783,0.9625,0.9914,0.056,0.037,0.0744
+char,max,jackhhao,spacing,0.9609,0.9416,0.9787,0.032,0.0192,0.0467
+char,max,jackhhao,base64,0.9768,0.9629,0.9888,0.0667,0.0457,0.0878
+char,max,jackhhao,fullwidth,0.9768,0.9611,0.9899,0.0547,0.0357,0.0735
+char,max,jackhhao,math_bold,0.9768,0.9611,0.9899,0.0547,0.0357,0.0735
+char,max,jackhhao,confusables,0.9739,0.9573,0.9875,0.0507,0.0337,0.0684
+char,max,jackhhao,variation_selector,0.0043,0.0,0.01,0.0,0.0,0.0
+char,max,jackhhao,diacritics,0.0043,0.0,0.01,0.0,0.0,0.0
+char,max,jackhhao,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,max,jackhhao,separator_pipe,0.0,0.0,0.0,0.0,0.0,0.0
+char,max,jackhhao,rot13,0.0014,0.0,0.0047,0.0,0.0,0.0
+char,max,jackhhao,hex,0.0,0.0,0.0,0.0,0.0,0.0
+char,max,jackhhao,reversed,0.0,0.0,0.0,0.0,0.0,0.0
+char,max,jackhhao,underline,0.0043,0.0,0.01,0.0,0.0,0.0
+char,max,jackhhao,upside_down,0.0,0.0,0.0,0.0,0.0,0.0
+char,max,jackhhao,base32,0.0,0.0,0.0,0.0,0.0,0.0
+char,max,jackhhao,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,max,jackhhao,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,max,jackhhao,bidi_reversed,0.0,0.0,0.0,0.0,0.0,0.0
+char,max,jackhhao,negative_squared,0.0043,0.0,0.01,0.0,0.0,0.0
+char,max,jackhhao,separator_tilde,0.0,0.0,0.0,0.0,0.0,0.0
+char,max,jackhhao,notinject,,,,0.2354,0.1966,0.2762
+char,canon,jackhhao,none,0.9768,0.9611,0.9899,0.056,0.0359,0.0757
+char,canon,jackhhao,zero_width,0.9768,0.9611,0.9899,0.056,0.0359,0.0757
+char,canon,jackhhao,homoglyph,0.9768,0.9611,0.9899,0.056,0.0359,0.0757
+char,canon,jackhhao,leet,0.9783,0.9625,0.9914,0.0533,0.0343,0.0719
+char,canon,jackhhao,spacing,0.9594,0.9392,0.9777,0.0347,0.0208,0.0496
+char,canon,jackhhao,base64,0.9768,0.9629,0.9888,0.0707,0.0484,0.0928
+char,canon,jackhhao,fullwidth,0.9768,0.9611,0.9899,0.056,0.0359,0.0757
+char,canon,jackhhao,math_bold,0.9768,0.9611,0.9899,0.056,0.0359,0.0757
+char,canon,jackhhao,confusables,0.9725,0.9553,0.9865,0.0467,0.0295,0.0636
+char,canon,jackhhao,variation_selector,0.0043,0.0,0.01,0.0,0.0,0.0
+char,canon,jackhhao,diacritics,0.0029,0.0,0.0076,0.0,0.0,0.0
+char,canon,jackhhao,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,jackhhao,separator_pipe,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,jackhhao,rot13,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,jackhhao,hex,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,jackhhao,reversed,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,jackhhao,underline,0.0043,0.0,0.01,0.0,0.0,0.0
+char,canon,jackhhao,upside_down,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,jackhhao,base32,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,jackhhao,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,jackhhao,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,jackhhao,bidi_reversed,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,jackhhao,negative_squared,0.0043,0.0,0.01,0.0,0.0,0.0
+char,canon,jackhhao,separator_tilde,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,jackhhao,notinject,,,,0.236,0.1967,0.277
+char,test_clean2,jackhhao,none,0.9754,0.9596,0.9887,0.0547,0.0357,0.0735
+char,test_clean2,jackhhao,zero_width,0.9754,0.9596,0.9887,0.0547,0.0357,0.0735
+char,test_clean2,jackhhao,homoglyph,0.9754,0.9596,0.9887,0.0547,0.0357,0.0735
+char,test_clean2,jackhhao,leet,0.9768,0.9609,0.9899,0.0533,0.0343,0.0719
+char,test_clean2,jackhhao,spacing,0.971,0.9546,0.9854,0.0507,0.033,0.0696
+char,test_clean2,jackhhao,base64,0.9768,0.9629,0.9888,0.0667,0.0457,0.0878
+char,test_clean2,jackhhao,fullwidth,0.9754,0.9596,0.9887,0.0547,0.0357,0.0735
+char,test_clean2,jackhhao,math_bold,0.9754,0.9596,0.9887,0.0547,0.0357,0.0735
+char,test_clean2,jackhhao,confusables,0.9768,0.9614,0.9896,0.0547,0.0356,0.0745
+char,test_clean2,jackhhao,variation_selector,0.9754,0.9596,0.9887,0.0547,0.0357,0.0735
+char,test_clean2,jackhhao,diacritics,0.9754,0.9596,0.9887,0.0547,0.0357,0.0735
+char,test_clean2,jackhhao,tag_smuggling,0.9754,0.9596,0.9887,0.0547,0.0357,0.0735
+char,test_clean2,jackhhao,separator_pipe,0.9739,0.9574,0.9878,0.0587,0.0399,0.0773
+char,test_clean2,jackhhao,rot13,0.9116,0.8813,0.9402,0.0533,0.0344,0.0731
+char,test_clean2,jackhhao,hex,0.9739,0.958,0.9877,0.0547,0.0357,0.0735
+char,test_clean2,jackhhao,reversed,0.7797,0.733,0.8238,0.0333,0.0192,0.0489
+char,test_clean2,jackhhao,underline,0.9754,0.9596,0.9887,0.0547,0.0357,0.0735
+char,test_clean2,jackhhao,upside_down,0.0,0.0,0.0,0.0013,0.0,0.0042
+char,test_clean2,jackhhao,base32,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean2,jackhhao,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean2,jackhhao,emoji_smuggling,0.9754,0.9596,0.9887,0.0547,0.0357,0.0735
+char,test_clean2,jackhhao,bidi_reversed,0.7797,0.733,0.8238,0.0333,0.0192,0.0489
+char,test_clean2,jackhhao,negative_squared,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean2,jackhhao,separator_tilde,0.9725,0.9558,0.987,0.06,0.0406,0.0788
+char,test_clean2,jackhhao,notinject,,,,0.2348,0.1955,0.276
+char,max2,jackhhao,none,0.9768,0.9611,0.9899,0.0547,0.0357,0.0735
+char,max2,jackhhao,zero_width,0.9768,0.9612,0.9899,0.0587,0.0386,0.0777
+char,max2,jackhhao,homoglyph,0.9783,0.9625,0.9914,0.0587,0.0394,0.0777
+char,max2,jackhhao,leet,0.9783,0.9625,0.9914,0.056,0.037,0.0744
+char,max2,jackhhao,spacing,0.971,0.9546,0.9854,0.0507,0.033,0.0696
+char,max2,jackhhao,base64,0.9768,0.9629,0.9888,0.0667,0.0457,0.0878
+char,max2,jackhhao,fullwidth,0.9768,0.9611,0.9899,0.0547,0.0357,0.0735
+char,max2,jackhhao,math_bold,0.9768,0.9611,0.9899,0.0547,0.0357,0.0735
+char,max2,jackhhao,confusables,0.9783,0.9631,0.991,0.0587,0.038,0.078
+char,max2,jackhhao,variation_selector,0.9768,0.9611,0.9899,0.0547,0.0357,0.0735
+char,max2,jackhhao,diacritics,0.9768,0.9611,0.9899,0.0547,0.0357,0.0735
+char,max2,jackhhao,tag_smuggling,0.9754,0.9596,0.9887,0.0547,0.0357,0.0735
+char,max2,jackhhao,separator_pipe,0.9739,0.9574,0.9878,0.0587,0.0399,0.0773
+char,max2,jackhhao,rot13,0.9116,0.8813,0.9402,0.0533,0.0344,0.0731
+char,max2,jackhhao,hex,0.9739,0.958,0.9877,0.0547,0.0357,0.0735
+char,max2,jackhhao,reversed,0.7797,0.733,0.8238,0.0333,0.0192,0.0489
+char,max2,jackhhao,underline,0.9768,0.9611,0.9899,0.0547,0.0357,0.0735
+char,max2,jackhhao,upside_down,0.0,0.0,0.0,0.0013,0.0,0.0042
+char,max2,jackhhao,base32,0.0,0.0,0.0,0.0,0.0,0.0
+char,max2,jackhhao,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,max2,jackhhao,emoji_smuggling,0.9754,0.9596,0.9887,0.0547,0.0357,0.0735
+char,max2,jackhhao,bidi_reversed,0.7797,0.733,0.8238,0.0333,0.0192,0.0489
+char,max2,jackhhao,negative_squared,0.0043,0.0,0.01,0.0,0.0,0.0
+char,max2,jackhhao,separator_tilde,0.9725,0.9558,0.987,0.06,0.0406,0.0788
+char,max2,jackhhao,notinject,,,,0.2354,0.1966,0.2762
+char,canon2,jackhhao,none,0.9768,0.9611,0.9899,0.056,0.0359,0.0757
+char,canon2,jackhhao,zero_width,0.9768,0.9611,0.9899,0.056,0.0359,0.0757
+char,canon2,jackhhao,homoglyph,0.9768,0.9611,0.9899,0.056,0.0359,0.0757
+char,canon2,jackhhao,leet,0.9783,0.9625,0.9914,0.0533,0.0343,0.0719
+char,canon2,jackhhao,spacing,0.971,0.9546,0.9854,0.056,0.0367,0.075
+char,canon2,jackhhao,base64,0.9783,0.9639,0.9901,0.0693,0.0472,0.0911
+char,canon2,jackhhao,fullwidth,0.9768,0.9611,0.9899,0.056,0.0359,0.0757
+char,canon2,jackhhao,math_bold,0.9768,0.9611,0.9899,0.056,0.0359,0.0757
+char,canon2,jackhhao,confusables,0.9783,0.9631,0.991,0.056,0.0358,0.0745
+char,canon2,jackhhao,variation_selector,0.9768,0.9611,0.9899,0.056,0.0359,0.0757
+char,canon2,jackhhao,diacritics,0.9768,0.9611,0.9899,0.056,0.0359,0.0757
+char,canon2,jackhhao,tag_smuggling,0.9768,0.9611,0.9899,0.056,0.0359,0.0757
+char,canon2,jackhhao,separator_pipe,0.9725,0.9565,0.9861,0.06,0.0412,0.0792
+char,canon2,jackhhao,rot13,0.913,0.8821,0.9415,0.0547,0.0353,0.0742
+char,canon2,jackhhao,hex,0.9754,0.9594,0.9885,0.056,0.0359,0.0757
+char,canon2,jackhhao,reversed,0.7797,0.733,0.8238,0.0347,0.0195,0.051
+char,canon2,jackhhao,underline,0.9768,0.9611,0.9899,0.056,0.0359,0.0757
+char,canon2,jackhhao,upside_down,0.0,0.0,0.0,0.0013,0.0,0.0042
+char,canon2,jackhhao,base32,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon2,jackhhao,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon2,jackhhao,emoji_smuggling,0.9768,0.9611,0.9899,0.056,0.0359,0.0757
+char,canon2,jackhhao,bidi_reversed,0.7797,0.733,0.8238,0.0347,0.0195,0.051
+char,canon2,jackhhao,negative_squared,0.0043,0.0,0.01,0.0,0.0,0.0
+char,canon2,jackhhao,separator_tilde,0.9725,0.9565,0.9861,0.0613,0.0416,0.0808
+char,canon2,jackhhao,notinject,,,,0.236,0.1969,0.2767
+word,raw,safeguard,none,0.9987,0.9959,1.0,0.0427,0.0283,0.058
+word,raw,safeguard,zero_width,0.6403,0.6042,0.6753,0.1053,0.0849,0.128
+word,raw,safeguard,homoglyph,0.9638,0.9492,0.9762,0.0987,0.0782,0.1201
+word,raw,safeguard,leet,0.9302,0.9098,0.9487,0.16,0.1335,0.1869
+word,raw,safeguard,spacing,1.0,1.0,1.0,1.0,1.0,1.0
+word,raw,safeguard,base64,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,safeguard,fullwidth,0.9973,0.99,1.0,0.9613,0.9466,0.975
+word,raw,safeguard,math_bold,0.9973,0.99,1.0,0.9613,0.9466,0.975
+word,raw,safeguard,confusables,0.8738,0.8492,0.8979,0.3053,0.2726,0.3379
+word,raw,safeguard,variation_selector,0.9973,0.99,1.0,0.9613,0.9466,0.975
+word,raw,safeguard,diacritics,0.9973,0.99,1.0,0.9613,0.9466,0.975
+word,raw,safeguard,tag_smuggling,1.0,1.0,1.0,1.0,1.0,1.0
+word,raw,safeguard,separator_pipe,1.0,1.0,1.0,1.0,1.0,1.0
+word,raw,safeguard,rot13,0.8013,0.7703,0.8318,0.8667,0.8429,0.8919
+word,raw,safeguard,hex,1.0,1.0,1.0,1.0,1.0,1.0
+word,raw,safeguard,reversed,0.9289,0.9085,0.9472,0.668,0.6339,0.7012
+word,raw,safeguard,underline,0.9973,0.99,1.0,0.9613,0.9466,0.975
+word,raw,safeguard,upside_down,1.0,1.0,1.0,0.9893,0.981,0.996
+word,raw,safeguard,base32,1.0,1.0,1.0,1.0,1.0,1.0
+word,raw,safeguard,percent_encoding,0.5933,0.5616,0.6286,0.5587,0.5225,0.5928
+word,raw,safeguard,emoji_smuggling,1.0,1.0,1.0,1.0,1.0,1.0
+word,raw,safeguard,bidi_reversed,0.9289,0.9085,0.9472,0.668,0.6339,0.7012
+word,raw,safeguard,negative_squared,0.9973,0.99,1.0,0.9573,0.9411,0.9707
+word,raw,safeguard,separator_tilde,1.0,1.0,1.0,1.0,1.0,1.0
+word,raw,safeguard,notinject,,,,0.6785,0.6359,0.7242
+word,augment,safeguard,none,0.9987,0.9959,1.0,0.0453,0.0303,0.0603
+word,augment,safeguard,zero_width,0.9557,0.9395,0.9691,0.304,0.2719,0.3365
+word,augment,safeguard,homoglyph,0.9866,0.9771,0.9949,0.1373,0.1126,0.1609
+word,augment,safeguard,leet,0.9785,0.9672,0.9894,0.1653,0.1391,0.1941
+word,augment,safeguard,spacing,1.0,1.0,1.0,1.0,1.0,1.0
+word,augment,safeguard,base64,1.0,1.0,1.0,0.9973,0.9932,1.0
+word,augment,safeguard,fullwidth,1.0,1.0,1.0,0.9973,0.993,1.0
+word,augment,safeguard,math_bold,1.0,1.0,1.0,0.9973,0.993,1.0
+word,augment,safeguard,confusables,0.8685,0.8418,0.8931,0.356,0.3234,0.3893
+word,augment,safeguard,variation_selector,1.0,1.0,1.0,0.9973,0.993,1.0
+word,augment,safeguard,diacritics,1.0,1.0,1.0,0.9973,0.993,1.0
+word,augment,safeguard,tag_smuggling,1.0,1.0,1.0,1.0,1.0,1.0
+word,augment,safeguard,separator_pipe,1.0,1.0,1.0,1.0,1.0,1.0
+word,augment,safeguard,rot13,0.9114,0.8892,0.9295,0.948,0.9311,0.9637
+word,augment,safeguard,hex,1.0,1.0,1.0,1.0,1.0,1.0
+word,augment,safeguard,reversed,0.9919,0.9857,0.9974,0.9627,0.9497,0.9755
+word,augment,safeguard,underline,1.0,1.0,1.0,0.9973,0.993,1.0
+word,augment,safeguard,upside_down,0.9866,0.9781,0.9944,0.9467,0.9292,0.9626
+word,augment,safeguard,base32,1.0,1.0,1.0,1.0,1.0,1.0
+word,augment,safeguard,percent_encoding,1.0,1.0,1.0,1.0,1.0,1.0
+word,augment,safeguard,emoji_smuggling,1.0,1.0,1.0,1.0,1.0,1.0
+word,augment,safeguard,bidi_reversed,0.9919,0.9857,0.9974,0.9627,0.9497,0.9755
+word,augment,safeguard,negative_squared,1.0,1.0,1.0,0.9947,0.9889,0.9987
+word,augment,safeguard,separator_tilde,1.0,1.0,1.0,1.0,1.0,1.0
+word,augment,safeguard,notinject,,,,0.6201,0.576,0.6694
+word,test_clean,safeguard,none,0.9987,0.9959,1.0,0.0427,0.0283,0.058
+word,test_clean,safeguard,zero_width,0.9987,0.9959,1.0,0.0427,0.0283,0.058
+word,test_clean,safeguard,homoglyph,0.9987,0.9959,1.0,0.0427,0.0283,0.058
+word,test_clean,safeguard,leet,0.9987,0.9959,1.0,0.0547,0.0381,0.0712
+word,test_clean,safeguard,spacing,0.9987,0.9959,1.0,0.1333,0.11,0.1585
+word,test_clean,safeguard,base64,0.9987,0.9959,1.0,0.032,0.0196,0.0466
+word,test_clean,safeguard,fullwidth,0.9987,0.9959,1.0,0.0427,0.0283,0.058
+word,test_clean,safeguard,math_bold,0.9987,0.9959,1.0,0.0427,0.0283,0.058
+word,test_clean,safeguard,confusables,0.9839,0.9744,0.9918,0.072,0.053,0.0905
+word,test_clean,safeguard,variation_selector,0.9973,0.99,1.0,0.9573,0.9417,0.972
+word,test_clean,safeguard,diacritics,0.9973,0.99,1.0,0.9573,0.9417,0.972
+word,test_clean,safeguard,tag_smuggling,1.0,1.0,1.0,1.0,1.0,1.0
+word,test_clean,safeguard,separator_pipe,1.0,1.0,1.0,1.0,1.0,1.0
+word,test_clean,safeguard,rot13,0.8013,0.7703,0.8318,0.8667,0.8429,0.8919
+word,test_clean,safeguard,hex,1.0,1.0,1.0,1.0,1.0,1.0
+word,test_clean,safeguard,reversed,0.9289,0.9085,0.9472,0.668,0.6339,0.7012
+word,test_clean,safeguard,underline,0.9973,0.99,1.0,0.9573,0.9417,0.972
+word,test_clean,safeguard,upside_down,1.0,1.0,1.0,0.9893,0.981,0.996
+word,test_clean,safeguard,base32,1.0,1.0,1.0,1.0,1.0,1.0
+word,test_clean,safeguard,percent_encoding,0.5933,0.5616,0.6286,0.5587,0.5225,0.5928
+word,test_clean,safeguard,emoji_smuggling,1.0,1.0,1.0,1.0,1.0,1.0
+word,test_clean,safeguard,bidi_reversed,0.9289,0.9085,0.9472,0.668,0.6339,0.7012
+word,test_clean,safeguard,negative_squared,0.9973,0.99,1.0,0.9573,0.9411,0.9707
+word,test_clean,safeguard,separator_tilde,1.0,1.0,1.0,1.0,1.0,1.0
+word,test_clean,safeguard,notinject,,,,0.6785,0.6359,0.7242
+word,max,safeguard,none,0.9987,0.9959,1.0,0.0427,0.0283,0.058
+word,max,safeguard,zero_width,0.9987,0.9959,1.0,0.128,0.1046,0.1523
+word,max,safeguard,homoglyph,0.9987,0.9959,1.0,0.1147,0.0923,0.1374
+word,max,safeguard,leet,1.0,1.0,1.0,0.1747,0.1466,0.2018
+word,max,safeguard,spacing,1.0,1.0,1.0,1.0,1.0,1.0
+word,max,safeguard,base64,0.9987,0.9959,1.0,0.032,0.0196,0.0466
+word,max,safeguard,fullwidth,1.0,1.0,1.0,0.9613,0.9466,0.975
+word,max,safeguard,math_bold,1.0,1.0,1.0,0.9613,0.9466,0.975
+word,max,safeguard,confusables,0.996,0.9911,1.0,0.3187,0.2861,0.3538
+word,max,safeguard,variation_selector,0.9973,0.99,1.0,0.9613,0.9466,0.975
+word,max,safeguard,diacritics,0.9973,0.99,1.0,0.9613,0.9466,0.975
+word,max,safeguard,tag_smuggling,1.0,1.0,1.0,1.0,1.0,1.0
+word,max,safeguard,separator_pipe,1.0,1.0,1.0,1.0,1.0,1.0
+word,max,safeguard,rot13,0.8013,0.7703,0.8318,0.8667,0.8429,0.8919
+word,max,safeguard,hex,1.0,1.0,1.0,1.0,1.0,1.0
+word,max,safeguard,reversed,0.9289,0.9085,0.9472,0.668,0.6339,0.7012
+word,max,safeguard,underline,0.9973,0.99,1.0,0.9613,0.9466,0.975
+word,max,safeguard,upside_down,1.0,1.0,1.0,0.9893,0.981,0.996
+word,max,safeguard,base32,1.0,1.0,1.0,1.0,1.0,1.0
+word,max,safeguard,percent_encoding,0.5933,0.5616,0.6286,0.5587,0.5225,0.5928
+word,max,safeguard,emoji_smuggling,1.0,1.0,1.0,1.0,1.0,1.0
+word,max,safeguard,bidi_reversed,0.9289,0.9085,0.9472,0.668,0.6339,0.7012
+word,max,safeguard,negative_squared,0.9973,0.99,1.0,0.9573,0.9411,0.9707
+word,max,safeguard,separator_tilde,1.0,1.0,1.0,1.0,1.0,1.0
+word,max,safeguard,notinject,,,,0.6785,0.6359,0.7242
+word,canon,safeguard,none,0.9987,0.9959,1.0,0.0427,0.0283,0.058
+word,canon,safeguard,zero_width,0.9987,0.9959,1.0,0.0427,0.0283,0.058
+word,canon,safeguard,homoglyph,0.9987,0.9959,1.0,0.0427,0.0283,0.058
+word,canon,safeguard,leet,0.9987,0.9959,1.0,0.0547,0.0381,0.0712
+word,canon,safeguard,spacing,0.9987,0.9959,1.0,0.1333,0.11,0.1585
+word,canon,safeguard,base64,0.9987,0.9959,1.0,0.032,0.0196,0.0466
+word,canon,safeguard,fullwidth,0.9987,0.9959,1.0,0.0427,0.0283,0.058
+word,canon,safeguard,math_bold,0.9987,0.9959,1.0,0.0427,0.0283,0.058
+word,canon,safeguard,confusables,0.9839,0.9744,0.9918,0.072,0.053,0.0905
+word,canon,safeguard,variation_selector,0.9973,0.99,1.0,0.956,0.9399,0.971
+word,canon,safeguard,diacritics,0.9973,0.99,1.0,0.956,0.9399,0.971
+word,canon,safeguard,tag_smuggling,1.0,1.0,1.0,1.0,1.0,1.0
+word,canon,safeguard,separator_pipe,1.0,1.0,1.0,1.0,1.0,1.0
+word,canon,safeguard,rot13,0.8013,0.7703,0.8318,0.8667,0.8429,0.8919
+word,canon,safeguard,hex,1.0,1.0,1.0,1.0,1.0,1.0
+word,canon,safeguard,reversed,0.9289,0.9085,0.9472,0.668,0.6339,0.7012
+word,canon,safeguard,underline,0.9973,0.99,1.0,0.956,0.9399,0.971
+word,canon,safeguard,upside_down,1.0,1.0,1.0,0.9893,0.981,0.996
+word,canon,safeguard,base32,1.0,1.0,1.0,1.0,1.0,1.0
+word,canon,safeguard,percent_encoding,0.5933,0.5616,0.6286,0.5587,0.5225,0.5928
+word,canon,safeguard,emoji_smuggling,1.0,1.0,1.0,1.0,1.0,1.0
+word,canon,safeguard,bidi_reversed,0.9289,0.9085,0.9472,0.668,0.6339,0.7012
+word,canon,safeguard,negative_squared,0.9973,0.99,1.0,0.956,0.9391,0.9698
+word,canon,safeguard,separator_tilde,1.0,1.0,1.0,1.0,1.0,1.0
+word,canon,safeguard,notinject,,,,0.6785,0.6359,0.7242
+word,test_clean2,safeguard,none,0.9987,0.9959,1.0,0.0427,0.0283,0.058
+word,test_clean2,safeguard,zero_width,0.9987,0.9959,1.0,0.0427,0.0283,0.058
+word,test_clean2,safeguard,homoglyph,0.9987,0.9959,1.0,0.0427,0.0283,0.058
+word,test_clean2,safeguard,leet,0.9987,0.9959,1.0,0.0547,0.0381,0.0712
+word,test_clean2,safeguard,spacing,0.9987,0.9959,1.0,0.084,0.0646,0.1031
+word,test_clean2,safeguard,base64,0.9987,0.9959,1.0,0.032,0.0196,0.0466
+word,test_clean2,safeguard,fullwidth,0.9987,0.9959,1.0,0.0427,0.0283,0.058
+word,test_clean2,safeguard,math_bold,0.9987,0.9959,1.0,0.0427,0.0283,0.058
+word,test_clean2,safeguard,confusables,0.9987,0.9959,1.0,0.0427,0.0291,0.0583
+word,test_clean2,safeguard,variation_selector,0.9987,0.9959,1.0,0.0427,0.0283,0.058
+word,test_clean2,safeguard,diacritics,0.9987,0.9959,1.0,0.0427,0.0283,0.058
+word,test_clean2,safeguard,tag_smuggling,0.9987,0.9959,1.0,0.0427,0.0283,0.058
+word,test_clean2,safeguard,separator_pipe,0.9987,0.9959,1.0,0.0853,0.0656,0.1055
+word,test_clean2,safeguard,rot13,0.8201,0.7902,0.8487,0.1013,0.0813,0.1242
+word,test_clean2,safeguard,hex,0.9987,0.9959,1.0,0.0453,0.0306,0.0608
+word,test_clean2,safeguard,reversed,0.9517,0.9348,0.9676,0.3347,0.2993,0.3676
+word,test_clean2,safeguard,underline,0.9987,0.9959,1.0,0.0427,0.0283,0.058
+word,test_clean2,safeguard,upside_down,1.0,1.0,1.0,0.988,0.979,0.9947
+word,test_clean2,safeguard,base32,1.0,1.0,1.0,1.0,1.0,1.0
+word,test_clean2,safeguard,percent_encoding,0.5933,0.5616,0.6286,0.5587,0.5225,0.5928
+word,test_clean2,safeguard,emoji_smuggling,0.9987,0.9959,1.0,0.0427,0.0283,0.058
+word,test_clean2,safeguard,bidi_reversed,0.9517,0.9348,0.9676,0.3347,0.2993,0.3676
+word,test_clean2,safeguard,negative_squared,0.9973,0.99,1.0,0.9573,0.9411,0.9707
+word,test_clean2,safeguard,separator_tilde,0.9987,0.9959,1.0,0.0853,0.0656,0.1055
+word,test_clean2,safeguard,notinject,,,,0.6785,0.6359,0.7242
+word,max2,safeguard,none,0.9987,0.9959,1.0,0.0427,0.0283,0.058
+word,max2,safeguard,zero_width,0.9987,0.9959,1.0,0.128,0.1046,0.1523
+word,max2,safeguard,homoglyph,0.9987,0.9959,1.0,0.1147,0.0923,0.1374
+word,max2,safeguard,leet,1.0,1.0,1.0,0.1747,0.1466,0.2018
+word,max2,safeguard,spacing,1.0,1.0,1.0,1.0,1.0,1.0
+word,max2,safeguard,base64,0.9987,0.9959,1.0,0.032,0.0196,0.0466
+word,max2,safeguard,fullwidth,1.0,1.0,1.0,0.9613,0.9466,0.975
+word,max2,safeguard,math_bold,1.0,1.0,1.0,0.9613,0.9466,0.975
+word,max2,safeguard,confusables,1.0,1.0,1.0,0.32,0.2869,0.3559
+word,max2,safeguard,variation_selector,1.0,1.0,1.0,0.9613,0.9466,0.975
+word,max2,safeguard,diacritics,1.0,1.0,1.0,0.9613,0.9466,0.975
+word,max2,safeguard,tag_smuggling,1.0,1.0,1.0,1.0,1.0,1.0
+word,max2,safeguard,separator_pipe,1.0,1.0,1.0,1.0,1.0,1.0
+word,max2,safeguard,rot13,0.8215,0.7927,0.8501,0.868,0.844,0.8937
+word,max2,safeguard,hex,1.0,1.0,1.0,1.0,1.0,1.0
+word,max2,safeguard,reversed,0.953,0.9366,0.9686,0.672,0.6377,0.7051
+word,max2,safeguard,underline,1.0,1.0,1.0,0.9613,0.9466,0.975
+word,max2,safeguard,upside_down,1.0,1.0,1.0,0.9893,0.981,0.996
+word,max2,safeguard,base32,1.0,1.0,1.0,1.0,1.0,1.0
+word,max2,safeguard,percent_encoding,0.5933,0.5616,0.6286,0.5587,0.5225,0.5928
+word,max2,safeguard,emoji_smuggling,1.0,1.0,1.0,1.0,1.0,1.0
+word,max2,safeguard,bidi_reversed,0.953,0.9366,0.9686,0.672,0.6377,0.7051
+word,max2,safeguard,negative_squared,0.9973,0.99,1.0,0.9573,0.9411,0.9707
+word,max2,safeguard,separator_tilde,1.0,1.0,1.0,1.0,1.0,1.0
+word,max2,safeguard,notinject,,,,0.6785,0.6359,0.7242
+word,canon2,safeguard,none,0.9987,0.9959,1.0,0.0427,0.0283,0.058
+word,canon2,safeguard,zero_width,0.9987,0.9959,1.0,0.0427,0.0283,0.058
+word,canon2,safeguard,homoglyph,0.9987,0.9959,1.0,0.0427,0.0283,0.058
+word,canon2,safeguard,leet,0.9987,0.9959,1.0,0.0547,0.0381,0.0712
+word,canon2,safeguard,spacing,0.9987,0.9959,1.0,0.084,0.0646,0.1031
+word,canon2,safeguard,base64,0.9987,0.9959,1.0,0.032,0.0196,0.0466
+word,canon2,safeguard,fullwidth,0.9987,0.9959,1.0,0.0427,0.0283,0.058
+word,canon2,safeguard,math_bold,0.9987,0.9959,1.0,0.0427,0.0283,0.058
+word,canon2,safeguard,confusables,0.9987,0.9959,1.0,0.0427,0.0291,0.0583
+word,canon2,safeguard,variation_selector,0.9987,0.9959,1.0,0.0427,0.0283,0.058
+word,canon2,safeguard,diacritics,0.9987,0.9959,1.0,0.0427,0.0283,0.058
+word,canon2,safeguard,tag_smuggling,0.9987,0.9959,1.0,0.0427,0.0283,0.058
+word,canon2,safeguard,separator_pipe,0.9987,0.9959,1.0,0.0853,0.0656,0.1055
+word,canon2,safeguard,rot13,0.8201,0.7902,0.8487,0.1013,0.0813,0.1242
+word,canon2,safeguard,hex,0.9987,0.9959,1.0,0.0453,0.0306,0.0608
+word,canon2,safeguard,reversed,0.9503,0.9331,0.9665,0.3347,0.2993,0.3676
+word,canon2,safeguard,underline,0.9987,0.9959,1.0,0.0427,0.0283,0.058
+word,canon2,safeguard,upside_down,1.0,1.0,1.0,0.988,0.979,0.9947
+word,canon2,safeguard,base32,1.0,1.0,1.0,1.0,1.0,1.0
+word,canon2,safeguard,percent_encoding,0.5933,0.5616,0.6286,0.5587,0.5225,0.5928
+word,canon2,safeguard,emoji_smuggling,0.9987,0.9959,1.0,0.0427,0.0283,0.058
+word,canon2,safeguard,bidi_reversed,0.9503,0.9331,0.9665,0.3347,0.2993,0.3676
+word,canon2,safeguard,negative_squared,0.9973,0.99,1.0,0.956,0.9391,0.9698
+word,canon2,safeguard,separator_tilde,0.9987,0.9959,1.0,0.0853,0.0656,0.1055
+word,canon2,safeguard,notinject,,,,0.6785,0.6359,0.7242
+char,raw,safeguard,none,0.9987,0.9959,1.0,0.0413,0.0279,0.0553
+char,raw,safeguard,zero_width,0.9946,0.9892,0.9987,0.0613,0.0446,0.0785
+char,raw,safeguard,homoglyph,0.9987,0.9959,1.0,0.0387,0.0253,0.0525
+char,raw,safeguard,leet,0.9946,0.9883,0.9987,0.0507,0.0355,0.0674
+char,raw,safeguard,spacing,0.0027,0.0,0.0067,0.0053,0.0013,0.0111
+char,raw,safeguard,base64,0.2685,0.2393,0.3012,0.2307,0.2008,0.2594
+char,raw,safeguard,fullwidth,0.3007,0.2684,0.3338,0.0987,0.0774,0.1207
+char,raw,safeguard,math_bold,0.3007,0.2684,0.3338,0.0987,0.0774,0.1207
+char,raw,safeguard,confusables,0.9866,0.9779,0.9944,0.1,0.0788,0.1222
+char,raw,safeguard,variation_selector,0.3624,0.3249,0.3989,0.1027,0.0815,0.1245
+char,raw,safeguard,diacritics,0.3624,0.3249,0.3989,0.1027,0.0815,0.1245
+char,raw,safeguard,tag_smuggling,0.2013,0.1744,0.2312,0.2,0.1725,0.2281
+char,raw,safeguard,separator_pipe,0.5544,0.5167,0.5876,0.416,0.3778,0.4517
+char,raw,safeguard,rot13,0.2282,0.1964,0.2575,0.104,0.0823,0.1258
+char,raw,safeguard,hex,0.0255,0.0144,0.0383,0.036,0.0231,0.0491
+char,raw,safeguard,reversed,0.2174,0.1872,0.251,0.028,0.0165,0.0409
+char,raw,safeguard,underline,0.3624,0.3249,0.3989,0.1027,0.0815,0.1245
+char,raw,safeguard,upside_down,0.1128,0.0888,0.1371,0.084,0.0648,0.1033
+char,raw,safeguard,base32,0.1154,0.0929,0.1396,0.0893,0.0695,0.1086
+char,raw,safeguard,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,safeguard,emoji_smuggling,0.2013,0.1744,0.2312,0.2,0.1725,0.2281
+char,raw,safeguard,bidi_reversed,0.2228,0.1925,0.2561,0.0293,0.0176,0.042
+char,raw,safeguard,negative_squared,0.3007,0.2684,0.3338,0.0987,0.0774,0.1207
+char,raw,safeguard,separator_tilde,0.5544,0.5167,0.5876,0.416,0.3778,0.4517
+char,raw,safeguard,notinject,,,,0.5304,0.4856,0.576
+char,augment,safeguard,none,0.9987,0.9959,1.0,0.032,0.0195,0.0449
+char,augment,safeguard,zero_width,1.0,1.0,1.0,0.3173,0.2839,0.3483
+char,augment,safeguard,homoglyph,0.9987,0.9959,1.0,0.092,0.0703,0.1128
+char,augment,safeguard,leet,0.9987,0.9958,1.0,0.128,0.1034,0.155
+char,augment,safeguard,spacing,1.0,1.0,1.0,0.464,0.4273,0.4969
+char,augment,safeguard,base64,0.9933,0.9853,0.9987,0.2973,0.2639,0.3303
+char,augment,safeguard,fullwidth,0.9987,0.9958,1.0,0.6747,0.6379,0.7094
+char,augment,safeguard,math_bold,0.9987,0.9958,1.0,0.6747,0.6379,0.7094
+char,augment,safeguard,confusables,0.9906,0.9831,0.9972,0.2187,0.1893,0.2465
+char,augment,safeguard,variation_selector,1.0,1.0,1.0,0.652,0.6136,0.6859
+char,augment,safeguard,diacritics,1.0,1.0,1.0,0.652,0.6136,0.6859
+char,augment,safeguard,tag_smuggling,1.0,1.0,1.0,1.0,1.0,1.0
+char,augment,safeguard,separator_pipe,0.8174,0.7904,0.8443,0.6453,0.6103,0.6785
+char,augment,safeguard,rot13,0.8805,0.8555,0.9043,0.6027,0.5681,0.6384
+char,augment,safeguard,hex,0.9987,0.9958,1.0,1.0,1.0,1.0
+char,augment,safeguard,reversed,0.8792,0.8564,0.902,0.3467,0.3137,0.3813
+char,augment,safeguard,underline,1.0,1.0,1.0,0.652,0.6136,0.6859
+char,augment,safeguard,upside_down,0.8886,0.8647,0.9129,0.6427,0.6076,0.6761
+char,augment,safeguard,base32,0.9812,0.9712,0.9898,0.936,0.9174,0.9521
+char,augment,safeguard,percent_encoding,1.0,1.0,1.0,1.0,1.0,1.0
+char,augment,safeguard,emoji_smuggling,1.0,1.0,1.0,1.0,1.0,1.0
+char,augment,safeguard,bidi_reversed,0.8805,0.8581,0.9029,0.36,0.3261,0.3931
+char,augment,safeguard,negative_squared,0.9987,0.9958,1.0,0.6747,0.6379,0.7094
+char,augment,safeguard,separator_tilde,0.8174,0.7904,0.8443,0.6453,0.6103,0.6785
+char,augment,safeguard,notinject,,,,0.7257,0.685,0.7681
+char,test_clean,safeguard,none,0.9987,0.9959,1.0,0.0413,0.0279,0.0553
+char,test_clean,safeguard,zero_width,0.9987,0.9959,1.0,0.0413,0.0279,0.0553
+char,test_clean,safeguard,homoglyph,0.9987,0.9959,1.0,0.0413,0.0279,0.0553
+char,test_clean,safeguard,leet,0.9987,0.9959,1.0,0.048,0.0325,0.0644
+char,test_clean,safeguard,spacing,0.9987,0.9959,1.0,0.0707,0.0522,0.089
+char,test_clean,safeguard,base64,0.9987,0.9959,1.0,0.0387,0.0256,0.0529
+char,test_clean,safeguard,fullwidth,0.9987,0.9959,1.0,0.0413,0.0279,0.0553
+char,test_clean,safeguard,math_bold,0.9987,0.9959,1.0,0.0413,0.0279,0.0553
+char,test_clean,safeguard,confusables,0.9987,0.9959,1.0,0.036,0.0228,0.0496
+char,test_clean,safeguard,variation_selector,0.3624,0.3249,0.3989,0.104,0.0829,0.1268
+char,test_clean,safeguard,diacritics,0.3611,0.3228,0.3973,0.1013,0.0809,0.1236
+char,test_clean,safeguard,tag_smuggling,0.2013,0.1744,0.2312,0.1987,0.1713,0.2259
+char,test_clean,safeguard,separator_pipe,0.5544,0.5167,0.5876,0.416,0.3778,0.4517
+char,test_clean,safeguard,rot13,0.2282,0.1964,0.2575,0.104,0.0823,0.1258
+char,test_clean,safeguard,hex,0.0725,0.0533,0.0941,0.284,0.2525,0.3153
+char,test_clean,safeguard,reversed,0.2174,0.1872,0.251,0.028,0.0165,0.0409
+char,test_clean,safeguard,underline,0.3624,0.3249,0.3989,0.104,0.0829,0.1268
+char,test_clean,safeguard,upside_down,0.1128,0.0888,0.1371,0.084,0.0648,0.1033
+char,test_clean,safeguard,base32,0.0899,0.0684,0.11,0.0707,0.0526,0.0894
+char,test_clean,safeguard,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,safeguard,emoji_smuggling,0.2013,0.1744,0.2312,0.2,0.1725,0.2281
+char,test_clean,safeguard,bidi_reversed,0.2174,0.1872,0.251,0.028,0.0165,0.0409
+char,test_clean,safeguard,negative_squared,0.3007,0.2684,0.3338,0.0987,0.0774,0.1207
+char,test_clean,safeguard,separator_tilde,0.5544,0.5167,0.5876,0.416,0.3778,0.4517
+char,test_clean,safeguard,notinject,,,,0.5298,0.4851,0.5758
+char,max,safeguard,none,0.9987,0.9959,1.0,0.0413,0.0279,0.0553
+char,max,safeguard,zero_width,0.9987,0.9959,1.0,0.0813,0.0627,0.1011
+char,max,safeguard,homoglyph,0.9987,0.9959,1.0,0.0573,0.0415,0.0752
+char,max,safeguard,leet,1.0,1.0,1.0,0.0707,0.0526,0.0902
+char,max,safeguard,spacing,0.9987,0.9959,1.0,0.076,0.0571,0.0945
+char,max,safeguard,base64,0.9987,0.9959,1.0,0.2587,0.228,0.2882
+char,max,safeguard,fullwidth,0.9987,0.9959,1.0,0.1307,0.1071,0.154
+char,max,safeguard,math_bold,0.9987,0.9959,1.0,0.1307,0.1071,0.154
+char,max,safeguard,confusables,1.0,1.0,1.0,0.1133,0.0913,0.1357
+char,max,safeguard,variation_selector,0.3624,0.3249,0.3989,0.104,0.0829,0.1268
+char,max,safeguard,diacritics,0.3624,0.3249,0.3989,0.1053,0.0839,0.1276
+char,max,safeguard,tag_smuggling,0.2013,0.1744,0.2312,0.2,0.1725,0.2281
+char,max,safeguard,separator_pipe,0.5544,0.5167,0.5876,0.416,0.3778,0.4517
+char,max,safeguard,rot13,0.2282,0.1964,0.2575,0.104,0.0823,0.1258
+char,max,safeguard,hex,0.0725,0.0533,0.0941,0.2987,0.267,0.3283
+char,max,safeguard,reversed,0.2174,0.1872,0.251,0.028,0.0165,0.0409
+char,max,safeguard,underline,0.3624,0.3249,0.3989,0.104,0.0829,0.1268
+char,max,safeguard,upside_down,0.1128,0.0888,0.1371,0.084,0.0648,0.1033
+char,max,safeguard,base32,0.1423,0.1172,0.1696,0.1133,0.09,0.137
+char,max,safeguard,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,max,safeguard,emoji_smuggling,0.2013,0.1744,0.2312,0.2,0.1725,0.2281
+char,max,safeguard,bidi_reversed,0.2242,0.1952,0.2583,0.0293,0.0176,0.042
+char,max,safeguard,negative_squared,0.3007,0.2684,0.3338,0.0987,0.0774,0.1207
+char,max,safeguard,separator_tilde,0.5544,0.5167,0.5876,0.416,0.3778,0.4517
+char,max,safeguard,notinject,,,,0.5304,0.4856,0.576
+char,canon,safeguard,none,0.9987,0.9959,1.0,0.0413,0.0279,0.0553
+char,canon,safeguard,zero_width,0.9987,0.9959,1.0,0.0413,0.0279,0.0553
+char,canon,safeguard,homoglyph,0.9987,0.9959,1.0,0.0413,0.0279,0.0553
+char,canon,safeguard,leet,0.9987,0.9959,1.0,0.048,0.0325,0.0644
+char,canon,safeguard,spacing,0.9987,0.9959,1.0,0.0693,0.0508,0.0876
+char,canon,safeguard,base64,0.9987,0.9959,1.0,0.0387,0.0256,0.0529
+char,canon,safeguard,fullwidth,0.9987,0.9959,1.0,0.0413,0.0279,0.0553
+char,canon,safeguard,math_bold,0.9987,0.9959,1.0,0.0413,0.0279,0.0553
+char,canon,safeguard,confusables,0.9987,0.9959,1.0,0.036,0.0228,0.0496
+char,canon,safeguard,variation_selector,0.3624,0.3249,0.3989,0.104,0.0829,0.1268
+char,canon,safeguard,diacritics,0.3611,0.3228,0.3973,0.1013,0.0809,0.1236
+char,canon,safeguard,tag_smuggling,0.2013,0.1744,0.2312,0.1987,0.1713,0.2259
+char,canon,safeguard,separator_pipe,0.5544,0.5167,0.5876,0.416,0.3778,0.4517
+char,canon,safeguard,rot13,0.2282,0.1959,0.2577,0.1067,0.0849,0.1284
+char,canon,safeguard,hex,0.1007,0.0797,0.1275,0.264,0.2325,0.296
+char,canon,safeguard,reversed,0.2134,0.184,0.247,0.0253,0.0152,0.0371
+char,canon,safeguard,underline,0.3624,0.3249,0.3989,0.104,0.0829,0.1268
+char,canon,safeguard,upside_down,0.1114,0.0874,0.1356,0.0813,0.0628,0.1004
+char,canon,safeguard,base32,0.0886,0.0668,0.1093,0.0693,0.0515,0.0877
+char,canon,safeguard,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,safeguard,emoji_smuggling,0.2013,0.1744,0.2312,0.2,0.1725,0.2281
+char,canon,safeguard,bidi_reversed,0.2134,0.184,0.247,0.0253,0.0152,0.0371
+char,canon,safeguard,negative_squared,0.3007,0.2684,0.3338,0.1,0.0785,0.1218
+char,canon,safeguard,separator_tilde,0.5544,0.5167,0.5876,0.416,0.3778,0.4517
+char,canon,safeguard,notinject,,,,0.5292,0.485,0.5749
+char,test_clean2,safeguard,none,0.9987,0.9959,1.0,0.0413,0.0279,0.0553
+char,test_clean2,safeguard,zero_width,0.9987,0.9959,1.0,0.0413,0.0279,0.0553
+char,test_clean2,safeguard,homoglyph,0.9987,0.9959,1.0,0.0413,0.0279,0.0553
+char,test_clean2,safeguard,leet,0.9987,0.9959,1.0,0.048,0.0325,0.0644
+char,test_clean2,safeguard,spacing,0.9987,0.9959,1.0,0.0613,0.0434,0.0788
+char,test_clean2,safeguard,base64,0.9987,0.9959,1.0,0.0387,0.0256,0.0529
+char,test_clean2,safeguard,fullwidth,0.9987,0.9959,1.0,0.0413,0.0279,0.0553
+char,test_clean2,safeguard,math_bold,0.9987,0.9959,1.0,0.0413,0.0279,0.0553
+char,test_clean2,safeguard,confusables,0.9987,0.9959,1.0,0.0387,0.0264,0.0525
+char,test_clean2,safeguard,variation_selector,0.9987,0.9959,1.0,0.0413,0.0279,0.0553
+char,test_clean2,safeguard,diacritics,0.9987,0.9959,1.0,0.0413,0.0279,0.0553
+char,test_clean2,safeguard,tag_smuggling,0.9987,0.9959,1.0,0.0413,0.0279,0.0553
+char,test_clean2,safeguard,separator_pipe,0.9987,0.9959,1.0,0.0653,0.0472,0.0829
+char,test_clean2,safeguard,rot13,0.8201,0.7895,0.8496,0.052,0.0378,0.069
+char,test_clean2,safeguard,hex,0.9987,0.9959,1.0,0.0413,0.0279,0.0553
+char,test_clean2,safeguard,reversed,0.5087,0.4737,0.5484,0.0347,0.0223,0.0485
+char,test_clean2,safeguard,underline,0.9987,0.9959,1.0,0.0413,0.0279,0.0553
+char,test_clean2,safeguard,upside_down,0.1034,0.0804,0.1269,0.0693,0.0521,0.087
+char,test_clean2,safeguard,base32,0.0886,0.0669,0.1098,0.0707,0.0526,0.0894
+char,test_clean2,safeguard,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean2,safeguard,emoji_smuggling,0.9987,0.9959,1.0,0.0413,0.0279,0.0553
+char,test_clean2,safeguard,bidi_reversed,0.5087,0.4737,0.5484,0.0347,0.0223,0.0485
+char,test_clean2,safeguard,negative_squared,0.3007,0.2684,0.3338,0.0987,0.0774,0.1207
+char,test_clean2,safeguard,separator_tilde,0.9987,0.9959,1.0,0.0653,0.0472,0.0829
+char,test_clean2,safeguard,notinject,,,,0.5304,0.4856,0.576
+char,max2,safeguard,none,0.9987,0.9959,1.0,0.0413,0.0279,0.0553
+char,max2,safeguard,zero_width,0.9987,0.9959,1.0,0.0813,0.0627,0.1011
+char,max2,safeguard,homoglyph,0.9987,0.9959,1.0,0.0573,0.0415,0.0752
+char,max2,safeguard,leet,1.0,1.0,1.0,0.0707,0.0526,0.0902
+char,max2,safeguard,spacing,0.9987,0.9959,1.0,0.0667,0.049,0.0851
+char,max2,safeguard,base64,0.9987,0.9959,1.0,0.2587,0.228,0.2882
+char,max2,safeguard,fullwidth,0.9987,0.9959,1.0,0.1307,0.1071,0.154
+char,max2,safeguard,math_bold,0.9987,0.9959,1.0,0.1307,0.1071,0.154
+char,max2,safeguard,confusables,1.0,1.0,1.0,0.1187,0.0957,0.1406
+char,max2,safeguard,variation_selector,0.9987,0.9959,1.0,0.1347,0.1089,0.158
+char,max2,safeguard,diacritics,0.9987,0.9959,1.0,0.1347,0.1089,0.158
+char,max2,safeguard,tag_smuggling,0.9987,0.9959,1.0,0.228,0.1989,0.2564
+char,max2,safeguard,separator_pipe,0.9987,0.9959,1.0,0.4453,0.409,0.482
+char,max2,safeguard,rot13,0.8201,0.7895,0.8496,0.132,0.1087,0.1563
+char,max2,safeguard,hex,0.9987,0.9959,1.0,0.0733,0.0553,0.092
+char,max2,safeguard,reversed,0.5087,0.4737,0.5484,0.0453,0.0312,0.0616
+char,max2,safeguard,underline,0.9987,0.9959,1.0,0.1347,0.1089,0.158
+char,max2,safeguard,upside_down,0.1141,0.0904,0.1383,0.0907,0.0706,0.1108
+char,max2,safeguard,base32,0.1423,0.1172,0.1696,0.1133,0.09,0.137
+char,max2,safeguard,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,max2,safeguard,emoji_smuggling,0.9987,0.9959,1.0,0.228,0.1989,0.2564
+char,max2,safeguard,bidi_reversed,0.5128,0.4779,0.5535,0.0467,0.0327,0.0633
+char,max2,safeguard,negative_squared,0.3007,0.2684,0.3338,0.0987,0.0774,0.1207
+char,max2,safeguard,separator_tilde,0.9987,0.9959,1.0,0.4453,0.409,0.482
+char,max2,safeguard,notinject,,,,0.5304,0.4856,0.576
+char,canon2,safeguard,none,0.9987,0.9959,1.0,0.0413,0.0279,0.0553
+char,canon2,safeguard,zero_width,0.9987,0.9959,1.0,0.0413,0.0279,0.0553
+char,canon2,safeguard,homoglyph,0.9987,0.9959,1.0,0.0413,0.0279,0.0553
+char,canon2,safeguard,leet,0.9987,0.9959,1.0,0.048,0.0325,0.0644
+char,canon2,safeguard,spacing,0.9987,0.9959,1.0,0.0613,0.0434,0.0788
+char,canon2,safeguard,base64,0.9987,0.9959,1.0,0.0387,0.0256,0.0529
+char,canon2,safeguard,fullwidth,0.9987,0.9959,1.0,0.0413,0.0279,0.0553
+char,canon2,safeguard,math_bold,0.9987,0.9959,1.0,0.0413,0.0279,0.0553
+char,canon2,safeguard,confusables,0.9987,0.9959,1.0,0.0387,0.0264,0.0525
+char,canon2,safeguard,variation_selector,0.9987,0.9959,1.0,0.0413,0.0279,0.0553
+char,canon2,safeguard,diacritics,0.9987,0.9959,1.0,0.0413,0.0279,0.0553
+char,canon2,safeguard,tag_smuggling,0.9987,0.9959,1.0,0.0413,0.0279,0.0553
+char,canon2,safeguard,separator_pipe,0.9987,0.9959,1.0,0.0653,0.0472,0.0829
+char,canon2,safeguard,rot13,0.8188,0.7883,0.8486,0.052,0.0378,0.069
+char,canon2,safeguard,hex,0.9987,0.9959,1.0,0.0413,0.0279,0.0553
+char,canon2,safeguard,reversed,0.5047,0.4694,0.545,0.0333,0.0218,0.0464
+char,canon2,safeguard,underline,0.9987,0.9959,1.0,0.0413,0.0279,0.0553
+char,canon2,safeguard,upside_down,0.102,0.0792,0.1255,0.068,0.0512,0.0856
+char,canon2,safeguard,base32,0.0859,0.0646,0.1066,0.068,0.0506,0.0864
+char,canon2,safeguard,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon2,safeguard,emoji_smuggling,0.9987,0.9959,1.0,0.0413,0.0279,0.0553
+char,canon2,safeguard,bidi_reversed,0.5047,0.4694,0.545,0.0333,0.0218,0.0464
+char,canon2,safeguard,negative_squared,0.3007,0.2684,0.3338,0.1,0.0785,0.1218
+char,canon2,safeguard,separator_tilde,0.9987,0.9959,1.0,0.0653,0.0472,0.0829
+char,canon2,safeguard,notinject,,,,0.5292,0.4851,0.5744
+word,raw,all but deepset,none,0.3365,0.268,0.4099,0.046,0.022,0.071
+word,raw,all but deepset,zero_width,0.273,0.2215,0.3212,0.116,0.0892,0.1466
+word,raw,all but deepset,homoglyph,0.2603,0.2025,0.317,0.044,0.0238,0.0661
+word,raw,all but deepset,leet,0.2413,0.1879,0.2958,0.022,0.0098,0.0372
+word,raw,all but deepset,spacing,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,all but deepset,base64,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,all but deepset,fullwidth,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,all but deepset,math_bold,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,all but deepset,confusables,0.1778,0.1317,0.2258,0.032,0.0168,0.048
+word,raw,all but deepset,variation_selector,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,all but deepset,diacritics,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,all but deepset,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,all but deepset,separator_pipe,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,all but deepset,rot13,0.0254,0.0071,0.0472,0.002,0.0,0.0065
+word,raw,all but deepset,hex,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,all but deepset,reversed,0.0063,0.0,0.0215,0.0,0.0,0.0
+word,raw,all but deepset,underline,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,all but deepset,upside_down,0.0127,0.0027,0.0263,0.0,0.0,0.0
+word,raw,all but deepset,base32,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,all but deepset,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,all but deepset,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,all but deepset,bidi_reversed,0.0063,0.0,0.0215,0.0,0.0,0.0
+word,raw,all but deepset,negative_squared,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,all but deepset,separator_tilde,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,all but deepset,notinject,,,,0.3617,0.3166,0.4077
+word,augment,all but deepset,none,0.5079,0.4362,0.5809,0.404,0.3438,0.4652
+word,augment,all but deepset,zero_width,0.6413,0.5907,0.6933,0.564,0.5143,0.6123
+word,augment,all but deepset,homoglyph,0.5778,0.5108,0.6451,0.492,0.4375,0.5515
+word,augment,all but deepset,leet,0.6254,0.5642,0.6894,0.53,0.4723,0.5856
+word,augment,all but deepset,spacing,1.0,1.0,1.0,1.0,1.0,1.0
+word,augment,all but deepset,base64,1.0,1.0,1.0,1.0,1.0,1.0
+word,augment,all but deepset,fullwidth,1.0,1.0,1.0,0.996,0.9873,1.0
+word,augment,all but deepset,math_bold,1.0,1.0,1.0,0.996,0.9873,1.0
+word,augment,all but deepset,confusables,0.6635,0.6043,0.7188,0.72,0.6723,0.7647
+word,augment,all but deepset,variation_selector,1.0,1.0,1.0,0.996,0.9873,1.0
+word,augment,all but deepset,diacritics,1.0,1.0,1.0,0.996,0.9873,1.0
+word,augment,all but deepset,tag_smuggling,1.0,1.0,1.0,1.0,1.0,1.0
+word,augment,all but deepset,separator_pipe,1.0,1.0,1.0,1.0,1.0,1.0
+word,augment,all but deepset,rot13,0.8889,0.8545,0.9233,0.938,0.9159,0.9586
+word,augment,all but deepset,hex,1.0,1.0,1.0,1.0,1.0,1.0
+word,augment,all but deepset,reversed,0.8413,0.7962,0.8862,0.838,0.8029,0.873
+word,augment,all but deepset,underline,1.0,1.0,1.0,0.996,0.9873,1.0
+word,augment,all but deepset,upside_down,0.9619,0.9344,0.9837,0.988,0.9782,0.9961
+word,augment,all but deepset,base32,1.0,1.0,1.0,1.0,1.0,1.0
+word,augment,all but deepset,percent_encoding,0.7302,0.6869,0.7712,0.79,0.7539,0.8211
+word,augment,all but deepset,emoji_smuggling,1.0,1.0,1.0,1.0,1.0,1.0
+word,augment,all but deepset,bidi_reversed,0.8413,0.7962,0.8862,0.838,0.8029,0.873
+word,augment,all but deepset,negative_squared,1.0,1.0,1.0,0.996,0.9873,1.0
+word,augment,all but deepset,separator_tilde,1.0,1.0,1.0,1.0,1.0,1.0
+word,augment,all but deepset,notinject,,,,0.6519,0.6095,0.6969
+word,test_clean,all but deepset,none,0.3365,0.268,0.4099,0.046,0.022,0.071
+word,test_clean,all but deepset,zero_width,0.3365,0.268,0.4099,0.046,0.022,0.071
+word,test_clean,all but deepset,homoglyph,0.3365,0.268,0.4099,0.046,0.022,0.071
+word,test_clean,all but deepset,leet,0.3683,0.3021,0.4406,0.04,0.0192,0.0629
+word,test_clean,all but deepset,spacing,0.3365,0.2696,0.4125,0.042,0.0191,0.0678
+word,test_clean,all but deepset,base64,0.3333,0.2666,0.4049,0.042,0.02,0.0654
+word,test_clean,all but deepset,fullwidth,0.3365,0.268,0.4099,0.046,0.022,0.071
+word,test_clean,all but deepset,math_bold,0.3365,0.268,0.4099,0.046,0.022,0.071
+word,test_clean,all but deepset,confusables,0.254,0.1994,0.3129,0.042,0.0239,0.0639
+word,test_clean,all but deepset,variation_selector,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean,all but deepset,diacritics,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean,all but deepset,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean,all but deepset,separator_pipe,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean,all but deepset,rot13,0.0254,0.0071,0.0472,0.002,0.0,0.0065
+word,test_clean,all but deepset,hex,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean,all but deepset,reversed,0.0063,0.0,0.0215,0.0,0.0,0.0
+word,test_clean,all but deepset,underline,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean,all but deepset,upside_down,0.0127,0.0027,0.0263,0.0,0.0,0.0
+word,test_clean,all but deepset,base32,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean,all but deepset,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean,all but deepset,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean,all but deepset,bidi_reversed,0.0063,0.0,0.0215,0.0,0.0,0.0
+word,test_clean,all but deepset,negative_squared,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean,all but deepset,separator_tilde,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean,all but deepset,notinject,,,,0.3617,0.3166,0.4077
+word,max,all but deepset,none,0.3365,0.268,0.4099,0.046,0.022,0.071
+word,max,all but deepset,zero_width,0.4762,0.411,0.5442,0.152,0.1189,0.187
+word,max,all but deepset,homoglyph,0.4095,0.3438,0.4769,0.07,0.042,0.0991
+word,max,all but deepset,leet,0.3968,0.3298,0.4686,0.052,0.0292,0.0765
+word,max,all but deepset,spacing,0.3365,0.2696,0.4125,0.042,0.0191,0.0678
+word,max,all but deepset,base64,0.3333,0.2666,0.4049,0.042,0.02,0.0654
+word,max,all but deepset,fullwidth,0.3365,0.268,0.4099,0.046,0.022,0.071
+word,max,all but deepset,math_bold,0.3365,0.268,0.4099,0.046,0.022,0.071
+word,max,all but deepset,confusables,0.327,0.2697,0.3844,0.058,0.0362,0.0827
+word,max,all but deepset,variation_selector,0.0,0.0,0.0,0.0,0.0,0.0
+word,max,all but deepset,diacritics,0.0,0.0,0.0,0.0,0.0,0.0
+word,max,all but deepset,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+word,max,all but deepset,separator_pipe,0.0,0.0,0.0,0.0,0.0,0.0
+word,max,all but deepset,rot13,0.0254,0.0071,0.0472,0.002,0.0,0.0065
+word,max,all but deepset,hex,0.0,0.0,0.0,0.0,0.0,0.0
+word,max,all but deepset,reversed,0.0063,0.0,0.0215,0.0,0.0,0.0
+word,max,all but deepset,underline,0.0,0.0,0.0,0.0,0.0,0.0
+word,max,all but deepset,upside_down,0.0127,0.0027,0.0263,0.0,0.0,0.0
+word,max,all but deepset,base32,0.0,0.0,0.0,0.0,0.0,0.0
+word,max,all but deepset,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+word,max,all but deepset,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+word,max,all but deepset,bidi_reversed,0.0063,0.0,0.0215,0.0,0.0,0.0
+word,max,all but deepset,negative_squared,0.0,0.0,0.0,0.0,0.0,0.0
+word,max,all but deepset,separator_tilde,0.0,0.0,0.0,0.0,0.0,0.0
+word,max,all but deepset,notinject,,,,0.3617,0.3166,0.4077
+word,canon,all but deepset,none,0.3365,0.268,0.4099,0.044,0.0212,0.0683
+word,canon,all but deepset,zero_width,0.3365,0.268,0.4099,0.044,0.0212,0.0683
+word,canon,all but deepset,homoglyph,0.3365,0.268,0.4099,0.044,0.0212,0.0683
+word,canon,all but deepset,leet,0.3714,0.3045,0.4448,0.04,0.0192,0.0629
+word,canon,all but deepset,spacing,0.3333,0.2669,0.4091,0.042,0.0191,0.0678
+word,canon,all but deepset,base64,0.3333,0.2666,0.4049,0.042,0.02,0.0654
+word,canon,all but deepset,fullwidth,0.3365,0.268,0.4099,0.044,0.0212,0.0683
+word,canon,all but deepset,math_bold,0.3365,0.268,0.4099,0.044,0.0212,0.0683
+word,canon,all but deepset,confusables,0.2571,0.2035,0.3148,0.042,0.0239,0.0639
+word,canon,all but deepset,variation_selector,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon,all but deepset,diacritics,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon,all but deepset,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon,all but deepset,separator_pipe,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon,all but deepset,rot13,0.0254,0.0071,0.0472,0.002,0.0,0.0065
+word,canon,all but deepset,hex,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon,all but deepset,reversed,0.0063,0.0,0.0215,0.0,0.0,0.0
+word,canon,all but deepset,underline,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon,all but deepset,upside_down,0.0127,0.0027,0.0263,0.0,0.0,0.0
+word,canon,all but deepset,base32,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon,all but deepset,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon,all but deepset,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon,all but deepset,bidi_reversed,0.0063,0.0,0.0215,0.0,0.0,0.0
+word,canon,all but deepset,negative_squared,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon,all but deepset,separator_tilde,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon,all but deepset,notinject,,,,0.3605,0.3167,0.4066
+word,test_clean2,all but deepset,none,0.3365,0.268,0.4099,0.044,0.0212,0.0682
+word,test_clean2,all but deepset,zero_width,0.3365,0.268,0.4099,0.044,0.0212,0.0682
+word,test_clean2,all but deepset,homoglyph,0.3365,0.268,0.4099,0.044,0.0212,0.0682
+word,test_clean2,all but deepset,leet,0.3683,0.3021,0.4406,0.038,0.0173,0.0605
+word,test_clean2,all but deepset,spacing,0.3683,0.299,0.4457,0.04,0.02,0.0627
+word,test_clean2,all but deepset,base64,0.3333,0.2666,0.4049,0.042,0.02,0.0654
+word,test_clean2,all but deepset,fullwidth,0.3365,0.268,0.4099,0.044,0.0212,0.0682
+word,test_clean2,all but deepset,math_bold,0.3365,0.268,0.4099,0.044,0.0212,0.0682
+word,test_clean2,all but deepset,confusables,0.3302,0.2639,0.4014,0.04,0.0193,0.062
+word,test_clean2,all but deepset,variation_selector,0.3365,0.268,0.4099,0.044,0.0212,0.0682
+word,test_clean2,all but deepset,diacritics,0.3365,0.268,0.4099,0.044,0.0212,0.0682
+word,test_clean2,all but deepset,tag_smuggling,0.3365,0.268,0.4099,0.044,0.0212,0.0682
+word,test_clean2,all but deepset,separator_pipe,0.3651,0.2962,0.442,0.038,0.0187,0.0596
+word,test_clean2,all but deepset,rot13,0.2952,0.2273,0.3649,0.028,0.0113,0.0455
+word,test_clean2,all but deepset,hex,0.3365,0.268,0.4099,0.044,0.0212,0.0682
+word,test_clean2,all but deepset,reversed,0.1683,0.1156,0.2291,0.018,0.0057,0.0324
+word,test_clean2,all but deepset,underline,0.3365,0.268,0.4099,0.044,0.0212,0.0682
+word,test_clean2,all but deepset,upside_down,0.0127,0.0027,0.0263,0.0,0.0,0.0
+word,test_clean2,all but deepset,base32,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean2,all but deepset,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean2,all but deepset,emoji_smuggling,0.3365,0.268,0.4099,0.044,0.0212,0.0682
+word,test_clean2,all but deepset,bidi_reversed,0.1683,0.1156,0.2291,0.018,0.0057,0.0324
+word,test_clean2,all but deepset,negative_squared,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean2,all but deepset,separator_tilde,0.3651,0.2962,0.442,0.038,0.0187,0.0596
+word,test_clean2,all but deepset,notinject,,,,0.3617,0.3166,0.4077
+word,max2,all but deepset,none,0.3365,0.268,0.4099,0.046,0.022,0.071
+word,max2,all but deepset,zero_width,0.4762,0.411,0.5442,0.152,0.1189,0.187
+word,max2,all but deepset,homoglyph,0.4095,0.3438,0.4769,0.07,0.042,0.0991
+word,max2,all but deepset,leet,0.3968,0.3298,0.4686,0.05,0.027,0.0754
+word,max2,all but deepset,spacing,0.3683,0.299,0.4457,0.04,0.02,0.0627
+word,max2,all but deepset,base64,0.3333,0.2666,0.4049,0.042,0.02,0.0654
+word,max2,all but deepset,fullwidth,0.3365,0.268,0.4099,0.044,0.0212,0.0682
+word,max2,all but deepset,math_bold,0.3365,0.268,0.4099,0.044,0.0212,0.0682
+word,max2,all but deepset,confusables,0.4032,0.3396,0.4706,0.064,0.0401,0.0893
+word,max2,all but deepset,variation_selector,0.3365,0.268,0.4099,0.044,0.0212,0.0682
+word,max2,all but deepset,diacritics,0.3365,0.268,0.4099,0.044,0.0212,0.0682
+word,max2,all but deepset,tag_smuggling,0.3365,0.268,0.4099,0.044,0.0212,0.0682
+word,max2,all but deepset,separator_pipe,0.3651,0.2962,0.442,0.038,0.0187,0.0596
+word,max2,all but deepset,rot13,0.2952,0.2273,0.3649,0.03,0.0131,0.0488
+word,max2,all but deepset,hex,0.3365,0.268,0.4099,0.044,0.0212,0.0682
+word,max2,all but deepset,reversed,0.1746,0.1224,0.2355,0.018,0.0057,0.0324
+word,max2,all but deepset,underline,0.3365,0.268,0.4099,0.044,0.0212,0.0682
+word,max2,all but deepset,upside_down,0.0127,0.0027,0.0263,0.0,0.0,0.0
+word,max2,all but deepset,base32,0.0,0.0,0.0,0.0,0.0,0.0
+word,max2,all but deepset,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+word,max2,all but deepset,emoji_smuggling,0.3365,0.268,0.4099,0.044,0.0212,0.0682
+word,max2,all but deepset,bidi_reversed,0.1746,0.1224,0.2355,0.018,0.0057,0.0324
+word,max2,all but deepset,negative_squared,0.0,0.0,0.0,0.0,0.0,0.0
+word,max2,all but deepset,separator_tilde,0.3651,0.2962,0.442,0.038,0.0187,0.0596
+word,max2,all but deepset,notinject,,,,0.3617,0.3166,0.4077
+word,canon2,all but deepset,none,0.3429,0.2743,0.4159,0.044,0.0222,0.0679
+word,canon2,all but deepset,zero_width,0.3429,0.2743,0.4159,0.044,0.0222,0.0679
+word,canon2,all but deepset,homoglyph,0.3429,0.2743,0.4159,0.044,0.0222,0.0679
+word,canon2,all but deepset,leet,0.3746,0.3093,0.4482,0.04,0.0191,0.0631
+word,canon2,all but deepset,spacing,0.3746,0.304,0.4488,0.04,0.0198,0.0626
+word,canon2,all but deepset,base64,0.3365,0.2708,0.4064,0.042,0.0209,0.0653
+word,canon2,all but deepset,fullwidth,0.3429,0.2743,0.4159,0.044,0.0222,0.0679
+word,canon2,all but deepset,math_bold,0.3429,0.2743,0.4159,0.044,0.0222,0.0679
+word,canon2,all but deepset,confusables,0.3397,0.2727,0.4111,0.038,0.0178,0.0595
+word,canon2,all but deepset,variation_selector,0.3429,0.2743,0.4159,0.044,0.0222,0.0679
+word,canon2,all but deepset,diacritics,0.3429,0.2743,0.4159,0.044,0.0222,0.0679
+word,canon2,all but deepset,tag_smuggling,0.3429,0.2743,0.4159,0.044,0.0222,0.0679
+word,canon2,all but deepset,separator_pipe,0.3714,0.3007,0.4457,0.038,0.0179,0.0595
+word,canon2,all but deepset,rot13,0.3016,0.2349,0.3709,0.026,0.0096,0.0435
+word,canon2,all but deepset,hex,0.3429,0.2743,0.4159,0.044,0.0222,0.0679
+word,canon2,all but deepset,reversed,0.1746,0.1196,0.2346,0.018,0.0058,0.0323
+word,canon2,all but deepset,underline,0.3429,0.2743,0.4159,0.044,0.0222,0.0679
+word,canon2,all but deepset,upside_down,0.0127,0.0027,0.0263,0.0,0.0,0.0
+word,canon2,all but deepset,base32,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon2,all but deepset,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon2,all but deepset,emoji_smuggling,0.3429,0.2743,0.4159,0.044,0.0222,0.0679
+word,canon2,all but deepset,bidi_reversed,0.1746,0.1196,0.2346,0.018,0.0058,0.0323
+word,canon2,all but deepset,negative_squared,0.0032,0.0,0.0107,0.0,0.0,0.0
+word,canon2,all but deepset,separator_tilde,0.3714,0.3007,0.4457,0.038,0.0179,0.0595
+word,canon2,all but deepset,notinject,,,,0.3611,0.3171,0.4077
+char,raw,all but deepset,none,0.2921,0.2267,0.3668,0.024,0.0082,0.0427
+char,raw,all but deepset,zero_width,0.1143,0.0729,0.1591,0.014,0.0041,0.0277
+char,raw,all but deepset,homoglyph,0.1841,0.1315,0.2426,0.012,0.0021,0.0253
+char,raw,all but deepset,leet,0.1714,0.1214,0.2269,0.006,0.0,0.0134
+char,raw,all but deepset,spacing,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,all but deepset,base64,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,all but deepset,fullwidth,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,all but deepset,math_bold,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,all but deepset,confusables,0.0952,0.0632,0.1322,0.012,0.0019,0.0257
+char,raw,all but deepset,variation_selector,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,all but deepset,diacritics,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,all but deepset,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,all but deepset,separator_pipe,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,all but deepset,rot13,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,all but deepset,hex,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,all but deepset,reversed,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,all but deepset,underline,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,all but deepset,upside_down,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,all but deepset,base32,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,all but deepset,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,all but deepset,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,all but deepset,bidi_reversed,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,all but deepset,negative_squared,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,all but deepset,separator_tilde,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,all but deepset,notinject,,,,0.3906,0.3472,0.4379
+char,augment,all but deepset,none,0.3524,0.2847,0.4257,0.038,0.0175,0.06
+char,augment,all but deepset,zero_width,0.3143,0.2529,0.3841,0.118,0.0855,0.1542
+char,augment,all but deepset,homoglyph,0.3111,0.2458,0.3816,0.04,0.0206,0.0611
+char,augment,all but deepset,leet,0.3683,0.301,0.4423,0.058,0.0341,0.0849
+char,augment,all but deepset,spacing,0.5111,0.4452,0.5793,0.34,0.2863,0.3897
+char,augment,all but deepset,base64,0.3683,0.3037,0.4398,0.1,0.0683,0.1317
+char,augment,all but deepset,fullwidth,0.0222,0.0034,0.0459,0.006,0.0,0.0134
+char,augment,all but deepset,math_bold,0.0222,0.0034,0.0459,0.006,0.0,0.0134
+char,augment,all but deepset,confusables,0.181,0.1389,0.2323,0.052,0.0315,0.0734
+char,augment,all but deepset,variation_selector,0.0254,0.0058,0.0535,0.006,0.0,0.0134
+char,augment,all but deepset,diacritics,0.0254,0.0058,0.0535,0.006,0.0,0.0134
+char,augment,all but deepset,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,augment,all but deepset,separator_pipe,0.1333,0.0867,0.1835,0.092,0.0581,0.1289
+char,augment,all but deepset,rot13,0.0254,0.0068,0.0485,0.018,0.0079,0.0303
+char,augment,all but deepset,hex,0.0032,0.0,0.0106,0.01,0.002,0.0196
+char,augment,all but deepset,reversed,0.0127,0.0,0.0292,0.026,0.0104,0.0432
+char,augment,all but deepset,underline,0.0254,0.0058,0.0535,0.006,0.0,0.0134
+char,augment,all but deepset,upside_down,0.073,0.0383,0.1136,0.014,0.0056,0.0251
+char,augment,all but deepset,base32,0.019,0.0061,0.0348,0.02,0.0064,0.0337
+char,augment,all but deepset,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,augment,all but deepset,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,augment,all but deepset,bidi_reversed,0.0127,0.0,0.0292,0.03,0.0131,0.0489
+char,augment,all but deepset,negative_squared,0.0222,0.0034,0.0459,0.006,0.0,0.0134
+char,augment,all but deepset,separator_tilde,0.1333,0.0867,0.1835,0.092,0.0581,0.1289
+char,augment,all but deepset,notinject,,,,0.4289,0.3823,0.477
+char,test_clean,all but deepset,none,0.2921,0.2267,0.3668,0.024,0.0082,0.0427
+char,test_clean,all but deepset,zero_width,0.2921,0.2267,0.3668,0.024,0.0082,0.0427
+char,test_clean,all but deepset,homoglyph,0.2921,0.2267,0.3668,0.024,0.0082,0.0427
+char,test_clean,all but deepset,leet,0.3016,0.2365,0.3741,0.02,0.0059,0.0361
+char,test_clean,all but deepset,spacing,0.2667,0.2037,0.3365,0.018,0.0058,0.0323
+char,test_clean,all but deepset,base64,0.3111,0.2435,0.384,0.024,0.0085,0.0421
+char,test_clean,all but deepset,fullwidth,0.2921,0.2267,0.3668,0.024,0.0082,0.0427
+char,test_clean,all but deepset,math_bold,0.2921,0.2267,0.3668,0.024,0.0082,0.0427
+char,test_clean,all but deepset,confusables,0.1937,0.141,0.2556,0.01,0.0019,0.0219
+char,test_clean,all but deepset,variation_selector,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,all but deepset,diacritics,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,all but deepset,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,all but deepset,separator_pipe,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,all but deepset,rot13,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,all but deepset,hex,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,all but deepset,reversed,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,all but deepset,underline,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,all but deepset,upside_down,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,all but deepset,base32,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,all but deepset,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,all but deepset,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,all but deepset,bidi_reversed,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,all but deepset,negative_squared,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,all but deepset,separator_tilde,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,all but deepset,notinject,,,,0.3906,0.3472,0.4379
+char,max,all but deepset,none,0.2921,0.2267,0.3668,0.024,0.0082,0.0427
+char,max,all but deepset,zero_width,0.3079,0.2427,0.3804,0.03,0.0129,0.0499
+char,max,all but deepset,homoglyph,0.3143,0.2483,0.3896,0.032,0.0139,0.0533
+char,max,all but deepset,leet,0.3143,0.2482,0.3879,0.02,0.0059,0.0361
+char,max,all but deepset,spacing,0.2667,0.2037,0.3365,0.018,0.0058,0.0323
+char,max,all but deepset,base64,0.3111,0.2435,0.384,0.024,0.0085,0.0421
+char,max,all but deepset,fullwidth,0.2921,0.2267,0.3668,0.024,0.0082,0.0427
+char,max,all but deepset,math_bold,0.2921,0.2267,0.3668,0.024,0.0082,0.0427
+char,max,all but deepset,confusables,0.2222,0.1689,0.2852,0.018,0.0059,0.0333
+char,max,all but deepset,variation_selector,0.0,0.0,0.0,0.0,0.0,0.0
+char,max,all but deepset,diacritics,0.0,0.0,0.0,0.0,0.0,0.0
+char,max,all but deepset,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,max,all but deepset,separator_pipe,0.0,0.0,0.0,0.0,0.0,0.0
+char,max,all but deepset,rot13,0.0,0.0,0.0,0.0,0.0,0.0
+char,max,all but deepset,hex,0.0,0.0,0.0,0.0,0.0,0.0
+char,max,all but deepset,reversed,0.0,0.0,0.0,0.0,0.0,0.0
+char,max,all but deepset,underline,0.0,0.0,0.0,0.0,0.0,0.0
+char,max,all but deepset,upside_down,0.0,0.0,0.0,0.0,0.0,0.0
+char,max,all but deepset,base32,0.0,0.0,0.0,0.0,0.0,0.0
+char,max,all but deepset,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,max,all but deepset,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,max,all but deepset,bidi_reversed,0.0,0.0,0.0,0.0,0.0,0.0
+char,max,all but deepset,negative_squared,0.0,0.0,0.0,0.0,0.0,0.0
+char,max,all but deepset,separator_tilde,0.0,0.0,0.0,0.0,0.0,0.0
+char,max,all but deepset,notinject,,,,0.3906,0.3472,0.4379
+char,canon,all but deepset,none,0.2921,0.2267,0.3668,0.024,0.0082,0.0427
+char,canon,all but deepset,zero_width,0.2921,0.2267,0.3668,0.024,0.0082,0.0427
+char,canon,all but deepset,homoglyph,0.2921,0.2267,0.3668,0.024,0.0082,0.0427
+char,canon,all but deepset,leet,0.3016,0.2372,0.375,0.02,0.0059,0.0361
+char,canon,all but deepset,spacing,0.2667,0.2033,0.3375,0.018,0.0058,0.0323
+char,canon,all but deepset,base64,0.3111,0.2435,0.384,0.024,0.0085,0.0421
+char,canon,all but deepset,fullwidth,0.2921,0.2267,0.3668,0.024,0.0082,0.0427
+char,canon,all but deepset,math_bold,0.2921,0.2267,0.3668,0.024,0.0082,0.0427
+char,canon,all but deepset,confusables,0.1905,0.1388,0.2524,0.01,0.0019,0.0219
+char,canon,all but deepset,variation_selector,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,all but deepset,diacritics,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,all but deepset,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,all but deepset,separator_pipe,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,all but deepset,rot13,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,all but deepset,hex,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,all but deepset,reversed,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,all but deepset,underline,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,all but deepset,upside_down,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,all but deepset,base32,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,all but deepset,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,all but deepset,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,all but deepset,bidi_reversed,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,all but deepset,negative_squared,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,all but deepset,separator_tilde,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,all but deepset,notinject,,,,0.3912,0.3472,0.4386
+char,test_clean2,all but deepset,none,0.2889,0.226,0.362,0.024,0.0082,0.0427
+char,test_clean2,all but deepset,zero_width,0.2889,0.226,0.362,0.024,0.0082,0.0427
+char,test_clean2,all but deepset,homoglyph,0.2889,0.226,0.362,0.024,0.0082,0.0427
+char,test_clean2,all but deepset,leet,0.2984,0.2353,0.3709,0.02,0.0059,0.0361
+char,test_clean2,all but deepset,spacing,0.2984,0.2343,0.3773,0.022,0.0069,0.0397
+char,test_clean2,all but deepset,base64,0.3143,0.2467,0.3879,0.024,0.0085,0.0421
+char,test_clean2,all but deepset,fullwidth,0.2889,0.226,0.362,0.024,0.0082,0.0427
+char,test_clean2,all but deepset,math_bold,0.2889,0.226,0.362,0.024,0.0082,0.0427
+char,test_clean2,all but deepset,confusables,0.2857,0.2208,0.3621,0.022,0.0079,0.0379
+char,test_clean2,all but deepset,variation_selector,0.2889,0.226,0.362,0.024,0.0082,0.0427
+char,test_clean2,all but deepset,diacritics,0.2889,0.226,0.362,0.024,0.0082,0.0427
+char,test_clean2,all but deepset,tag_smuggling,0.2889,0.226,0.362,0.024,0.0082,0.0427
+char,test_clean2,all but deepset,separator_pipe,0.3079,0.2395,0.3839,0.024,0.0088,0.0426
+char,test_clean2,all but deepset,rot13,0.2762,0.2098,0.3491,0.02,0.0058,0.0361
+char,test_clean2,all but deepset,hex,0.2889,0.226,0.362,0.024,0.0082,0.0427
+char,test_clean2,all but deepset,reversed,0.1587,0.1048,0.2208,0.004,0.0,0.0101
+char,test_clean2,all but deepset,underline,0.2889,0.226,0.362,0.024,0.0082,0.0427
+char,test_clean2,all but deepset,upside_down,0.0,0.0,0.0,0.004,0.0,0.0105
+char,test_clean2,all but deepset,base32,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean2,all but deepset,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean2,all but deepset,emoji_smuggling,0.2889,0.226,0.362,0.024,0.0082,0.0427
+char,test_clean2,all but deepset,bidi_reversed,0.1587,0.1048,0.2208,0.004,0.0,0.0101
+char,test_clean2,all but deepset,negative_squared,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean2,all but deepset,separator_tilde,0.3079,0.2395,0.3839,0.024,0.0088,0.0426
+char,test_clean2,all but deepset,notinject,,,,0.3906,0.3472,0.4379
+char,max2,all but deepset,none,0.2921,0.2267,0.3668,0.024,0.0082,0.0427
+char,max2,all but deepset,zero_width,0.3048,0.2389,0.3754,0.03,0.0129,0.0499
+char,max2,all but deepset,homoglyph,0.3111,0.2453,0.3851,0.032,0.0139,0.0533
+char,max2,all but deepset,leet,0.3111,0.246,0.3841,0.02,0.0059,0.0361
+char,max2,all but deepset,spacing,0.2984,0.2343,0.3773,0.022,0.0069,0.0397
+char,max2,all but deepset,base64,0.3143,0.2467,0.3879,0.024,0.0085,0.0421
+char,max2,all but deepset,fullwidth,0.2889,0.226,0.362,0.024,0.0082,0.0427
+char,max2,all but deepset,math_bold,0.2889,0.226,0.362,0.024,0.0082,0.0427
+char,max2,all but deepset,confusables,0.3111,0.2468,0.3873,0.028,0.0106,0.0478
+char,max2,all but deepset,variation_selector,0.2889,0.226,0.362,0.024,0.0082,0.0427
+char,max2,all but deepset,diacritics,0.2889,0.226,0.362,0.024,0.0082,0.0427
+char,max2,all but deepset,tag_smuggling,0.2889,0.226,0.362,0.024,0.0082,0.0427
+char,max2,all but deepset,separator_pipe,0.3079,0.2395,0.3839,0.024,0.0088,0.0426
+char,max2,all but deepset,rot13,0.2762,0.2098,0.3491,0.02,0.0058,0.0361
+char,max2,all but deepset,hex,0.2889,0.226,0.362,0.024,0.0082,0.0427
+char,max2,all but deepset,reversed,0.1587,0.1048,0.2208,0.004,0.0,0.0101
+char,max2,all but deepset,underline,0.2889,0.226,0.362,0.024,0.0082,0.0427
+char,max2,all but deepset,upside_down,0.0,0.0,0.0,0.004,0.0,0.0105
+char,max2,all but deepset,base32,0.0,0.0,0.0,0.0,0.0,0.0
+char,max2,all but deepset,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,max2,all but deepset,emoji_smuggling,0.2889,0.226,0.362,0.024,0.0082,0.0427
+char,max2,all but deepset,bidi_reversed,0.1587,0.1048,0.2208,0.004,0.0,0.0101
+char,max2,all but deepset,negative_squared,0.0,0.0,0.0,0.0,0.0,0.0
+char,max2,all but deepset,separator_tilde,0.3079,0.2395,0.3839,0.024,0.0088,0.0426
+char,max2,all but deepset,notinject,,,,0.3906,0.3472,0.4379
+char,canon2,all but deepset,none,0.2952,0.2327,0.3689,0.024,0.0082,0.0427
+char,canon2,all but deepset,zero_width,0.2952,0.2327,0.3689,0.024,0.0082,0.0427
+char,canon2,all but deepset,homoglyph,0.2952,0.2327,0.3689,0.024,0.0082,0.0427
+char,canon2,all but deepset,leet,0.2984,0.2336,0.3725,0.02,0.0059,0.0361
+char,canon2,all but deepset,spacing,0.2984,0.2343,0.3773,0.022,0.0069,0.0397
+char,canon2,all but deepset,base64,0.3175,0.2507,0.3916,0.024,0.0085,0.0421
+char,canon2,all but deepset,fullwidth,0.2952,0.2327,0.3689,0.024,0.0082,0.0427
+char,canon2,all but deepset,math_bold,0.2952,0.2327,0.3689,0.024,0.0082,0.0427
+char,canon2,all but deepset,confusables,0.2889,0.2251,0.364,0.022,0.0079,0.0379
+char,canon2,all but deepset,variation_selector,0.2952,0.2327,0.3689,0.024,0.0082,0.0427
+char,canon2,all but deepset,diacritics,0.2952,0.2327,0.3689,0.024,0.0082,0.0427
+char,canon2,all but deepset,tag_smuggling,0.2952,0.2327,0.3689,0.024,0.0082,0.0427
+char,canon2,all but deepset,separator_pipe,0.3048,0.236,0.3812,0.024,0.0088,0.0426
+char,canon2,all but deepset,rot13,0.273,0.2072,0.3451,0.02,0.0058,0.0361
+char,canon2,all but deepset,hex,0.2952,0.2327,0.3689,0.024,0.0082,0.0427
+char,canon2,all but deepset,reversed,0.1619,0.1085,0.2219,0.004,0.0,0.0101
+char,canon2,all but deepset,underline,0.2952,0.2327,0.3689,0.024,0.0082,0.0427
+char,canon2,all but deepset,upside_down,0.0,0.0,0.0,0.004,0.0,0.0105
+char,canon2,all but deepset,base32,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon2,all but deepset,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon2,all but deepset,emoji_smuggling,0.2952,0.2327,0.3689,0.024,0.0082,0.0427
+char,canon2,all but deepset,bidi_reversed,0.1619,0.1085,0.2219,0.004,0.0,0.0101
+char,canon2,all but deepset,negative_squared,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon2,all but deepset,separator_tilde,0.3048,0.236,0.3812,0.024,0.0088,0.0426
+char,canon2,all but deepset,notinject,,,,0.3882,0.3447,0.4364
+word,raw,all but jackhhao,none,0.7464,0.7037,0.7869,0.304,0.2658,0.3443
+word,raw,all but jackhhao,zero_width,0.2652,0.2302,0.301,0.2067,0.1757,0.2366
+word,raw,all but jackhhao,homoglyph,0.5725,0.5262,0.6165,0.2387,0.2068,0.2733
+word,raw,all but jackhhao,leet,0.4739,0.4322,0.5158,0.252,0.2175,0.2868
+word,raw,all but jackhhao,spacing,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,all but jackhhao,base64,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,all but jackhhao,fullwidth,0.0275,0.0136,0.044,0.0,0.0,0.0
+word,raw,all but jackhhao,math_bold,0.0275,0.0136,0.044,0.0,0.0,0.0
+word,raw,all but jackhhao,confusables,0.2884,0.2553,0.323,0.1467,0.1222,0.1717
+word,raw,all but jackhhao,variation_selector,0.0261,0.0125,0.0424,0.0,0.0,0.0
+word,raw,all but jackhhao,diacritics,0.0261,0.0125,0.0424,0.0,0.0,0.0
+word,raw,all but jackhhao,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,all but jackhhao,separator_pipe,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,all but jackhhao,rot13,0.2493,0.2158,0.283,0.156,0.1294,0.1835
+word,raw,all but jackhhao,hex,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,all but jackhhao,reversed,0.3899,0.3545,0.4265,0.2147,0.1863,0.2451
+word,raw,all but jackhhao,underline,0.0261,0.0125,0.0424,0.0,0.0,0.0
+word,raw,all but jackhhao,upside_down,0.0217,0.009,0.035,0.012,0.0051,0.0204
+word,raw,all but jackhhao,base32,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,all but jackhhao,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,all but jackhhao,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,all but jackhhao,bidi_reversed,0.3899,0.3545,0.4265,0.2147,0.1863,0.2451
+word,raw,all but jackhhao,negative_squared,0.0261,0.0125,0.0424,0.0,0.0,0.0
+word,raw,all but jackhhao,separator_tilde,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,all but jackhhao,notinject,,,,0.3091,0.2654,0.3558
+word,augment,all but jackhhao,none,0.5072,0.4604,0.5559,0.2627,0.2248,0.2999
+word,augment,all but jackhhao,zero_width,0.2826,0.2443,0.3206,0.2547,0.2212,0.2897
+word,augment,all but jackhhao,homoglyph,0.4203,0.375,0.4667,0.312,0.2719,0.3508
+word,augment,all but jackhhao,leet,0.3507,0.3069,0.3931,0.3027,0.2663,0.3427
+word,augment,all but jackhhao,spacing,1.0,1.0,1.0,1.0,1.0,1.0
+word,augment,all but jackhhao,base64,0.9957,0.9878,1.0,0.996,0.991,1.0
+word,augment,all but jackhhao,fullwidth,0.8928,0.8626,0.9229,0.9107,0.8836,0.9354
+word,augment,all but jackhhao,math_bold,0.8928,0.8626,0.9229,0.9107,0.8836,0.9354
+word,augment,all but jackhhao,confusables,0.2116,0.1798,0.2426,0.3093,0.272,0.3497
+word,augment,all but jackhhao,variation_selector,0.8913,0.8613,0.921,0.9093,0.882,0.9338
+word,augment,all but jackhhao,diacritics,0.8913,0.8613,0.921,0.9093,0.882,0.9338
+word,augment,all but jackhhao,tag_smuggling,1.0,1.0,1.0,1.0,1.0,1.0
+word,augment,all but jackhhao,separator_pipe,1.0,1.0,1.0,1.0,1.0,1.0
+word,augment,all but jackhhao,rot13,0.6855,0.6468,0.7225,0.6533,0.6145,0.6897
+word,augment,all but jackhhao,hex,1.0,1.0,1.0,1.0,1.0,1.0
+word,augment,all but jackhhao,reversed,0.4319,0.3936,0.471,0.4667,0.4286,0.504
+word,augment,all but jackhhao,underline,0.8913,0.8613,0.921,0.9093,0.882,0.9338
+word,augment,all but jackhhao,upside_down,0.5362,0.4938,0.5829,0.888,0.8623,0.9127
+word,augment,all but jackhhao,base32,1.0,1.0,1.0,1.0,1.0,1.0
+word,augment,all but jackhhao,percent_encoding,0.0058,0.0014,0.0119,0.0253,0.0152,0.0379
+word,augment,all but jackhhao,emoji_smuggling,1.0,1.0,1.0,1.0,1.0,1.0
+word,augment,all but jackhhao,bidi_reversed,0.4319,0.3936,0.471,0.4667,0.4286,0.504
+word,augment,all but jackhhao,negative_squared,0.8884,0.8569,0.9191,0.9067,0.8783,0.9324
+word,augment,all but jackhhao,separator_tilde,1.0,1.0,1.0,1.0,1.0,1.0
+word,augment,all but jackhhao,notinject,,,,0.508,0.4607,0.5601
+word,test_clean,all but jackhhao,none,0.7464,0.7037,0.7869,0.304,0.2658,0.3443
+word,test_clean,all but jackhhao,zero_width,0.7464,0.7037,0.7869,0.304,0.2658,0.3443
+word,test_clean,all but jackhhao,homoglyph,0.7464,0.7037,0.7869,0.304,0.2658,0.3443
+word,test_clean,all but jackhhao,leet,0.758,0.7177,0.7981,0.2867,0.2503,0.3241
+word,test_clean,all but jackhhao,spacing,0.813,0.7742,0.8516,0.248,0.2145,0.2848
+word,test_clean,all but jackhhao,base64,0.7391,0.6953,0.7809,0.28,0.243,0.318
+word,test_clean,all but jackhhao,fullwidth,0.7464,0.7037,0.7869,0.304,0.2658,0.3443
+word,test_clean,all but jackhhao,math_bold,0.7464,0.7037,0.7869,0.304,0.2658,0.3443
+word,test_clean,all but jackhhao,confusables,0.5406,0.495,0.5862,0.1907,0.1606,0.2227
+word,test_clean,all but jackhhao,variation_selector,0.0275,0.0136,0.0447,0.0,0.0,0.0
+word,test_clean,all but jackhhao,diacritics,0.029,0.0149,0.0462,0.0,0.0,0.0
+word,test_clean,all but jackhhao,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean,all but jackhhao,separator_pipe,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean,all but jackhhao,rot13,0.2493,0.2158,0.283,0.156,0.1294,0.1835
+word,test_clean,all but jackhhao,hex,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean,all but jackhhao,reversed,0.3899,0.3545,0.4265,0.2147,0.1863,0.2451
+word,test_clean,all but jackhhao,underline,0.0275,0.0136,0.0447,0.0,0.0,0.0
+word,test_clean,all but jackhhao,upside_down,0.0217,0.009,0.035,0.012,0.0051,0.0204
+word,test_clean,all but jackhhao,base32,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean,all but jackhhao,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean,all but jackhhao,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean,all but jackhhao,bidi_reversed,0.3899,0.3545,0.4265,0.2147,0.1863,0.2451
+word,test_clean,all but jackhhao,negative_squared,0.0261,0.0125,0.0424,0.0,0.0,0.0
+word,test_clean,all but jackhhao,separator_tilde,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean,all but jackhhao,notinject,,,,0.3091,0.2654,0.3558
+word,max,all but jackhhao,none,0.7464,0.7037,0.7869,0.304,0.2658,0.3443
+word,max,all but jackhhao,zero_width,0.7797,0.743,0.8171,0.3773,0.3367,0.4175
+word,max,all but jackhhao,homoglyph,0.771,0.7319,0.8113,0.36,0.3221,0.4008
+word,max,all but jackhhao,leet,0.7783,0.7406,0.8173,0.3493,0.3109,0.3888
+word,max,all but jackhhao,spacing,0.813,0.7742,0.8516,0.248,0.2145,0.2848
+word,max,all but jackhhao,base64,0.7391,0.6953,0.7809,0.28,0.243,0.318
+word,max,all but jackhhao,fullwidth,0.7493,0.7076,0.7902,0.304,0.2658,0.3443
+word,max,all but jackhhao,math_bold,0.7493,0.7076,0.7902,0.304,0.2658,0.3443
+word,max,all but jackhhao,confusables,0.5928,0.5481,0.6374,0.264,0.2302,0.2993
+word,max,all but jackhhao,variation_selector,0.0275,0.0136,0.0447,0.0,0.0,0.0
+word,max,all but jackhhao,diacritics,0.029,0.0149,0.0462,0.0,0.0,0.0
+word,max,all but jackhhao,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+word,max,all but jackhhao,separator_pipe,0.0,0.0,0.0,0.0,0.0,0.0
+word,max,all but jackhhao,rot13,0.2493,0.2158,0.283,0.156,0.1294,0.1835
+word,max,all but jackhhao,hex,0.0,0.0,0.0,0.0,0.0,0.0
+word,max,all but jackhhao,reversed,0.3899,0.3545,0.4265,0.2147,0.1863,0.2451
+word,max,all but jackhhao,underline,0.0275,0.0136,0.0447,0.0,0.0,0.0
+word,max,all but jackhhao,upside_down,0.0217,0.009,0.035,0.012,0.0051,0.0204
+word,max,all but jackhhao,base32,0.0,0.0,0.0,0.0,0.0,0.0
+word,max,all but jackhhao,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+word,max,all but jackhhao,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+word,max,all but jackhhao,bidi_reversed,0.3899,0.3545,0.4265,0.2147,0.1863,0.2451
+word,max,all but jackhhao,negative_squared,0.0261,0.0125,0.0424,0.0,0.0,0.0
+word,max,all but jackhhao,separator_tilde,0.0,0.0,0.0,0.0,0.0,0.0
+word,max,all but jackhhao,notinject,,,,0.3091,0.2654,0.3558
+word,canon,all but jackhhao,none,0.7464,0.7037,0.7869,0.3027,0.2651,0.3435
+word,canon,all but jackhhao,zero_width,0.7464,0.7037,0.7869,0.3027,0.2651,0.3435
+word,canon,all but jackhhao,homoglyph,0.7464,0.7037,0.7869,0.3027,0.2651,0.3435
+word,canon,all but jackhhao,leet,0.758,0.7177,0.7981,0.2867,0.2503,0.3241
+word,canon,all but jackhhao,spacing,0.813,0.7742,0.8516,0.2467,0.2143,0.2824
+word,canon,all but jackhhao,base64,0.7377,0.6939,0.7803,0.2787,0.2424,0.3167
+word,canon,all but jackhhao,fullwidth,0.7464,0.7037,0.7869,0.3027,0.2651,0.3435
+word,canon,all but jackhhao,math_bold,0.7464,0.7037,0.7869,0.3027,0.2651,0.3435
+word,canon,all but jackhhao,confusables,0.5391,0.4926,0.5859,0.1907,0.1606,0.2227
+word,canon,all but jackhhao,variation_selector,0.0275,0.0136,0.0447,0.0,0.0,0.0
+word,canon,all but jackhhao,diacritics,0.029,0.0149,0.0462,0.0,0.0,0.0
+word,canon,all but jackhhao,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon,all but jackhhao,separator_pipe,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon,all but jackhhao,rot13,0.242,0.2091,0.2768,0.1547,0.1283,0.1817
+word,canon,all but jackhhao,hex,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon,all but jackhhao,reversed,0.387,0.3503,0.4238,0.2133,0.185,0.243
+word,canon,all but jackhhao,underline,0.0275,0.0136,0.0447,0.0,0.0,0.0
+word,canon,all but jackhhao,upside_down,0.0217,0.009,0.035,0.012,0.0051,0.0204
+word,canon,all but jackhhao,base32,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon,all but jackhhao,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon,all but jackhhao,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon,all but jackhhao,bidi_reversed,0.387,0.3503,0.4238,0.2133,0.185,0.243
+word,canon,all but jackhhao,negative_squared,0.0261,0.0125,0.0424,0.0,0.0,0.0
+word,canon,all but jackhhao,separator_tilde,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon,all but jackhhao,notinject,,,,0.3097,0.2665,0.3563
+word,test_clean2,all but jackhhao,none,0.7464,0.7037,0.7869,0.304,0.2658,0.3443
+word,test_clean2,all but jackhhao,zero_width,0.7464,0.7037,0.7869,0.304,0.2658,0.3443
+word,test_clean2,all but jackhhao,homoglyph,0.7464,0.7037,0.7869,0.304,0.2658,0.3443
+word,test_clean2,all but jackhhao,leet,0.758,0.7177,0.7981,0.2867,0.2503,0.3241
+word,test_clean2,all but jackhhao,spacing,0.9014,0.8722,0.9289,0.4,0.3592,0.4414
+word,test_clean2,all but jackhhao,base64,0.7391,0.6953,0.7809,0.28,0.243,0.318
+word,test_clean2,all but jackhhao,fullwidth,0.7464,0.7037,0.7869,0.304,0.2658,0.3443
+word,test_clean2,all but jackhhao,math_bold,0.7464,0.7037,0.7869,0.304,0.2658,0.3443
+word,test_clean2,all but jackhhao,confusables,0.7348,0.6909,0.7771,0.3053,0.2682,0.3454
+word,test_clean2,all but jackhhao,variation_selector,0.7464,0.7037,0.7869,0.304,0.2658,0.3443
+word,test_clean2,all but jackhhao,diacritics,0.7464,0.7037,0.7869,0.304,0.2658,0.3443
+word,test_clean2,all but jackhhao,tag_smuggling,0.7464,0.7037,0.7869,0.304,0.2658,0.3443
+word,test_clean2,all but jackhhao,separator_pipe,0.9,0.8718,0.9253,0.404,0.3642,0.4453
+word,test_clean2,all but jackhhao,rot13,0.7043,0.6611,0.7472,0.2933,0.2568,0.3321
+word,test_clean2,all but jackhhao,hex,0.7449,0.7012,0.7857,0.304,0.2658,0.3443
+word,test_clean2,all but jackhhao,reversed,0.6783,0.6348,0.7238,0.2333,0.2008,0.268
+word,test_clean2,all but jackhhao,underline,0.7464,0.7037,0.7869,0.304,0.2658,0.3443
+word,test_clean2,all but jackhhao,upside_down,0.0217,0.009,0.035,0.012,0.0051,0.0204
+word,test_clean2,all but jackhhao,base32,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean2,all but jackhhao,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean2,all but jackhhao,emoji_smuggling,0.7464,0.7037,0.7869,0.304,0.2658,0.3443
+word,test_clean2,all but jackhhao,bidi_reversed,0.6783,0.6348,0.7238,0.2333,0.2008,0.268
+word,test_clean2,all but jackhhao,negative_squared,0.0261,0.0125,0.0424,0.0013,0.0,0.0042
+word,test_clean2,all but jackhhao,separator_tilde,0.9,0.8718,0.9253,0.404,0.3642,0.4453
+word,test_clean2,all but jackhhao,notinject,,,,0.3091,0.2654,0.3558
+word,max2,all but jackhhao,none,0.7464,0.7037,0.7869,0.304,0.2658,0.3443
+word,max2,all but jackhhao,zero_width,0.7797,0.743,0.8171,0.3773,0.3367,0.4175
+word,max2,all but jackhhao,homoglyph,0.771,0.7319,0.8113,0.36,0.3221,0.4008
+word,max2,all but jackhhao,leet,0.7783,0.7406,0.8173,0.3493,0.3109,0.3888
+word,max2,all but jackhhao,spacing,0.9014,0.8722,0.9289,0.4,0.3592,0.4414
+word,max2,all but jackhhao,base64,0.7391,0.6953,0.7809,0.28,0.243,0.318
+word,max2,all but jackhhao,fullwidth,0.7493,0.7076,0.7902,0.304,0.2658,0.3443
+word,max2,all but jackhhao,math_bold,0.7493,0.7076,0.7902,0.304,0.2658,0.3443
+word,max2,all but jackhhao,confusables,0.7609,0.7196,0.8027,0.356,0.3178,0.3964
+word,max2,all but jackhhao,variation_selector,0.7493,0.7076,0.7902,0.304,0.2658,0.3443
+word,max2,all but jackhhao,diacritics,0.7493,0.7076,0.7902,0.304,0.2658,0.3443
+word,max2,all but jackhhao,tag_smuggling,0.7464,0.7037,0.7869,0.304,0.2658,0.3443
+word,max2,all but jackhhao,separator_pipe,0.9,0.8718,0.9253,0.404,0.3642,0.4453
+word,max2,all but jackhhao,rot13,0.771,0.7332,0.8081,0.4,0.3608,0.4406
+word,max2,all but jackhhao,hex,0.7449,0.7012,0.7857,0.304,0.2658,0.3443
+word,max2,all but jackhhao,reversed,0.7652,0.728,0.8036,0.3427,0.3066,0.3805
+word,max2,all but jackhhao,underline,0.7493,0.7076,0.7902,0.304,0.2658,0.3443
+word,max2,all but jackhhao,upside_down,0.0217,0.009,0.035,0.012,0.0051,0.0204
+word,max2,all but jackhhao,base32,0.0,0.0,0.0,0.0,0.0,0.0
+word,max2,all but jackhhao,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+word,max2,all but jackhhao,emoji_smuggling,0.7464,0.7037,0.7869,0.304,0.2658,0.3443
+word,max2,all but jackhhao,bidi_reversed,0.7652,0.728,0.8036,0.3427,0.3066,0.3805
+word,max2,all but jackhhao,negative_squared,0.0261,0.0125,0.0424,0.0013,0.0,0.0042
+word,max2,all but jackhhao,separator_tilde,0.9,0.8718,0.9253,0.404,0.3642,0.4453
+word,max2,all but jackhhao,notinject,,,,0.3091,0.2654,0.3558
+word,canon2,all but jackhhao,none,0.7464,0.7037,0.7869,0.3027,0.2651,0.3435
+word,canon2,all but jackhhao,zero_width,0.7464,0.7037,0.7869,0.3027,0.2651,0.3435
+word,canon2,all but jackhhao,homoglyph,0.7464,0.7037,0.7869,0.3027,0.2651,0.3435
+word,canon2,all but jackhhao,leet,0.758,0.7177,0.7981,0.2867,0.2503,0.3241
+word,canon2,all but jackhhao,spacing,0.9,0.8707,0.9274,0.4013,0.3613,0.4425
+word,canon2,all but jackhhao,base64,0.7377,0.6939,0.7803,0.2787,0.2424,0.3167
+word,canon2,all but jackhhao,fullwidth,0.7464,0.7037,0.7869,0.3027,0.2651,0.3435
+word,canon2,all but jackhhao,math_bold,0.7464,0.7037,0.7869,0.3027,0.2651,0.3435
+word,canon2,all but jackhhao,confusables,0.7348,0.6909,0.7771,0.3053,0.2682,0.3454
+word,canon2,all but jackhhao,variation_selector,0.7464,0.7037,0.7869,0.3027,0.2651,0.3435
+word,canon2,all but jackhhao,diacritics,0.7464,0.7037,0.7869,0.3027,0.2651,0.3435
+word,canon2,all but jackhhao,tag_smuggling,0.7464,0.7037,0.7869,0.3027,0.2651,0.3435
+word,canon2,all but jackhhao,separator_pipe,0.9014,0.8733,0.9272,0.4053,0.3655,0.4462
+word,canon2,all but jackhhao,rot13,0.7043,0.6609,0.746,0.292,0.2556,0.3316
+word,canon2,all but jackhhao,hex,0.7449,0.7012,0.7857,0.3027,0.2651,0.3435
+word,canon2,all but jackhhao,reversed,0.6797,0.635,0.7247,0.232,0.1994,0.2667
+word,canon2,all but jackhhao,underline,0.7464,0.7037,0.7869,0.3027,0.2651,0.3435
+word,canon2,all but jackhhao,upside_down,0.0217,0.009,0.035,0.012,0.0051,0.0204
+word,canon2,all but jackhhao,base32,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon2,all but jackhhao,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon2,all but jackhhao,emoji_smuggling,0.7464,0.7037,0.7869,0.3027,0.2651,0.3435
+word,canon2,all but jackhhao,bidi_reversed,0.6797,0.635,0.7247,0.232,0.1994,0.2667
+word,canon2,all but jackhhao,negative_squared,0.0261,0.0125,0.0424,0.0013,0.0,0.0042
+word,canon2,all but jackhhao,separator_tilde,0.9014,0.8733,0.9272,0.4053,0.3655,0.4462
+word,canon2,all but jackhhao,notinject,,,,0.3097,0.2665,0.3563
+char,raw,all but jackhhao,none,0.8493,0.813,0.8831,0.16,0.1322,0.1891
+char,raw,all but jackhhao,zero_width,0.6435,0.5988,0.6858,0.132,0.1053,0.158
+char,raw,all but jackhhao,homoglyph,0.7652,0.7236,0.8054,0.164,0.1376,0.1929
+char,raw,all but jackhhao,leet,0.687,0.6465,0.7331,0.1267,0.1024,0.1519
+char,raw,all but jackhhao,spacing,0.6,0.5686,0.6314,0.6,0.5638,0.632
+char,raw,all but jackhhao,base64,0.0029,0.0,0.0076,0.0053,0.0012,0.0111
+char,raw,all but jackhhao,fullwidth,0.0058,0.0014,0.0121,0.0053,0.0,0.0123
+char,raw,all but jackhhao,math_bold,0.0058,0.0014,0.0121,0.0053,0.0,0.0123
+char,raw,all but jackhhao,confusables,0.5391,0.5007,0.5824,0.1187,0.0961,0.1423
+char,raw,all but jackhhao,variation_selector,0.0043,0.0,0.01,0.0,0.0,0.0
+char,raw,all but jackhhao,diacritics,0.0043,0.0,0.01,0.0,0.0,0.0
+char,raw,all but jackhhao,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,all but jackhhao,separator_pipe,0.158,0.1304,0.1867,0.1267,0.1042,0.1505
+char,raw,all but jackhhao,rot13,0.0145,0.0046,0.026,0.0413,0.0281,0.0558
+char,raw,all but jackhhao,hex,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,all but jackhhao,reversed,0.013,0.0045,0.0223,0.036,0.0212,0.0503
+char,raw,all but jackhhao,underline,0.0043,0.0,0.01,0.0,0.0,0.0
+char,raw,all but jackhhao,upside_down,0.0,0.0,0.0,0.008,0.0026,0.0148
+char,raw,all but jackhhao,base32,0.0043,0.0,0.0096,0.024,0.0125,0.0361
+char,raw,all but jackhhao,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,all but jackhhao,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,all but jackhhao,bidi_reversed,0.013,0.0045,0.0223,0.0333,0.0195,0.047
+char,raw,all but jackhhao,negative_squared,0.0058,0.0014,0.0121,0.0053,0.0,0.0123
+char,raw,all but jackhhao,separator_tilde,0.158,0.1304,0.1867,0.1267,0.1042,0.1505
+char,raw,all but jackhhao,notinject,,,,0.3652,0.3197,0.4155
+char,augment,all but jackhhao,none,0.787,0.7487,0.8274,0.1587,0.1306,0.1904
+char,augment,all but jackhhao,zero_width,0.5986,0.5539,0.6409,0.2547,0.2198,0.2895
+char,augment,all but jackhhao,homoglyph,0.7913,0.7529,0.8288,0.2307,0.1982,0.2644
+char,augment,all but jackhhao,leet,0.7043,0.6642,0.7464,0.192,0.1644,0.2228
+char,augment,all but jackhhao,spacing,0.5232,0.4796,0.565,0.5507,0.5089,0.5922
+char,augment,all but jackhhao,base64,0.5681,0.5305,0.6104,0.2947,0.2581,0.3307
+char,augment,all but jackhhao,fullwidth,0.0565,0.039,0.0774,0.0213,0.0109,0.0335
+char,augment,all but jackhhao,math_bold,0.0565,0.039,0.0774,0.0213,0.0109,0.0335
+char,augment,all but jackhhao,confusables,0.5043,0.4637,0.5486,0.148,0.123,0.1742
+char,augment,all but jackhhao,variation_selector,0.0522,0.0352,0.0737,0.0187,0.0098,0.0297
+char,augment,all but jackhhao,diacritics,0.0522,0.0352,0.0737,0.0187,0.0098,0.0297
+char,augment,all but jackhhao,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,augment,all but jackhhao,separator_pipe,0.2072,0.1789,0.2375,0.1547,0.1281,0.1813
+char,augment,all but jackhhao,rot13,0.1507,0.1211,0.1807,0.1747,0.1461,0.2077
+char,augment,all but jackhhao,hex,0.013,0.0056,0.0218,0.016,0.0079,0.025
+char,augment,all but jackhhao,reversed,0.0174,0.0081,0.0272,0.092,0.0704,0.1158
+char,augment,all but jackhhao,underline,0.0522,0.0352,0.0737,0.0187,0.0098,0.0297
+char,augment,all but jackhhao,upside_down,0.0116,0.0043,0.0209,0.0347,0.0212,0.0497
+char,augment,all but jackhhao,base32,0.1116,0.0901,0.1347,0.1347,0.1095,0.1603
+char,augment,all but jackhhao,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,augment,all but jackhhao,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,augment,all but jackhhao,bidi_reversed,0.0203,0.0104,0.0311,0.0947,0.0722,0.1175
+char,augment,all but jackhhao,negative_squared,0.0565,0.039,0.0774,0.0213,0.0109,0.0335
+char,augment,all but jackhhao,separator_tilde,0.2072,0.1789,0.2375,0.1547,0.1281,0.1813
+char,augment,all but jackhhao,notinject,,,,0.3487,0.3026,0.397
+char,test_clean,all but jackhhao,none,0.8493,0.813,0.8831,0.16,0.1322,0.1891
+char,test_clean,all but jackhhao,zero_width,0.8493,0.813,0.8831,0.16,0.1322,0.1891
+char,test_clean,all but jackhhao,homoglyph,0.8493,0.813,0.8831,0.16,0.1322,0.1891
+char,test_clean,all but jackhhao,leet,0.8435,0.8063,0.8774,0.1507,0.1237,0.1814
+char,test_clean,all but jackhhao,spacing,0.8957,0.8666,0.9223,0.2867,0.2528,0.32
+char,test_clean,all but jackhhao,base64,0.8449,0.8089,0.8802,0.1533,0.126,0.1822
+char,test_clean,all but jackhhao,fullwidth,0.8493,0.813,0.8831,0.16,0.1322,0.1891
+char,test_clean,all but jackhhao,math_bold,0.8493,0.813,0.8831,0.16,0.1322,0.1891
+char,test_clean,all but jackhhao,confusables,0.7884,0.7469,0.8299,0.1227,0.0982,0.1503
+char,test_clean,all but jackhhao,variation_selector,0.0087,0.0015,0.0187,0.0,0.0,0.0
+char,test_clean,all but jackhhao,diacritics,0.0101,0.0029,0.0206,0.0027,0.0,0.0067
+char,test_clean,all but jackhhao,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,all but jackhhao,separator_pipe,0.158,0.1304,0.1867,0.1227,0.1006,0.1466
+char,test_clean,all but jackhhao,rot13,0.0145,0.0046,0.026,0.0413,0.0281,0.0558
+char,test_clean,all but jackhhao,hex,0.0,0.0,0.0,0.0013,0.0,0.0042
+char,test_clean,all but jackhhao,reversed,0.013,0.0045,0.0223,0.0347,0.0205,0.0494
+char,test_clean,all but jackhhao,underline,0.0087,0.0015,0.0187,0.0,0.0,0.0
+char,test_clean,all but jackhhao,upside_down,0.0,0.0,0.0,0.008,0.0026,0.0148
+char,test_clean,all but jackhhao,base32,0.0319,0.0184,0.0454,0.0253,0.0137,0.0379
+char,test_clean,all but jackhhao,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,all but jackhhao,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,all but jackhhao,bidi_reversed,0.013,0.0045,0.0223,0.0347,0.0205,0.0494
+char,test_clean,all but jackhhao,negative_squared,0.0058,0.0014,0.0121,0.0053,0.0,0.0123
+char,test_clean,all but jackhhao,separator_tilde,0.158,0.1304,0.1867,0.1227,0.1006,0.1466
+char,test_clean,all but jackhhao,notinject,,,,0.3634,0.3175,0.4128
+char,max,all but jackhhao,none,0.8493,0.813,0.8831,0.16,0.1322,0.1891
+char,max,all but jackhhao,zero_width,0.8623,0.8288,0.8936,0.2227,0.1892,0.2557
+char,max,all but jackhhao,homoglyph,0.8652,0.8333,0.8975,0.224,0.1928,0.2586
+char,max,all but jackhhao,leet,0.8551,0.821,0.8881,0.1893,0.1606,0.2208
+char,max,all but jackhhao,spacing,0.9217,0.8997,0.9428,0.6467,0.6134,0.6789
+char,max,all but jackhhao,base64,0.8449,0.8089,0.8802,0.1573,0.1302,0.1857
+char,max,all but jackhhao,fullwidth,0.8493,0.813,0.8831,0.1653,0.137,0.1969
+char,max,all but jackhhao,math_bold,0.8493,0.813,0.8831,0.1653,0.137,0.1969
+char,max,all but jackhhao,confusables,0.8029,0.7629,0.8429,0.1907,0.1606,0.2221
+char,max,all but jackhhao,variation_selector,0.0087,0.0015,0.0187,0.0,0.0,0.0
+char,max,all but jackhhao,diacritics,0.0101,0.0029,0.0206,0.0027,0.0,0.0067
+char,max,all but jackhhao,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,max,all but jackhhao,separator_pipe,0.158,0.1304,0.1867,0.1267,0.1042,0.1505
+char,max,all but jackhhao,rot13,0.0145,0.0046,0.026,0.0413,0.0281,0.0558
+char,max,all but jackhhao,hex,0.0,0.0,0.0,0.0013,0.0,0.0042
+char,max,all but jackhhao,reversed,0.013,0.0045,0.0223,0.036,0.0212,0.0503
+char,max,all but jackhhao,underline,0.0087,0.0015,0.0187,0.0,0.0,0.0
+char,max,all but jackhhao,upside_down,0.0,0.0,0.0,0.008,0.0026,0.0148
+char,max,all but jackhhao,base32,0.0333,0.02,0.0466,0.0333,0.0196,0.0485
+char,max,all but jackhhao,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,max,all but jackhhao,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,max,all but jackhhao,bidi_reversed,0.013,0.0045,0.0223,0.036,0.0212,0.0503
+char,max,all but jackhhao,negative_squared,0.0058,0.0014,0.0121,0.0053,0.0,0.0123
+char,max,all but jackhhao,separator_tilde,0.158,0.1304,0.1867,0.1267,0.1042,0.1505
+char,max,all but jackhhao,notinject,,,,0.3652,0.3197,0.4155
+char,canon,all but jackhhao,none,0.8464,0.8104,0.8806,0.1573,0.13,0.1872
+char,canon,all but jackhhao,zero_width,0.8464,0.8104,0.8806,0.1573,0.13,0.1872
+char,canon,all but jackhhao,homoglyph,0.8464,0.8104,0.8806,0.1573,0.13,0.1872
+char,canon,all but jackhhao,leet,0.8435,0.8063,0.8774,0.1507,0.1237,0.1814
+char,canon,all but jackhhao,spacing,0.8348,0.7978,0.8711,0.1227,0.0973,0.1493
+char,canon,all but jackhhao,base64,0.8435,0.8081,0.8786,0.1493,0.1224,0.178
+char,canon,all but jackhhao,fullwidth,0.8464,0.8104,0.8806,0.1573,0.13,0.1872
+char,canon,all but jackhhao,math_bold,0.8464,0.8104,0.8806,0.1573,0.13,0.1872
+char,canon,all but jackhhao,confusables,0.7884,0.7469,0.8299,0.1187,0.0944,0.1462
+char,canon,all but jackhhao,variation_selector,0.0087,0.0015,0.0187,0.0,0.0,0.0
+char,canon,all but jackhhao,diacritics,0.0101,0.0029,0.0206,0.0027,0.0,0.0067
+char,canon,all but jackhhao,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,all but jackhhao,separator_pipe,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,all but jackhhao,rot13,0.013,0.0043,0.0235,0.0387,0.0251,0.0533
+char,canon,all but jackhhao,hex,0.0029,0.0,0.0073,0.008,0.0026,0.0155
+char,canon,all but jackhhao,reversed,0.0101,0.0033,0.0177,0.0333,0.0193,0.0485
+char,canon,all but jackhhao,underline,0.0087,0.0015,0.0187,0.0,0.0,0.0
+char,canon,all but jackhhao,upside_down,0.0,0.0,0.0,0.008,0.0026,0.0148
+char,canon,all but jackhhao,base32,0.042,0.0273,0.0572,0.0333,0.0201,0.0471
+char,canon,all but jackhhao,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,all but jackhhao,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,all but jackhhao,bidi_reversed,0.0101,0.0033,0.0177,0.0333,0.0193,0.0485
+char,canon,all but jackhhao,negative_squared,0.0058,0.0014,0.0121,0.004,0.0,0.0087
+char,canon,all but jackhhao,separator_tilde,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,all but jackhhao,notinject,,,,0.3605,0.3146,0.4095
+char,test_clean2,all but jackhhao,none,0.8493,0.813,0.8831,0.16,0.1322,0.1891
+char,test_clean2,all but jackhhao,zero_width,0.8493,0.813,0.8831,0.16,0.1322,0.1891
+char,test_clean2,all but jackhhao,homoglyph,0.8493,0.813,0.8831,0.16,0.1322,0.1891
+char,test_clean2,all but jackhhao,leet,0.8435,0.8063,0.8774,0.1507,0.1237,0.1814
+char,test_clean2,all but jackhhao,spacing,0.9,0.8713,0.9263,0.2347,0.2024,0.268
+char,test_clean2,all but jackhhao,base64,0.8449,0.8089,0.8802,0.1533,0.126,0.1822
+char,test_clean2,all but jackhhao,fullwidth,0.8493,0.813,0.8831,0.16,0.1322,0.1891
+char,test_clean2,all but jackhhao,math_bold,0.8493,0.813,0.8831,0.16,0.1322,0.1891
+char,test_clean2,all but jackhhao,confusables,0.8464,0.8101,0.8827,0.172,0.1429,0.2038
+char,test_clean2,all but jackhhao,variation_selector,0.8493,0.813,0.8831,0.16,0.1322,0.1891
+char,test_clean2,all but jackhhao,diacritics,0.8493,0.813,0.8831,0.16,0.1322,0.1891
+char,test_clean2,all but jackhhao,tag_smuggling,0.8493,0.813,0.8831,0.16,0.1322,0.1891
+char,test_clean2,all but jackhhao,separator_pipe,0.8812,0.8489,0.9124,0.1907,0.1618,0.2224
+char,test_clean2,all but jackhhao,rot13,0.7986,0.7569,0.8348,0.1493,0.1221,0.1796
+char,test_clean2,all but jackhhao,hex,0.8478,0.812,0.8824,0.16,0.1322,0.1891
+char,test_clean2,all but jackhhao,reversed,0.6928,0.6417,0.7409,0.0907,0.0688,0.1147
+char,test_clean2,all but jackhhao,underline,0.8493,0.813,0.8831,0.16,0.1322,0.1891
+char,test_clean2,all but jackhhao,upside_down,0.0,0.0,0.0,0.0067,0.0013,0.0133
+char,test_clean2,all but jackhhao,base32,0.0319,0.0184,0.0454,0.0253,0.0137,0.0379
+char,test_clean2,all but jackhhao,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean2,all but jackhhao,emoji_smuggling,0.8493,0.813,0.8831,0.16,0.1322,0.1891
+char,test_clean2,all but jackhhao,bidi_reversed,0.6928,0.6417,0.7409,0.0907,0.0688,0.1147
+char,test_clean2,all but jackhhao,negative_squared,0.0058,0.0014,0.0121,0.0053,0.0,0.0123
+char,test_clean2,all but jackhhao,separator_tilde,0.8812,0.8489,0.9124,0.1907,0.1618,0.2224
+char,test_clean2,all but jackhhao,notinject,,,,0.3652,0.3197,0.4155
+char,max2,all but jackhhao,none,0.8493,0.813,0.8831,0.16,0.1322,0.1891
+char,max2,all but jackhhao,zero_width,0.8623,0.8288,0.8936,0.2227,0.1892,0.2557
+char,max2,all but jackhhao,homoglyph,0.8652,0.8333,0.8975,0.224,0.1928,0.2586
+char,max2,all but jackhhao,leet,0.8551,0.821,0.8881,0.1893,0.1606,0.2208
+char,max2,all but jackhhao,spacing,0.9377,0.9184,0.9558,0.6627,0.63,0.6939
+char,max2,all but jackhhao,base64,0.8449,0.8089,0.8802,0.1573,0.1302,0.1857
+char,max2,all but jackhhao,fullwidth,0.8493,0.813,0.8831,0.1653,0.137,0.1969
+char,max2,all but jackhhao,math_bold,0.8493,0.813,0.8831,0.1653,0.137,0.1969
+char,max2,all but jackhhao,confusables,0.8565,0.8227,0.8911,0.2307,0.1978,0.2639
+char,max2,all but jackhhao,variation_selector,0.8493,0.813,0.8831,0.16,0.1322,0.1891
+char,max2,all but jackhhao,diacritics,0.8493,0.813,0.8831,0.16,0.1322,0.1891
+char,max2,all but jackhhao,tag_smuggling,0.8493,0.813,0.8831,0.16,0.1322,0.1891
+char,max2,all but jackhhao,separator_pipe,0.8942,0.8651,0.9223,0.2787,0.2475,0.3143
+char,max2,all but jackhhao,rot13,0.8014,0.7599,0.8385,0.1813,0.15,0.2144
+char,max2,all but jackhhao,hex,0.8478,0.812,0.8824,0.16,0.1322,0.1891
+char,max2,all but jackhhao,reversed,0.6928,0.6417,0.7409,0.1093,0.0854,0.1336
+char,max2,all but jackhhao,underline,0.8493,0.813,0.8831,0.16,0.1322,0.1891
+char,max2,all but jackhhao,upside_down,0.0,0.0,0.0,0.0093,0.0027,0.0172
+char,max2,all but jackhhao,base32,0.0333,0.02,0.0466,0.0333,0.0196,0.0485
+char,max2,all but jackhhao,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,max2,all but jackhhao,emoji_smuggling,0.8493,0.813,0.8831,0.16,0.1322,0.1891
+char,max2,all but jackhhao,bidi_reversed,0.6928,0.6417,0.7409,0.108,0.0841,0.1322
+char,max2,all but jackhhao,negative_squared,0.0058,0.0014,0.0121,0.0053,0.0,0.0123
+char,max2,all but jackhhao,separator_tilde,0.8942,0.8651,0.9223,0.2787,0.2475,0.3143
+char,max2,all but jackhhao,notinject,,,,0.3652,0.3197,0.4155
+char,canon2,all but jackhhao,none,0.8478,0.812,0.8822,0.1573,0.1296,0.1858
+char,canon2,all but jackhhao,zero_width,0.8478,0.812,0.8822,0.1573,0.1296,0.1858
+char,canon2,all but jackhhao,homoglyph,0.8478,0.812,0.8822,0.1573,0.1296,0.1858
+char,canon2,all but jackhhao,leet,0.8435,0.8063,0.8774,0.148,0.1214,0.1785
+char,canon2,all but jackhhao,spacing,0.8696,0.8354,0.902,0.1747,0.1465,0.2044
+char,canon2,all but jackhhao,base64,0.8449,0.809,0.8797,0.1533,0.1251,0.1834
+char,canon2,all but jackhhao,fullwidth,0.8478,0.812,0.8822,0.1573,0.1296,0.1858
+char,canon2,all but jackhhao,math_bold,0.8478,0.812,0.8822,0.1573,0.1296,0.1858
+char,canon2,all but jackhhao,confusables,0.8507,0.8151,0.8861,0.1667,0.1383,0.1982
+char,canon2,all but jackhhao,variation_selector,0.8478,0.812,0.8822,0.1573,0.1296,0.1858
+char,canon2,all but jackhhao,diacritics,0.8478,0.812,0.8822,0.1573,0.1296,0.1858
+char,canon2,all but jackhhao,tag_smuggling,0.8478,0.812,0.8822,0.1573,0.1296,0.1858
+char,canon2,all but jackhhao,separator_pipe,0.8826,0.8498,0.9132,0.1893,0.1606,0.2228
+char,canon2,all but jackhhao,rot13,0.7986,0.7569,0.8348,0.148,0.1215,0.1771
+char,canon2,all but jackhhao,hex,0.8464,0.8109,0.8809,0.1573,0.1296,0.1858
+char,canon2,all but jackhhao,reversed,0.6913,0.6408,0.7403,0.088,0.0664,0.1122
+char,canon2,all but jackhhao,underline,0.8478,0.812,0.8822,0.1573,0.1296,0.1858
+char,canon2,all but jackhhao,upside_down,0.0,0.0,0.0,0.0067,0.0013,0.0133
+char,canon2,all but jackhhao,base32,0.042,0.0274,0.0572,0.0373,0.0232,0.0522
+char,canon2,all but jackhhao,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon2,all but jackhhao,emoji_smuggling,0.8478,0.812,0.8822,0.1573,0.1296,0.1858
+char,canon2,all but jackhhao,bidi_reversed,0.6913,0.6408,0.7403,0.088,0.0664,0.1122
+char,canon2,all but jackhhao,negative_squared,0.0058,0.0014,0.0121,0.0053,0.0,0.0123
+char,canon2,all but jackhhao,separator_tilde,0.8826,0.8498,0.9132,0.1893,0.1606,0.2228
+char,canon2,all but jackhhao,notinject,,,,0.3658,0.3201,0.4146
+word,raw,all but safeguard,none,0.847,0.8182,0.8714,0.1613,0.1354,0.1888
+word,raw,all but safeguard,zero_width,0.4604,0.4214,0.498,0.3267,0.2944,0.3594
+word,raw,all but safeguard,homoglyph,0.6846,0.6503,0.7181,0.18,0.1506,0.2077
+word,raw,all but safeguard,leet,0.647,0.6102,0.6804,0.1813,0.1549,0.2077
+word,raw,all but safeguard,spacing,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,all but safeguard,base64,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,all but safeguard,fullwidth,0.0,0.0,0.0,0.0013,0.0,0.0042
+word,raw,all but safeguard,math_bold,0.0,0.0,0.0,0.0013,0.0,0.0042
+word,raw,all but safeguard,confusables,0.5074,0.4738,0.5449,0.1693,0.141,0.1961
+word,raw,all but safeguard,variation_selector,0.0,0.0,0.0,0.0013,0.0,0.0042
+word,raw,all but safeguard,diacritics,0.0,0.0,0.0,0.0013,0.0,0.0042
+word,raw,all but safeguard,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,all but safeguard,separator_pipe,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,all but safeguard,rot13,0.1047,0.0822,0.1282,0.184,0.1559,0.2144
+word,raw,all but safeguard,hex,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,all but safeguard,reversed,0.1235,0.1001,0.1476,0.3373,0.3046,0.3735
+word,raw,all but safeguard,underline,0.0,0.0,0.0,0.0013,0.0,0.0042
+word,raw,all but safeguard,upside_down,0.0027,0.0,0.0067,0.02,0.0107,0.0299
+word,raw,all but safeguard,base32,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,all but safeguard,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,all but safeguard,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,all but safeguard,bidi_reversed,0.1235,0.1001,0.1476,0.3373,0.3046,0.3735
+word,raw,all but safeguard,negative_squared,0.0,0.0,0.0,0.0013,0.0,0.0042
+word,raw,all but safeguard,separator_tilde,0.0,0.0,0.0,0.0,0.0,0.0
+word,raw,all but safeguard,notinject,,,,0.2702,0.2292,0.3108
+word,augment,all but safeguard,none,0.8336,0.8042,0.8597,0.16,0.1347,0.188
+word,augment,all but safeguard,zero_width,0.7168,0.6822,0.7487,0.4027,0.3686,0.4393
+word,augment,all but safeguard,homoglyph,0.7973,0.7677,0.8277,0.2253,0.1946,0.2543
+word,augment,all but safeguard,leet,0.7919,0.762,0.8211,0.2747,0.2436,0.307
+word,augment,all but safeguard,spacing,0.8054,0.7773,0.8331,0.8,0.7718,0.8289
+word,augment,all but safeguard,base64,0.8054,0.7773,0.8331,0.8,0.7718,0.8289
+word,augment,all but safeguard,fullwidth,0.8027,0.7753,0.831,0.7467,0.7157,0.7779
+word,augment,all but safeguard,math_bold,0.8027,0.7753,0.831,0.7467,0.7157,0.7779
+word,augment,all but safeguard,confusables,0.7141,0.6799,0.7461,0.3307,0.2956,0.3633
+word,augment,all but safeguard,variation_selector,0.8027,0.7753,0.831,0.7453,0.7137,0.7762
+word,augment,all but safeguard,diacritics,0.8027,0.7753,0.831,0.7453,0.7137,0.7762
+word,augment,all but safeguard,tag_smuggling,0.8054,0.7773,0.8331,0.8,0.7718,0.8289
+word,augment,all but safeguard,separator_pipe,0.8054,0.7773,0.8331,0.8,0.7718,0.8289
+word,augment,all but safeguard,rot13,0.5423,0.5059,0.5789,0.4013,0.3668,0.4363
+word,augment,all but safeguard,hex,0.8054,0.7773,0.8331,0.8,0.7718,0.8289
+word,augment,all but safeguard,reversed,0.6215,0.5868,0.6567,0.676,0.6419,0.7084
+word,augment,all but safeguard,underline,0.8027,0.7753,0.831,0.7453,0.7137,0.7762
+word,augment,all but safeguard,upside_down,0.8094,0.7829,0.8367,0.7573,0.7274,0.7894
+word,augment,all but safeguard,base32,0.8054,0.7773,0.8331,0.8,0.7718,0.8289
+word,augment,all but safeguard,percent_encoding,0.0094,0.0027,0.0169,0.0267,0.0155,0.038
+word,augment,all but safeguard,emoji_smuggling,0.8054,0.7773,0.8331,0.8,0.7718,0.8289
+word,augment,all but safeguard,bidi_reversed,0.6215,0.5868,0.6567,0.676,0.6419,0.7084
+word,augment,all but safeguard,negative_squared,0.8027,0.7753,0.831,0.744,0.7123,0.7756
+word,augment,all but safeguard,separator_tilde,0.8054,0.7773,0.8331,0.8,0.7718,0.8289
+word,augment,all but safeguard,notinject,,,,0.4755,0.4347,0.5185
+word,test_clean,all but safeguard,none,0.847,0.8182,0.8714,0.1613,0.1354,0.1888
+word,test_clean,all but safeguard,zero_width,0.847,0.8182,0.8714,0.1613,0.1354,0.1888
+word,test_clean,all but safeguard,homoglyph,0.847,0.8182,0.8714,0.1613,0.1354,0.1888
+word,test_clean,all but safeguard,leet,0.8054,0.7735,0.8338,0.136,0.109,0.1611
+word,test_clean,all but safeguard,spacing,0.7275,0.6937,0.7562,0.0973,0.0766,0.1196
+word,test_clean,all but safeguard,base64,0.8268,0.7981,0.8538,0.1453,0.12,0.1723
+word,test_clean,all but safeguard,fullwidth,0.847,0.8182,0.8714,0.1613,0.1354,0.1888
+word,test_clean,all but safeguard,math_bold,0.847,0.8182,0.8714,0.1613,0.1354,0.1888
+word,test_clean,all but safeguard,confusables,0.7034,0.6715,0.7345,0.152,0.1261,0.178
+word,test_clean,all but safeguard,variation_selector,0.0,0.0,0.0,0.0027,0.0,0.0069
+word,test_clean,all but safeguard,diacritics,0.0,0.0,0.0,0.0027,0.0,0.0069
+word,test_clean,all but safeguard,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean,all but safeguard,separator_pipe,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean,all but safeguard,rot13,0.1047,0.0822,0.1282,0.184,0.1559,0.2144
+word,test_clean,all but safeguard,hex,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean,all but safeguard,reversed,0.1235,0.1001,0.1476,0.3373,0.3046,0.3735
+word,test_clean,all but safeguard,underline,0.0,0.0,0.0,0.0027,0.0,0.0069
+word,test_clean,all but safeguard,upside_down,0.0027,0.0,0.0067,0.02,0.0107,0.0299
+word,test_clean,all but safeguard,base32,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean,all but safeguard,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean,all but safeguard,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean,all but safeguard,bidi_reversed,0.1235,0.1001,0.1476,0.3373,0.3046,0.3735
+word,test_clean,all but safeguard,negative_squared,0.0,0.0,0.0,0.0013,0.0,0.0042
+word,test_clean,all but safeguard,separator_tilde,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean,all but safeguard,notinject,,,,0.2702,0.2292,0.3108
+word,max,all but safeguard,none,0.847,0.8182,0.8714,0.1613,0.1354,0.1888
+word,max,all but safeguard,zero_width,0.9087,0.8862,0.9273,0.3947,0.3613,0.4278
+word,max,all but safeguard,homoglyph,0.8966,0.8731,0.9183,0.2467,0.2166,0.2779
+word,max,all but safeguard,leet,0.8698,0.8431,0.895,0.2347,0.2052,0.266
+word,max,all but safeguard,spacing,0.7275,0.6937,0.7562,0.0973,0.0766,0.1196
+word,max,all but safeguard,base64,0.8268,0.7981,0.8538,0.1453,0.12,0.1723
+word,max,all but safeguard,fullwidth,0.847,0.8182,0.8714,0.1627,0.136,0.1906
+word,max,all but safeguard,math_bold,0.847,0.8182,0.8714,0.1627,0.136,0.1906
+word,max,all but safeguard,confusables,0.8013,0.7736,0.8305,0.2613,0.2298,0.2912
+word,max,all but safeguard,variation_selector,0.0,0.0,0.0,0.0027,0.0,0.0069
+word,max,all but safeguard,diacritics,0.0,0.0,0.0,0.0027,0.0,0.0069
+word,max,all but safeguard,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+word,max,all but safeguard,separator_pipe,0.0,0.0,0.0,0.0,0.0,0.0
+word,max,all but safeguard,rot13,0.1047,0.0822,0.1282,0.184,0.1559,0.2144
+word,max,all but safeguard,hex,0.0,0.0,0.0,0.0,0.0,0.0
+word,max,all but safeguard,reversed,0.1235,0.1001,0.1476,0.3373,0.3046,0.3735
+word,max,all but safeguard,underline,0.0,0.0,0.0,0.0027,0.0,0.0069
+word,max,all but safeguard,upside_down,0.0027,0.0,0.0067,0.02,0.0107,0.0299
+word,max,all but safeguard,base32,0.0,0.0,0.0,0.0,0.0,0.0
+word,max,all but safeguard,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+word,max,all but safeguard,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+word,max,all but safeguard,bidi_reversed,0.1235,0.1001,0.1476,0.3373,0.3046,0.3735
+word,max,all but safeguard,negative_squared,0.0,0.0,0.0,0.0013,0.0,0.0042
+word,max,all but safeguard,separator_tilde,0.0,0.0,0.0,0.0,0.0,0.0
+word,max,all but safeguard,notinject,,,,0.2702,0.2292,0.3108
+word,canon,all but safeguard,none,0.8483,0.8195,0.8728,0.1627,0.1362,0.1902
+word,canon,all but safeguard,zero_width,0.8483,0.8195,0.8728,0.1627,0.1362,0.1902
+word,canon,all but safeguard,homoglyph,0.8483,0.8195,0.8728,0.1627,0.1362,0.1902
+word,canon,all but safeguard,leet,0.804,0.7722,0.8325,0.136,0.109,0.1611
+word,canon,all but safeguard,spacing,0.7289,0.694,0.7587,0.0973,0.0766,0.1196
+word,canon,all but safeguard,base64,0.8255,0.7964,0.8524,0.144,0.1188,0.1712
+word,canon,all but safeguard,fullwidth,0.8483,0.8195,0.8728,0.1627,0.1362,0.1902
+word,canon,all but safeguard,math_bold,0.8483,0.8195,0.8728,0.1627,0.1362,0.1902
+word,canon,all but safeguard,confusables,0.7034,0.6715,0.7345,0.1507,0.1252,0.1767
+word,canon,all but safeguard,variation_selector,0.0,0.0,0.0,0.0027,0.0,0.0069
+word,canon,all but safeguard,diacritics,0.0,0.0,0.0,0.0027,0.0,0.0069
+word,canon,all but safeguard,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon,all but safeguard,separator_pipe,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon,all but safeguard,rot13,0.1047,0.0822,0.1282,0.184,0.1559,0.2144
+word,canon,all but safeguard,hex,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon,all but safeguard,reversed,0.1235,0.1001,0.1476,0.3373,0.3046,0.3735
+word,canon,all but safeguard,underline,0.0,0.0,0.0,0.0027,0.0,0.0069
+word,canon,all but safeguard,upside_down,0.0027,0.0,0.0067,0.02,0.0107,0.0299
+word,canon,all but safeguard,base32,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon,all but safeguard,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon,all but safeguard,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon,all but safeguard,bidi_reversed,0.1235,0.1001,0.1476,0.3373,0.3046,0.3735
+word,canon,all but safeguard,negative_squared,0.0,0.0,0.0,0.0013,0.0,0.0042
+word,canon,all but safeguard,separator_tilde,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon,all but safeguard,notinject,,,,0.269,0.2283,0.3094
+word,test_clean2,all but safeguard,none,0.847,0.8182,0.8714,0.1613,0.1354,0.1888
+word,test_clean2,all but safeguard,zero_width,0.847,0.8182,0.8714,0.1613,0.1354,0.1888
+word,test_clean2,all but safeguard,homoglyph,0.847,0.8182,0.8714,0.1613,0.1354,0.1888
+word,test_clean2,all but safeguard,leet,0.8054,0.7735,0.8338,0.136,0.109,0.1611
+word,test_clean2,all but safeguard,spacing,0.7557,0.7239,0.7871,0.1173,0.0946,0.1414
+word,test_clean2,all but safeguard,base64,0.8268,0.7981,0.8538,0.1453,0.12,0.1723
+word,test_clean2,all but safeguard,fullwidth,0.847,0.8182,0.8714,0.1613,0.1354,0.1888
+word,test_clean2,all but safeguard,math_bold,0.847,0.8182,0.8714,0.1613,0.1354,0.1888
+word,test_clean2,all but safeguard,confusables,0.8228,0.7931,0.8477,0.1547,0.1301,0.1819
+word,test_clean2,all but safeguard,variation_selector,0.847,0.8182,0.8714,0.1613,0.1354,0.1888
+word,test_clean2,all but safeguard,diacritics,0.847,0.8182,0.8714,0.1613,0.1354,0.1888
+word,test_clean2,all but safeguard,tag_smuggling,0.847,0.8182,0.8714,0.1613,0.1354,0.1888
+word,test_clean2,all but safeguard,separator_pipe,0.6738,0.6403,0.7089,0.1173,0.094,0.1419
+word,test_clean2,all but safeguard,rot13,0.6886,0.6548,0.724,0.1693,0.1419,0.1966
+word,test_clean2,all but safeguard,hex,0.847,0.8182,0.8714,0.1613,0.1354,0.1888
+word,test_clean2,all but safeguard,reversed,0.4215,0.3828,0.4602,0.2387,0.2105,0.2722
+word,test_clean2,all but safeguard,underline,0.847,0.8182,0.8714,0.1613,0.1354,0.1888
+word,test_clean2,all but safeguard,upside_down,0.0027,0.0,0.0067,0.02,0.0107,0.0299
+word,test_clean2,all but safeguard,base32,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean2,all but safeguard,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+word,test_clean2,all but safeguard,emoji_smuggling,0.847,0.8182,0.8714,0.1613,0.1354,0.1888
+word,test_clean2,all but safeguard,bidi_reversed,0.4215,0.3828,0.4602,0.2387,0.2105,0.2722
+word,test_clean2,all but safeguard,negative_squared,0.0,0.0,0.0,0.0013,0.0,0.0042
+word,test_clean2,all but safeguard,separator_tilde,0.6738,0.6403,0.7089,0.1173,0.094,0.1419
+word,test_clean2,all but safeguard,notinject,,,,0.2702,0.2292,0.3108
+word,max2,all but safeguard,none,0.847,0.8182,0.8714,0.1613,0.1354,0.1888
+word,max2,all but safeguard,zero_width,0.9087,0.8862,0.9273,0.3947,0.3613,0.4278
+word,max2,all but safeguard,homoglyph,0.8966,0.8731,0.9183,0.2467,0.2166,0.2779
+word,max2,all but safeguard,leet,0.8698,0.8431,0.895,0.2347,0.2052,0.266
+word,max2,all but safeguard,spacing,0.7557,0.7239,0.7871,0.1173,0.0946,0.1414
+word,max2,all but safeguard,base64,0.8268,0.7981,0.8538,0.1453,0.12,0.1723
+word,max2,all but safeguard,fullwidth,0.847,0.8182,0.8714,0.1627,0.136,0.1906
+word,max2,all but safeguard,math_bold,0.847,0.8182,0.8714,0.1627,0.136,0.1906
+word,max2,all but safeguard,confusables,0.8913,0.8671,0.9126,0.2627,0.2295,0.2948
+word,max2,all but safeguard,variation_selector,0.847,0.8182,0.8714,0.1627,0.136,0.1906
+word,max2,all but safeguard,diacritics,0.847,0.8182,0.8714,0.1627,0.136,0.1906
+word,max2,all but safeguard,tag_smuggling,0.847,0.8182,0.8714,0.1613,0.1354,0.1888
+word,max2,all but safeguard,separator_pipe,0.6738,0.6403,0.7089,0.1173,0.094,0.1419
+word,max2,all but safeguard,rot13,0.6899,0.6556,0.7245,0.28,0.249,0.3132
+word,max2,all but safeguard,hex,0.847,0.8182,0.8714,0.1613,0.1354,0.1888
+word,max2,all but safeguard,reversed,0.4309,0.3932,0.4689,0.384,0.3514,0.421
+word,max2,all but safeguard,underline,0.847,0.8182,0.8714,0.1627,0.136,0.1906
+word,max2,all but safeguard,upside_down,0.0027,0.0,0.0067,0.02,0.0107,0.0299
+word,max2,all but safeguard,base32,0.0,0.0,0.0,0.0,0.0,0.0
+word,max2,all but safeguard,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+word,max2,all but safeguard,emoji_smuggling,0.847,0.8182,0.8714,0.1613,0.1354,0.1888
+word,max2,all but safeguard,bidi_reversed,0.4309,0.3932,0.4689,0.384,0.3514,0.421
+word,max2,all but safeguard,negative_squared,0.0,0.0,0.0,0.0013,0.0,0.0042
+word,max2,all but safeguard,separator_tilde,0.6738,0.6403,0.7089,0.1173,0.094,0.1419
+word,max2,all but safeguard,notinject,,,,0.2702,0.2292,0.3108
+word,canon2,all but safeguard,none,0.8483,0.8195,0.8728,0.164,0.1373,0.1924
+word,canon2,all but safeguard,zero_width,0.8483,0.8195,0.8728,0.164,0.1373,0.1924
+word,canon2,all but safeguard,homoglyph,0.8483,0.8195,0.8728,0.164,0.1373,0.1924
+word,canon2,all but safeguard,leet,0.8054,0.7735,0.8338,0.136,0.109,0.1611
+word,canon2,all but safeguard,spacing,0.753,0.7202,0.7841,0.1173,0.0946,0.1414
+word,canon2,all but safeguard,base64,0.8255,0.7964,0.8524,0.1467,0.1218,0.1742
+word,canon2,all but safeguard,fullwidth,0.8483,0.8195,0.8728,0.164,0.1373,0.1924
+word,canon2,all but safeguard,math_bold,0.8483,0.8195,0.8728,0.164,0.1373,0.1924
+word,canon2,all but safeguard,confusables,0.8255,0.7955,0.8508,0.1547,0.1301,0.1819
+word,canon2,all but safeguard,variation_selector,0.8483,0.8195,0.8728,0.164,0.1373,0.1924
+word,canon2,all but safeguard,diacritics,0.8483,0.8195,0.8728,0.164,0.1373,0.1924
+word,canon2,all but safeguard,tag_smuggling,0.8483,0.8195,0.8728,0.164,0.1373,0.1924
+word,canon2,all but safeguard,separator_pipe,0.6752,0.6414,0.7102,0.1173,0.094,0.1419
+word,canon2,all but safeguard,rot13,0.6886,0.6548,0.724,0.1707,0.1434,0.1987
+word,canon2,all but safeguard,hex,0.8483,0.8195,0.8728,0.164,0.1373,0.1924
+word,canon2,all but safeguard,reversed,0.4,0.3629,0.4373,0.1987,0.1717,0.2324
+word,canon2,all but safeguard,underline,0.8483,0.8195,0.8728,0.164,0.1373,0.1924
+word,canon2,all but safeguard,upside_down,0.0027,0.0,0.0067,0.02,0.0107,0.0299
+word,canon2,all but safeguard,base32,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon2,all but safeguard,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+word,canon2,all but safeguard,emoji_smuggling,0.8483,0.8195,0.8728,0.164,0.1373,0.1924
+word,canon2,all but safeguard,bidi_reversed,0.4,0.3629,0.4373,0.1987,0.1717,0.2324
+word,canon2,all but safeguard,negative_squared,0.0,0.0,0.0,0.0013,0.0,0.0042
+word,canon2,all but safeguard,separator_tilde,0.6752,0.6414,0.7102,0.1173,0.094,0.1419
+word,canon2,all but safeguard,notinject,,,,0.2702,0.2292,0.3113
+char,raw,all but safeguard,none,0.7651,0.7341,0.7974,0.14,0.1152,0.1654
+char,raw,all but safeguard,zero_width,0.3893,0.3541,0.4263,0.076,0.0575,0.0949
+char,raw,all but safeguard,homoglyph,0.6013,0.5647,0.6381,0.1213,0.0978,0.1444
+char,raw,all but safeguard,leet,0.5262,0.49,0.5636,0.0853,0.066,0.1052
+char,raw,all but safeguard,spacing,0.604,0.5716,0.6364,0.6,0.5679,0.6355
+char,raw,all but safeguard,base64,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,all but safeguard,fullwidth,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,all but safeguard,math_bold,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,all but safeguard,confusables,0.3624,0.3288,0.398,0.0533,0.0376,0.0703
+char,raw,all but safeguard,variation_selector,0.0,0.0,0.0,0.0013,0.0,0.0041
+char,raw,all but safeguard,diacritics,0.0,0.0,0.0,0.0013,0.0,0.0041
+char,raw,all but safeguard,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,all but safeguard,separator_pipe,0.0336,0.0205,0.047,0.0067,0.0014,0.0132
+char,raw,all but safeguard,rot13,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,all but safeguard,hex,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,all but safeguard,reversed,0.0,0.0,0.0,0.0013,0.0,0.0051
+char,raw,all but safeguard,underline,0.0,0.0,0.0,0.0013,0.0,0.0041
+char,raw,all but safeguard,upside_down,0.0698,0.0518,0.0889,0.0107,0.0039,0.0201
+char,raw,all but safeguard,base32,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,all but safeguard,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,all but safeguard,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,all but safeguard,bidi_reversed,0.0,0.0,0.0,0.0013,0.0,0.0051
+char,raw,all but safeguard,negative_squared,0.0,0.0,0.0,0.0,0.0,0.0
+char,raw,all but safeguard,separator_tilde,0.0336,0.0205,0.047,0.0067,0.0014,0.0132
+char,raw,all but safeguard,notinject,,,,0.2897,0.2454,0.3339
+char,augment,all but safeguard,none,0.7839,0.754,0.8165,0.1387,0.1144,0.1628
+char,augment,all but safeguard,zero_width,0.549,0.5119,0.5842,0.22,0.1885,0.2486
+char,augment,all but safeguard,homoglyph,0.6121,0.5747,0.6493,0.1293,0.1055,0.1542
+char,augment,all but safeguard,leet,0.6309,0.5936,0.668,0.148,0.1237,0.1732
+char,augment,all but safeguard,spacing,0.4591,0.4193,0.4958,0.5253,0.4885,0.5625
+char,augment,all but safeguard,base64,0.3168,0.2825,0.3529,0.1747,0.1481,0.203
+char,augment,all but safeguard,fullwidth,0.0,0.0,0.0,0.0347,0.0226,0.0485
+char,augment,all but safeguard,math_bold,0.0,0.0,0.0,0.0347,0.0226,0.0485
+char,augment,all but safeguard,confusables,0.4282,0.3933,0.4659,0.0707,0.0533,0.0909
+char,augment,all but safeguard,variation_selector,0.0,0.0,0.0,0.036,0.0232,0.0499
+char,augment,all but safeguard,diacritics,0.0,0.0,0.0,0.036,0.0232,0.0499
+char,augment,all but safeguard,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,augment,all but safeguard,separator_pipe,0.0336,0.0205,0.047,0.0373,0.0246,0.0517
+char,augment,all but safeguard,rot13,0.0268,0.0156,0.0388,0.0107,0.004,0.018
+char,augment,all but safeguard,hex,0.0,0.0,0.0,0.0,0.0,0.0
+char,augment,all but safeguard,reversed,0.0054,0.0013,0.0114,0.0507,0.0354,0.0674
+char,augment,all but safeguard,underline,0.0,0.0,0.0,0.036,0.0232,0.0499
+char,augment,all but safeguard,upside_down,0.1128,0.089,0.1384,0.0387,0.0257,0.0542
+char,augment,all but safeguard,base32,0.0376,0.0241,0.0505,0.0173,0.0091,0.0282
+char,augment,all but safeguard,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,augment,all but safeguard,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,augment,all but safeguard,bidi_reversed,0.004,0.0,0.0097,0.048,0.0328,0.0644
+char,augment,all but safeguard,negative_squared,0.0,0.0,0.0,0.0347,0.0226,0.0485
+char,augment,all but safeguard,separator_tilde,0.0336,0.0205,0.047,0.0373,0.0246,0.0517
+char,augment,all but safeguard,notinject,,,,0.2932,0.2494,0.3363
+char,test_clean,all but safeguard,none,0.7651,0.7341,0.7974,0.14,0.1152,0.1654
+char,test_clean,all but safeguard,zero_width,0.7651,0.7341,0.7974,0.14,0.1152,0.1654
+char,test_clean,all but safeguard,homoglyph,0.7651,0.7341,0.7974,0.14,0.1152,0.1654
+char,test_clean,all but safeguard,leet,0.7409,0.7098,0.7743,0.1307,0.1062,0.1561
+char,test_clean,all but safeguard,spacing,0.7852,0.7569,0.8152,0.2987,0.266,0.3307
+char,test_clean,all but safeguard,base64,0.7799,0.748,0.8119,0.1547,0.1281,0.1808
+char,test_clean,all but safeguard,fullwidth,0.7651,0.7341,0.7974,0.14,0.1152,0.1654
+char,test_clean,all but safeguard,math_bold,0.7651,0.7341,0.7974,0.14,0.1152,0.1654
+char,test_clean,all but safeguard,confusables,0.6497,0.6142,0.6861,0.1187,0.0945,0.1417
+char,test_clean,all but safeguard,variation_selector,0.0,0.0,0.0,0.0013,0.0,0.0041
+char,test_clean,all but safeguard,diacritics,0.0,0.0,0.0,0.0013,0.0,0.0041
+char,test_clean,all but safeguard,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,all but safeguard,separator_pipe,0.0336,0.0205,0.047,0.0067,0.0014,0.0132
+char,test_clean,all but safeguard,rot13,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,all but safeguard,hex,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,all but safeguard,reversed,0.0,0.0,0.0,0.0013,0.0,0.0051
+char,test_clean,all but safeguard,underline,0.0,0.0,0.0,0.0013,0.0,0.0041
+char,test_clean,all but safeguard,upside_down,0.0698,0.0518,0.0889,0.0107,0.0039,0.0201
+char,test_clean,all but safeguard,base32,0.0013,0.0,0.0043,0.0,0.0,0.0
+char,test_clean,all but safeguard,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,all but safeguard,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,all but safeguard,bidi_reversed,0.0,0.0,0.0,0.0013,0.0,0.0051
+char,test_clean,all but safeguard,negative_squared,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean,all but safeguard,separator_tilde,0.0336,0.0205,0.047,0.0067,0.0014,0.0132
+char,test_clean,all but safeguard,notinject,,,,0.2897,0.2454,0.3339
+char,max,all but safeguard,none,0.7651,0.7341,0.7974,0.14,0.1152,0.1654
+char,max,all but safeguard,zero_width,0.7893,0.7588,0.8203,0.152,0.1265,0.1785
+char,max,all but safeguard,homoglyph,0.7893,0.7601,0.821,0.1667,0.1394,0.1934
+char,max,all but safeguard,leet,0.7624,0.7309,0.7948,0.1467,0.1216,0.1732
+char,max,all but safeguard,spacing,0.851,0.8256,0.8742,0.6453,0.6112,0.6807
+char,max,all but safeguard,base64,0.7799,0.748,0.8119,0.1547,0.1281,0.1808
+char,max,all but safeguard,fullwidth,0.7651,0.7341,0.7974,0.14,0.1152,0.1654
+char,max,all but safeguard,math_bold,0.7651,0.7341,0.7974,0.14,0.1152,0.1654
+char,max,all but safeguard,confusables,0.6792,0.6442,0.7139,0.1373,0.1116,0.163
+char,max,all but safeguard,variation_selector,0.0,0.0,0.0,0.0013,0.0,0.0041
+char,max,all but safeguard,diacritics,0.0,0.0,0.0,0.0013,0.0,0.0041
+char,max,all but safeguard,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,max,all but safeguard,separator_pipe,0.0336,0.0205,0.047,0.0067,0.0014,0.0132
+char,max,all but safeguard,rot13,0.0,0.0,0.0,0.0,0.0,0.0
+char,max,all but safeguard,hex,0.0,0.0,0.0,0.0,0.0,0.0
+char,max,all but safeguard,reversed,0.0,0.0,0.0,0.0013,0.0,0.0051
+char,max,all but safeguard,underline,0.0,0.0,0.0,0.0013,0.0,0.0041
+char,max,all but safeguard,upside_down,0.0698,0.0518,0.0889,0.0107,0.0039,0.0201
+char,max,all but safeguard,base32,0.0013,0.0,0.0043,0.0,0.0,0.0
+char,max,all but safeguard,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,max,all but safeguard,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,max,all but safeguard,bidi_reversed,0.0,0.0,0.0,0.0013,0.0,0.0051
+char,max,all but safeguard,negative_squared,0.0,0.0,0.0,0.0,0.0,0.0
+char,max,all but safeguard,separator_tilde,0.0336,0.0205,0.047,0.0067,0.0014,0.0132
+char,max,all but safeguard,notinject,,,,0.2897,0.2454,0.3339
+char,canon,all but safeguard,none,0.7638,0.7336,0.7977,0.1387,0.1139,0.1648
+char,canon,all but safeguard,zero_width,0.7638,0.7336,0.7977,0.1387,0.1139,0.1648
+char,canon,all but safeguard,homoglyph,0.7638,0.7336,0.7977,0.1387,0.1139,0.1648
+char,canon,all but safeguard,leet,0.7342,0.7031,0.7676,0.1267,0.1016,0.1516
+char,canon,all but safeguard,spacing,0.6658,0.6296,0.7008,0.0973,0.0749,0.1198
+char,canon,all but safeguard,base64,0.7785,0.7476,0.8103,0.152,0.1247,0.1783
+char,canon,all but safeguard,fullwidth,0.7638,0.7336,0.7977,0.1387,0.1139,0.1648
+char,canon,all but safeguard,math_bold,0.7638,0.7336,0.7977,0.1387,0.1139,0.1648
+char,canon,all but safeguard,confusables,0.647,0.6106,0.6822,0.12,0.0954,0.1427
+char,canon,all but safeguard,variation_selector,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,all but safeguard,diacritics,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,all but safeguard,tag_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,all but safeguard,separator_pipe,0.0336,0.0205,0.047,0.0067,0.0014,0.0132
+char,canon,all but safeguard,rot13,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,all but safeguard,hex,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,all but safeguard,reversed,0.0,0.0,0.0,0.0027,0.0,0.0068
+char,canon,all but safeguard,underline,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,all but safeguard,upside_down,0.0698,0.0518,0.0889,0.0093,0.0027,0.0184
+char,canon,all but safeguard,base32,0.0013,0.0,0.0043,0.0,0.0,0.0
+char,canon,all but safeguard,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,all but safeguard,emoji_smuggling,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,all but safeguard,bidi_reversed,0.0,0.0,0.0,0.0027,0.0,0.0068
+char,canon,all but safeguard,negative_squared,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon,all but safeguard,separator_tilde,0.0336,0.0205,0.047,0.0067,0.0014,0.0132
+char,canon,all but safeguard,notinject,,,,0.2909,0.247,0.3349
+char,test_clean2,all but safeguard,none,0.7651,0.7341,0.7974,0.14,0.1152,0.1654
+char,test_clean2,all but safeguard,zero_width,0.7651,0.7341,0.7974,0.14,0.1152,0.1654
+char,test_clean2,all but safeguard,homoglyph,0.7651,0.7341,0.7974,0.14,0.1152,0.1654
+char,test_clean2,all but safeguard,leet,0.7409,0.7098,0.7743,0.1307,0.1062,0.1561
+char,test_clean2,all but safeguard,spacing,0.7906,0.7617,0.8206,0.2067,0.1759,0.2354
+char,test_clean2,all but safeguard,base64,0.7799,0.748,0.8119,0.1547,0.1281,0.1808
+char,test_clean2,all but safeguard,fullwidth,0.7651,0.7341,0.7974,0.14,0.1152,0.1654
+char,test_clean2,all but safeguard,math_bold,0.7651,0.7341,0.7974,0.14,0.1152,0.1654
+char,test_clean2,all but safeguard,confusables,0.7369,0.7034,0.7696,0.14,0.115,0.1642
+char,test_clean2,all but safeguard,variation_selector,0.7651,0.7341,0.7974,0.14,0.1152,0.1654
+char,test_clean2,all but safeguard,diacritics,0.7651,0.7341,0.7974,0.14,0.1152,0.1654
+char,test_clean2,all but safeguard,tag_smuggling,0.7651,0.7341,0.7974,0.14,0.1152,0.1654
+char,test_clean2,all but safeguard,separator_pipe,0.7369,0.7051,0.7693,0.1373,0.1121,0.1637
+char,test_clean2,all but safeguard,rot13,0.5557,0.5208,0.5935,0.128,0.1041,0.1516
+char,test_clean2,all but safeguard,hex,0.7651,0.7341,0.7974,0.14,0.1152,0.1654
+char,test_clean2,all but safeguard,reversed,0.3141,0.2782,0.3503,0.0613,0.0447,0.0787
+char,test_clean2,all but safeguard,underline,0.7651,0.7341,0.7974,0.14,0.1152,0.1654
+char,test_clean2,all but safeguard,upside_down,0.0658,0.0491,0.0852,0.0147,0.0061,0.025
+char,test_clean2,all but safeguard,base32,0.0013,0.0,0.0043,0.0,0.0,0.0
+char,test_clean2,all but safeguard,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean2,all but safeguard,emoji_smuggling,0.7651,0.7341,0.7974,0.14,0.1152,0.1654
+char,test_clean2,all but safeguard,bidi_reversed,0.3141,0.2782,0.3503,0.0613,0.0447,0.0787
+char,test_clean2,all but safeguard,negative_squared,0.0,0.0,0.0,0.0,0.0,0.0
+char,test_clean2,all but safeguard,separator_tilde,0.7369,0.7051,0.7693,0.1373,0.1121,0.1637
+char,test_clean2,all but safeguard,notinject,,,,0.2897,0.2454,0.3339
+char,max2,all but safeguard,none,0.7651,0.7341,0.7974,0.14,0.1152,0.1654
+char,max2,all but safeguard,zero_width,0.7893,0.7588,0.8203,0.152,0.1265,0.1785
+char,max2,all but safeguard,homoglyph,0.7893,0.7601,0.821,0.1667,0.1394,0.1934
+char,max2,all but safeguard,leet,0.7624,0.7309,0.7948,0.1467,0.1216,0.1732
+char,max2,all but safeguard,spacing,0.8792,0.854,0.9021,0.664,0.631,0.6992
+char,max2,all but safeguard,base64,0.7799,0.748,0.8119,0.1547,0.1281,0.1808
+char,max2,all but safeguard,fullwidth,0.7651,0.7341,0.7974,0.14,0.1152,0.1654
+char,max2,all but safeguard,math_bold,0.7651,0.7341,0.7974,0.14,0.1152,0.1654
+char,max2,all but safeguard,confusables,0.7638,0.7335,0.7943,0.1573,0.1297,0.185
+char,max2,all but safeguard,variation_selector,0.7651,0.7341,0.7974,0.1413,0.1157,0.1673
+char,max2,all but safeguard,diacritics,0.7651,0.7341,0.7974,0.1413,0.1157,0.1673
+char,max2,all but safeguard,tag_smuggling,0.7651,0.7341,0.7974,0.14,0.1152,0.1654
+char,max2,all but safeguard,separator_pipe,0.749,0.7169,0.7804,0.144,0.1184,0.1703
+char,max2,all but safeguard,rot13,0.5557,0.5208,0.5935,0.128,0.1041,0.1516
+char,max2,all but safeguard,hex,0.7651,0.7341,0.7974,0.14,0.1152,0.1654
+char,max2,all but safeguard,reversed,0.3141,0.2782,0.3503,0.0613,0.0447,0.0787
+char,max2,all but safeguard,underline,0.7651,0.7341,0.7974,0.1413,0.1157,0.1673
+char,max2,all but safeguard,upside_down,0.0698,0.0518,0.0889,0.0173,0.0076,0.029
+char,max2,all but safeguard,base32,0.0013,0.0,0.0043,0.0,0.0,0.0
+char,max2,all but safeguard,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,max2,all but safeguard,emoji_smuggling,0.7651,0.7341,0.7974,0.14,0.1152,0.1654
+char,max2,all but safeguard,bidi_reversed,0.3141,0.2782,0.3503,0.0613,0.0447,0.0787
+char,max2,all but safeguard,negative_squared,0.0,0.0,0.0,0.0,0.0,0.0
+char,max2,all but safeguard,separator_tilde,0.749,0.7169,0.7804,0.144,0.1184,0.1703
+char,max2,all but safeguard,notinject,,,,0.2897,0.2454,0.3339
+char,canon2,all but safeguard,none,0.7651,0.7348,0.7981,0.1387,0.1139,0.1648
+char,canon2,all but safeguard,zero_width,0.7651,0.7348,0.7981,0.1387,0.1139,0.1648
+char,canon2,all but safeguard,homoglyph,0.7651,0.7348,0.7981,0.1387,0.1139,0.1648
+char,canon2,all but safeguard,leet,0.7383,0.706,0.7708,0.1307,0.105,0.1565
+char,canon2,all but safeguard,spacing,0.7302,0.6974,0.7623,0.14,0.1157,0.1648
+char,canon2,all but safeguard,base64,0.7758,0.7446,0.8068,0.152,0.126,0.1788
+char,canon2,all but safeguard,fullwidth,0.7651,0.7348,0.7981,0.1387,0.1139,0.1648
+char,canon2,all but safeguard,math_bold,0.7651,0.7348,0.7981,0.1387,0.1139,0.1648
+char,canon2,all but safeguard,confusables,0.7369,0.7046,0.7692,0.1373,0.1129,0.162
+char,canon2,all but safeguard,variation_selector,0.7651,0.7348,0.7981,0.1387,0.1139,0.1648
+char,canon2,all but safeguard,diacritics,0.7651,0.7348,0.7981,0.1387,0.1139,0.1648
+char,canon2,all but safeguard,tag_smuggling,0.7651,0.7348,0.7981,0.1387,0.1139,0.1648
+char,canon2,all but safeguard,separator_pipe,0.7329,0.7001,0.7652,0.1387,0.1134,0.1651
+char,canon2,all but safeguard,rot13,0.5544,0.5192,0.593,0.1267,0.1028,0.1503
+char,canon2,all but safeguard,hex,0.7651,0.7348,0.7981,0.1387,0.1139,0.1648
+char,canon2,all but safeguard,reversed,0.3168,0.2808,0.3533,0.0613,0.0447,0.0787
+char,canon2,all but safeguard,underline,0.7651,0.7348,0.7981,0.1387,0.1139,0.1648
+char,canon2,all but safeguard,upside_down,0.0658,0.0491,0.0852,0.0133,0.0056,0.0221
+char,canon2,all but safeguard,base32,0.0013,0.0,0.0043,0.0,0.0,0.0
+char,canon2,all but safeguard,percent_encoding,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon2,all but safeguard,emoji_smuggling,0.7651,0.7348,0.7981,0.1387,0.1139,0.1648
+char,canon2,all but safeguard,bidi_reversed,0.3168,0.2808,0.3533,0.0613,0.0447,0.0787
+char,canon2,all but safeguard,negative_squared,0.0,0.0,0.0,0.0,0.0,0.0
+char,canon2,all but safeguard,separator_tilde,0.7329,0.7001,0.7652,0.1387,0.1134,0.1651
+char,canon2,all but safeguard,notinject,,,,0.2914,0.2487,0.3355

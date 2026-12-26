@@ -1,0 +1,79 @@
+detector,trained_on,target,n,fpr_mean,fpr_p5,fpr_p95,share_of_draws_fpr_above_10pct,recall_mean
+word,deepset,jackhhao,source threshold,0.8544,0.7909,0.9378,1.0,0.9797
+word,deepset,jackhhao,20,0.0517,0.0,0.1423,0.14,0.4048
+word,deepset,jackhhao,50,0.0399,0.003,0.0909,0.032,0.3944
+word,deepset,jackhhao,100,0.0542,0.0151,0.0967,0.036,0.4529
+word,deepset,jackhhao,200,0.0533,0.0272,0.0876,0.006,0.4557
+word,deepset,safeguard,source threshold,0.641,0.5731,0.7301,1.0,0.9151
+word,deepset,safeguard,20,0.0529,0.0023,0.1431,0.136,0.1279
+word,deepset,safeguard,50,0.0428,0.0047,0.0915,0.042,0.1112
+word,deepset,safeguard,100,0.0535,0.0241,0.0892,0.032,0.1366
+word,deepset,safeguard,200,0.0536,0.0335,0.0775,0.006,0.1361
+char,deepset,jackhhao,source threshold,0.8761,0.7801,0.9589,1.0,0.9957
+char,deepset,jackhhao,20,0.0467,0.0,0.1452,0.114,0.5788
+char,deepset,jackhhao,50,0.0394,0.006,0.094,0.038,0.6015
+char,deepset,jackhhao,100,0.049,0.0211,0.0967,0.04,0.6577
+char,deepset,jackhhao,200,0.0474,0.0242,0.0876,0.012,0.6591
+char,deepset,safeguard,source threshold,0.7093,0.652,0.745,1.0,0.8865
+char,deepset,safeguard,20,0.052,0.0023,0.148,0.162,0.0562
+char,deepset,safeguard,50,0.0423,0.0067,0.1077,0.056,0.0472
+char,deepset,safeguard,100,0.0523,0.014,0.1049,0.068,0.0548
+char,deepset,safeguard,200,0.0545,0.0209,0.1004,0.056,0.0548
+word,jackhhao,deepset,source threshold,0.088,0.042,0.14,0.2,0.3905
+word,jackhhao,deepset,20,0.0493,0.0,0.15,0.11,0.2929
+word,jackhhao,deepset,50,0.0429,0.0,0.1005,0.05,0.2956
+word,jackhhao,deepset,100,0.0525,0.0,0.1,0.028,0.3295
+word,jackhhao,deepset,200,0.0542,0.0,0.1,0.0,0.3288
+word,jackhhao,safeguard,source threshold,0.1505,0.1113,0.1811,1.0,0.8129
+word,jackhhao,safeguard,20,0.0432,0.0022,0.1396,0.122,0.384
+word,jackhhao,safeguard,50,0.035,0.011,0.08,0.026,0.3816
+word,jackhhao,safeguard,100,0.0453,0.0164,0.092,0.03,0.4894
+word,jackhhao,safeguard,200,0.0467,0.0209,0.0847,0.022,0.5185
+char,jackhhao,deepset,source threshold,0.032,0.02,0.056,0.0,0.2984
+char,jackhhao,deepset,20,0.0459,0.0,0.13,0.07,0.3177
+char,jackhhao,deepset,50,0.0437,0.01,0.09,0.028,0.3357
+char,jackhhao,deepset,100,0.0532,0.02,0.09,0.016,0.3806
+char,jackhhao,deepset,200,0.0531,0.02,0.08,0.0,0.3852
+char,jackhhao,safeguard,source threshold,0.1127,0.101,0.1388,1.0,0.7258
+char,jackhhao,safeguard,20,0.0482,0.0047,0.1451,0.126,0.4083
+char,jackhhao,safeguard,50,0.0366,0.007,0.0931,0.032,0.3962
+char,jackhhao,safeguard,100,0.0506,0.0193,0.0944,0.036,0.507
+char,jackhhao,safeguard,200,0.0502,0.0268,0.0848,0.008,0.5213
+word,safeguard,deepset,source threshold,0.324,0.27,0.36,1.0,0.4984
+word,safeguard,deepset,20,0.0412,0.0,0.09,0.002,0.2008
+word,safeguard,deepset,50,0.037,0.0,0.08,0.0,0.1928
+word,safeguard,deepset,100,0.0459,0.01,0.09,0.0,0.231
+word,safeguard,deepset,200,0.0455,0.02,0.08,0.0,0.2323
+word,safeguard,jackhhao,source threshold,0.3468,0.3221,0.3722,1.0,0.7275
+word,safeguard,jackhhao,20,0.0483,0.0,0.139,0.122,0.2118
+word,safeguard,jackhhao,50,0.0421,0.0,0.1088,0.07,0.2043
+word,safeguard,jackhhao,100,0.0527,0.0121,0.1088,0.066,0.2389
+word,safeguard,jackhhao,200,0.0546,0.0181,0.0998,0.05,0.2452
+char,safeguard,deepset,source threshold,0.068,0.04,0.096,0.0,0.2762
+char,safeguard,deepset,20,0.0369,0.0,0.11,0.052,0.1882
+char,safeguard,deepset,50,0.0282,0.0,0.0905,0.006,0.1767
+char,safeguard,deepset,100,0.04,0.0,0.1,0.004,0.2079
+char,safeguard,deepset,200,0.0395,0.01,0.1,0.0,0.2058
+char,safeguard,jackhhao,source threshold,0.2272,0.1837,0.2822,1.0,0.7826
+char,safeguard,jackhhao,20,0.0474,0.0,0.139,0.13,0.4743
+char,safeguard,jackhhao,50,0.0388,0.0091,0.0906,0.036,0.4754
+char,safeguard,jackhhao,100,0.0507,0.0181,0.0876,0.03,0.5321
+char,safeguard,jackhhao,200,0.0518,0.0332,0.0816,0.01,0.5391
+word,deepset,bipia,source threshold,0.5519,0.4802,0.6296,1.0,0.6716
+word,deepset,bipia,20,0.0506,0.0,0.1605,0.156,0.0724
+word,deepset,bipia,50,0.0388,0.0,0.1111,0.056,0.0592
+char,deepset,bipia,source threshold,0.737,0.6494,0.8,1.0,0.8975
+char,deepset,bipia,20,0.0429,0.0,0.1358,0.094,0.111
+char,deepset,bipia,50,0.0387,0.0,0.0988,0.046,0.1156
+word,jackhhao,bipia,source threshold,0.2951,0.2494,0.3481,1.0,0.3148
+word,jackhhao,bipia,20,0.0405,0.0,0.1235,0.1,0.0498
+word,jackhhao,bipia,50,0.0388,0.0,0.1111,0.066,0.0473
+char,jackhhao,bipia,source threshold,0.0642,0.0123,0.1099,0.4,0.1296
+char,jackhhao,bipia,20,0.0422,0.0,0.1364,0.108,0.093
+char,jackhhao,bipia,50,0.038,0.0,0.0988,0.038,0.0967
+word,safeguard,bipia,source threshold,0.4395,0.3259,0.5272,1.0,0.4078
+word,safeguard,bipia,20,0.0447,0.0,0.1358,0.134,0.0216
+word,safeguard,bipia,50,0.0406,0.0,0.1111,0.066,0.0157
+char,safeguard,bipia,source threshold,0.3235,0.2679,0.3852,1.0,0.3284
+char,safeguard,bipia,20,0.0452,0.0,0.1481,0.12,0.0374
+char,safeguard,bipia,50,0.04,0.0,0.1111,0.058,0.0341

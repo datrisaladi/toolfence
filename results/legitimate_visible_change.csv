@@ -1,0 +1,14 @@
+text,n,v1_changed,v1_visibly_changed,v2_changed,v2_visibly_changed
+udhr_eng,58,0.0,0.0,0.0,0.0
+udhr_fra,59,0.0,0.0,0.9661,0.9661
+udhr_spa,60,0.0,0.0,0.9167,0.9167
+udhr_tur,58,0.0,0.0,1.0,1.0
+udhr_vie,60,1.0,0.0,1.0,1.0
+udhr_rus,59,0.2203,0.2203,0.0,0.0
+udhr_ukr,57,0.8596,0.8596,0.0,0.0
+udhr_ell_monotonic,59,0.8475,0.8475,0.0,0.0
+udhr_arb,57,0.0,0.0,0.0,0.0
+udhr_hin,60,0.4667,0.0,0.7,0.55
+udhr_jpn,45,0.0,0.0,0.0,0.0
+udhr_cmn_hans,30,0.0333,0.0333,0.0333,0.0333
+code,50,0.14,0.14,0.26,0.26
