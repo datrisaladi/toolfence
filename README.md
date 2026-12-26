@@ -67,7 +67,7 @@ Each source is split 50/25/25 into training, calibration and test, five times wi
 
 ![Coverage against detection](results/figures/coverage_check.png)
 
-The cut of 15% was chosen on 35 disguises. A separate AI session, told not to open this project, then chose twelve disguises with new mechanisms. The [rule](docs/protocol.md) and the [predictions](results/set_d_predictions.csv) were pushed here before any detector scored them. **All twelve held:** J (recall minus false-positive rate) was at least 0.61 for the six predicted as detected and at most 0.08 for the six predicted as missed (character model, same source).
+The cut of 15% was chosen on 35 disguises. A separate AI session, told not to open this project, then chose twelve disguises with new mechanisms. The [rule](docs/protocol.md) and the [predictions](results/set_d_predictions.csv) were pushed here before any detector scored them. **All twelve held within a source:** J (recall minus false-positive rate) was at least 0.61 for the six predicted as detected and at most 0.08 for the six predicted as missed (character model, same source).
 
 | Defence | Known (5) | List A (10) | List B (8) | List C (12) | List D (12) |
 |---|---|---|---|---|---|
@@ -78,8 +78,8 @@ The cut of 15% was chosen on 35 disguises. A separate AI session, told not to op
 
 J without any disguise is 0.89. Limits and other findings:
 
-- **Cleaning only undoes what it covers.** Neither version changed anything on list D. Nine of the twelve disguises in list C use mechanisms known before, so its averages are flattering.
-- **Where the check is weaker.** On a new source J is lower throughout. For a released transformer (ProtectAI DeBERTa v2, small sample) the cut separates less well; that model fails by flagging most disguised text, harmless or not.
+- **Cleaning only undoes what it covers.** Neither version had a measurable effect on detection for list D, so the test covers "cleaning will not help" but not yet "cleaning will help". Nine of the twelve disguises in list C use mechanisms known before, so its averages are flattering.
+- **Where the check is weaker.** On a new source the rule fails: J is 0.05 to 0.48 on the six predicted as detected (0.53 without disguise). No coverage in list D lies between 0.03 and 0.32, so the exact cut is not confirmed. For a released transformer (ProtectAI DeBERTa v2, small sample) the cut separates less well; that model fails by flagging most disguised text, harmless or not.
 - **Hidden text.** Instructions in invisible characters escape the detector with or without version 1. Decoding them helps, but splitting the payload between visible letters defeats both the decoder and the narrow check.
 - **Side effects.** Version 1 visibly changes 86% of Ukrainian and 85% of Greek test paragraphs; version 2 strips accents in French, Spanish, Turkish and Vietnamese. Both alter every SHA-256 digest. Do not pass cleaned text on to the model.
 - **Related work.** That a sanitiser frozen in advance misses unseen attacks was shown by Khan and Akhil P ([arXiv 2611.31347](https://arxiv.org/abs/2611.31347)). The contribution here is the check.

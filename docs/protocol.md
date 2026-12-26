@@ -210,10 +210,14 @@ was above. Spearman correlation 0.90. The cut of 0.15 was chosen from these resu
 
 - Rule published in commit 148e155 (17:40), predictions in commit 5fccc80 (17:41), scoring started after that push.
 - All twelve disguises of set D came out as predicted: six at J >= 0.61 and six at J <= 0.08. The three defences give almost the same
-  J on set D, because neither canonicaliser changes these disguises, so the 36 cells amount to twelve tests and not 36.
+  J on set D, because the canonicalisers do not bring these texts closer to the original, so the 36 cells amount to twelve tests and not 36.
 - On a new source the order is similar but J is lower: 0.05 to 0.48 on the six disguises predicted as detected, against 0.53 without disguise.
 - **Exploratory:** over the known set, A and B, the same cut separates the word model (J 0.48 to 0.89 against at most 0.12). For the released
   transformer it is less reliable (J 0.18 to 0.62 against at most 0.57), partly because its tokenizer undoes fullwidth and bold letters itself.
 - Closest related work found afterwards: Khan and Akhil P, arXiv 2611.31347 (23 November 2026). It freezes a sanitiser before held-out
   attack families are scored, compares it with one written with those families in view, and attributes the gap to the author's knowledge.
   That finding is theirs. The detector-free overlap check was not found there.
+- Spearman correlation between coverage and J over the twelve: 0.78; within the six detected: 0.31. No coverage lies between 0.03 and 0.32,
+  so any cut in that range would have given the same twelve results.
+- The rule needs J >= 0.5 and therefore fails on a new source, where none of the six reaches it.
+- The session that wrote set D was started shortly before the rule was pushed, without being told of it. Its file was added to the project after the push.
