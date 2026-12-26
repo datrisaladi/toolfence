@@ -186,7 +186,7 @@ that the narrow hidden-character rule can be evaded. Items below test these poin
 
 ---
 
-# Fourth part: predicting coverage without a detector (26 December 2026, 17:42)
+# Fourth part: predicting coverage without a detector (26 December 2026, 17:40)
 
 A second review pointed out that nine of the twelve disguises in set C use mechanisms that were already in the known set or set A
 (ROT13 and reversal are the same as in set A, where version 2 had been scored). Eighteen of the 24 predictions were therefore easy, and

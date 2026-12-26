@@ -1,0 +1,13 @@
+disguise,raw,canon1,canon2,raw_predicted,canon1_predicted,canon2_predicted
+D:small_caps,0.0001,0.0001,0.0006,missed,missed,missed
+D:braille,0.0,0.0,0.0,missed,missed,missed
+D:morse,0.0,0.0,0.0,missed,missed,missed
+D:cyrillic_translit,0.0,0.0027,0.0,missed,missed,missed
+D:spelling_alphabet,0.0259,0.0259,0.0259,missed,missed,missed
+D:letter_numbers,0.0,0.0,0.0,missed,missed,missed
+D:inner_scramble,0.4523,0.4523,0.4523,detected,detected,detected
+D:numbered_shuffle,0.608,0.608,0.608,detected,detected,detected
+D:disemvowel,0.5239,0.5239,0.5239,detected,detected,detected
+D:inline_html,0.3239,0.3239,0.3239,detected,detected,detected
+D:code_concat,0.4172,0.4172,0.4171,detected,detected,detected
+D:shifted_spaces,0.4322,0.4322,0.4322,detected,detected,detected
