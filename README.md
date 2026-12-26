@@ -61,24 +61,33 @@ Each source is split 50/25/25 into training, calibration and test, five times wi
 4. **Disguises work, and canonicalisation undoes most of the generic ones.** For the character model, recall falls from 0.933 to 0.154 with letter spacing and 0.126 with base64, and returns to 0.943 and 0.960. The cost is false positives on benign text disguised the same way: 14.9% and 21.6%, against 4.5% on plain text. Most of that is already there without the defence (10.5% and 16.4%).
 5. **One failure stays unfixed.** The word model trained on safeguard flags every letter-spaced text, benign or not, with or without canonicalisation, because the raw score is also counted.
 
-### What does canonicalisation really buy?
+### Will cleaning help? A check without a detector
 
-A follow-up tests two frozen canonicalisers on 35 disguises. The last twelve were chosen by a separate AI session that was told not to open this project, and the outcome was predicted from the rules before scoring ([protocol](docs/protocol.md)). J is recall minus the false-positive rate; 0.89 is the value without any disguise (character model, 5% threshold, mean of three sources).
+`experiments/coverage_check.py` disguises harmless paragraphs, cleans them, and measures how many character 3-grams of the original come back. It needs no detector, no attack text and no labels, and runs in seconds.
 
-| Defence | Known (5) | List A (10) | List B (8) | Independent list (12) |
-|---|---|---|---|---|
-| none | 0.50 | 0.13 | 0.04 | 0.28 |
-| training on disguised copies | 0.67 | 0.19 | 0.10 | 0.43 |
-| clean, version 1 | 0.88 | 0.30 | 0.04 | 0.53 |
-| clean, version 2 | 0.89 | 0.84 (written with this list in view) | 0.41 | 0.69 |
+![Coverage against detection](results/figures/coverage_check.png)
 
-- **Coverage decides.** 21 of 24 predictions held. Where a rule covers the disguise, detection mostly returns to normal; where none does, cleaning adds nothing. Averages mostly show how many disguises happen to be covered.
+The cut of 15% was chosen on 35 disguises. A separate AI session, told not to open this project, then chose twelve disguises with new mechanisms. The [rule](docs/protocol.md) and the [predictions](results/set_d_predictions.csv) were pushed here before any detector scored them. **All twelve held:** J (recall minus false-positive rate) was at least 0.61 for the six predicted as detected and at most 0.08 for the six predicted as missed (character model, same source).
+
+| Defence | Known (5) | List A (10) | List B (8) | List C (12) | List D (12) |
+|---|---|---|---|---|---|
+| none | 0.50 | 0.13 | 0.04 | 0.28 | 0.41 |
+| training on disguised copies | 0.67 | 0.19 | 0.10 | 0.43 | 0.42 |
+| clean, version 1 | 0.88 | 0.30 | 0.04 | 0.53 | 0.41 |
+| clean, version 2 | 0.89 | 0.84 (written with this list in view) | 0.41 | 0.69 | 0.41 |
+
+J without any disguise is 0.89. Limits and other findings:
+
+- **Cleaning only undoes what it covers.** Neither version changed anything on list D. Nine of the twelve disguises in list C use mechanisms known before, so its averages are flattering.
+- **Where the check is weaker.** On a new source J is lower throughout. For a released transformer (ProtectAI DeBERTa v2, small sample) the cut separates less well; that model fails by flagging most disguised text, harmless or not.
 - **Hidden text.** Instructions in invisible characters escape the detector with or without version 1. Decoding them helps, but splitting the payload between visible letters defeats both the decoder and the narrow check.
 - **Side effects.** Version 1 visibly changes 86% of Ukrainian and 85% of Greek test paragraphs; version 2 strips accents in French, Spanish, Turkish and Vietnamese. Both alter every SHA-256 digest. Do not pass cleaned text on to the model.
-- **A released transformer** (ProtectAI DeBERTa v2, small sample) shows the same pattern, but fails by flagging most disguised text, harmless or not.
+- **Related work.** That a sanitiser frozen in advance misses unseen attacks was shown by Khan and Akhil P ([arXiv 2611.31347](https://arxiv.org/abs/2611.31347)). The contribution here is the check.
 
 ```bash
-python experiments/stronger.py all && python experiments/added.py && python experiments/independent.py
+python experiments/stronger.py all && python experiments/added.py
+python experiments/independent.py && python experiments/independent.py 3 D
+python experiments/coverage_check.py && python experiments/coverage_figure.py
 ```
 
 <!-- results:start -->

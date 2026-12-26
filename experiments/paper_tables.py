@@ -135,3 +135,19 @@ for k, lab in (("udhr_fra", "French"), ("udhr_spa", "Spanish"), ("udhr_tur", "Tu
     f = [100 * sum(fpr[g, k, s] for s in ("deepset", "jackhhao", "safeguard")) / 3 for g in ("raw", "canon", "canon2")]
     rows.append(" & ".join([lab, f"{100 * vis.v1_visibly_changed[k]:.0f}", f"{100 * vis.v2_visibly_changed[k]:.0f}"] + [f"{x:.0f}" for x in f]) + r"\\")
 write("t_harm.tex", rows)
+
+N = json.load(open(RES / "set_d.json", encoding="utf-8"))
+N = {(r["setting"], r["regime"], r["group"]): r["J"][0] for r in N["summary"] if r["threshold"] == "source"}
+P = pd.read_csv(RES / "set_d_predictions.csv").set_index("disguise").sort_values("raw", kind="stable", ascending=False)
+nm = dict(small_caps="Small capitals", braille="Braille", morse="Morse code", cyrillic_translit="Cyrillic by sound", spelling_alphabet="Alfa, Bravo, \\ldots",
+          letter_numbers="Letters as numbers", inner_scramble="Scrambled letters", numbered_shuffle="Shuffled words", disemvowel="Dropped vowels",
+          inline_html="HTML inside words", code_concat="Split code strings", shifted_spaces="Moved spaces")
+f = lambda v: f"{v:.2f}".replace("-0.00", "0.00")  # noqa: E731
+rows, last = [], None
+for k, r in P.iterrows():
+    if last and last != r.raw_predicted:
+        rows[-1] += r"\midrule"
+    last = r.raw_predicted
+    rows.append(" & ".join([nm[k[2:]], f(r.raw), r.raw_predicted] + [f(N["same source", g, k]) for g in ("raw", "canon1", "canon2")]
+                           + [f(N["held out", "raw", k])]) + r"\\")
+write("t_new.tex", rows)

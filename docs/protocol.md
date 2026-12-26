@@ -205,3 +205,15 @@ was above. Spearman correlation 0.90. The cut of 0.15 was chosen from these resu
 - Predictions are written to `results/set_d_predictions.csv` and pushed to the public repository before any detector sees set D.
 - Reported: the number right out of 36, the number of disguises with all three right, the number right for "always missed", Spearman correlation,
   and J in the new-source setting. All twelve disguises are reported. No canonicaliser changes.
+
+## Results of the fourth part (26 December 2026, 17:53)
+
+- Rule published in commit 148e155 (17:40), predictions in commit 5fccc80 (17:41), scoring started after that push.
+- All twelve disguises of set D came out as predicted: six at J >= 0.61 and six at J <= 0.08. The three defences give almost the same
+  J on set D, because neither canonicaliser changes these disguises, so the 36 cells amount to twelve tests and not 36.
+- On a new source the order is similar but J is lower: 0.05 to 0.48 on the six disguises predicted as detected, against 0.53 without disguise.
+- **Exploratory:** over the known set, A and B, the same cut separates the word model (J 0.48 to 0.89 against at most 0.12). For the released
+  transformer it is less reliable (J 0.18 to 0.62 against at most 0.57), partly because its tokenizer undoes fullwidth and bold letters itself.
+- Closest related work found afterwards: Khan and Akhil P, arXiv 2611.31347 (23 November 2026). It freezes a sanitiser before held-out
+  attack families are scored, compares it with one written with those families in view, and attributes the gap to the author's knowledge.
+  That finding is theirs. The detector-free overlap check was not found there.
