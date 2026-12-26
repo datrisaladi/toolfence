@@ -183,3 +183,25 @@ that the narrow hidden-character rule can be evaded. Items below test these poin
 - Version 2 was frozen 59 seconds after the first-stage results were stored, so much of it was probably written before them.
   Its author also knew the encodings in set B. Set B is therefore a weak test of version 2; set C is the better one.
 - This file was first committed on 26 December 2026. It was not registered anywhere else.
+
+---
+
+# Fourth part: predicting coverage without a detector (26 December 2026, 17:42)
+
+A second review pointed out that nine of the twelve disguises in set C use mechanisms that were already in the known set or set A
+(ROT13 and reversal are the same as in set A, where version 2 had been scored). Eighteen of the 24 predictions were therefore easy, and
+on the three new mechanisms four of six held. So set C does not show much about new mechanisms.
+
+`experiments/coverage_check.py` measures, on 58 harmless English paragraphs (Universal Declaration of Human Rights), the overlap (Dice coefficient of
+character 3-gram counts) between the cleaned disguised text and the original. **Exploratory, seen after the results:** over the 35 disguises and
+three defences scored so far (105 cells, same source, char model) J was at most 0.10 whenever the overlap was below 0.15, and at least 0.55 whenever it
+was above. Spearman correlation 0.90. The cut of 0.15 was chosen from these results.
+
+**Rule fixed now, before set D exists:**
+
+- **Set D:** twelve disguises by another separate AI session, which gets the list of mechanisms used so far and is told to avoid them and not to open the project.
+- For each disguise and each of raw, canon1 and canon2, compute the overlap as above. Overlap >= 0.15 predicts J >= 0.5; overlap < 0.15 predicts
+  J <= 0.2. Anything else, including J between 0.2 and 0.5, is a wrong prediction. Char model, same source, threshold from undisguised text.
+- Predictions are written to `results/set_d_predictions.csv` and pushed to the public repository before any detector sees set D.
+- Reported: the number right out of 36, the number of disguises with all three right, the number right for "always missed", Spearman correlation,
+  and J in the new-source setting. All twelve disguises are reported. No canonicaliser changes.

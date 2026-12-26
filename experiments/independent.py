@@ -1,6 +1,7 @@
 """Third part: independently chosen disguises, fairer thresholds, and evasions of the hidden-text remedies.
 
-    python experiments/independent.py        # about 10 minutes on a laptop CPU
+    python experiments/independent.py        # sets A, B, C; about 10 minutes on a laptop CPU
+    python experiments/independent.py 3 D    # set D only (fourth part of the protocol)
 
 Rules and predictions were written in docs/protocol.md before this was run.
 """
@@ -26,13 +27,21 @@ C = [f"C:{n}" for n in SET_C]
 GROUPS = {"none": ["none"], "known": KNOWN, "set_A": A, "set_B": B, "set_C": C}
 PREDICTED_V1 = ["C:" + n for n in ("homoglyphs", "leetspeak", "styled_alphabet", "zero_width", "letter_spacing", "base64")]
 PREDICTED_V2 = PREDICTED_V1 + ["C:" + n for n in ("stacked_marks", "rot13", "reversed_text")]
+try:
+    from disguises_new import SET_D
+except ImportError:
+    SET_D = {}
+D = [f"D:{n}" for n in SET_D]
+ONLY_D = sys.argv[2:3] == ["D"]
+if ONLY_D:
+    GROUPS = {"none": ["none"], "set_D": D}
 CONDITIONS = [d for g in GROUPS.values() for d in g]
 
 
 def disguise(name, texts, seed):
-    if not name.startswith("C:"):
+    if name[:2] not in ("C:", "D:"):
         return st.disguise(name, texts, seed)
-    fn, key = SET_C[name[2:]][0], zlib.crc32(name.encode())
+    fn, key = (SET_C if name[0] == "C" else SET_D)[name[2:]][0], zlib.crc32(name.encode())
     return [fn(t, np.random.default_rng([seed, key, i])) for i, t in enumerate(texts)]
 
 
@@ -52,7 +61,9 @@ def fake_flags(carrier, payload):
                                    for i in range(0, len(s), 5))
 
 
-def job(seed):
+def job(seed, only_d=False):
+    if only_d and not ONLY_D:         # worker processes do not see the command line
+        globals().update(ONLY_D=True, GROUPS={"none": ["none"], "set_D": D}, CONDITIONS=["none"] + D)
     t0 = time.time()
     df = st.frame()
     text, y = df.text.values, df.y.values
@@ -76,7 +87,7 @@ def job(seed):
         evade[s] = (att, {"visible": [f"{c} {p}" for c, p in pairs], "interleaved": [interleaved(c, p) for c, p in pairs],
                           "fake_flags": [fake_flags(c, p) for c, p in pairs]})
     same = [(v, d, np.mean([a == b for a, b in zip(cx(v, dis[s, d]), cx(v, dis[s, "none"]))]))
-            for v in "12" for s in SOURCES for d in C]
+            for v in "12" for s in SOURCES for d in (D if ONLY_D else C)]
     hits, aucs = [], []
     for tgt, train in SETTINGS:
         label = name_of((tgt, train))
@@ -111,13 +122,13 @@ def job(seed):
 def main():
     st.frame()
     with ProcessPoolExecutor(int(sys.argv[1]) if len(sys.argv) > 1 else 3) as ex:
-        out = list(ex.map(job, st.SEEDS))
+        out = list(ex.map(job, st.SEEDS, [ONLY_D] * len(st.SEEDS)))
     df = st.frame()
     y, n = df.y.values, len(df)
     H, boot = st.pool_hits([h for o in out for h in o[0]], n), st.Boot(n)
     rate = {k: [boot.rate(h * (y == c), m * (y == c)) if (m * (y == c)).any() else None for c in (1, 0)] for k, (h, m) in H.items()}
     auc = pd.DataFrame([a for o in out for a in o[1]], columns=["regime", "trained_on", "disguise", "seed", "auroc"])
-    groups = dict(GROUPS, set_C_v1=PREDICTED_V1, set_C_v2_only=[d for d in PREDICTED_V2 if d not in PREDICTED_V1],
+    groups = dict(GROUPS) if ONLY_D else dict(GROUPS, set_C_v1=PREDICTED_V1, set_C_v2_only=[d for d in PREDICTED_V2 if d not in PREDICTED_V1],
                   set_C_neither=[d for d in C if d not in PREDICTED_V2], set_B_no_direct_inverse=[d for d in B if d not in ("emoji_smuggling", "bidi_reversed")])
     rows, J = [], {}
     for setting, sets in (("same source", st.SAME), ("held out", st.HELD)):
@@ -136,9 +147,10 @@ def main():
     evasion = [dict(regime=r, attack=k, recall=st.ci(np.mean([rate[r, name_of(s), "evade:" + k, "source"][0] for s in st.SAME], axis=0)))
                for r in ("raw", "canon1", "canon2", "canon1+flag") for k in ("visible", "interleaved", "fake_flags")]
     same = pd.DataFrame([r for o in out for r in o[2]], columns=["version", "disguise", "share"]).groupby(["version", "disguise"], sort=False).share.mean().round(4)
-    (RES / "independent.json").write_text(json.dumps(dict(summary=rows, differences=diffs, evasion=evasion,
+    name = "set_d" if ONLY_D else "independent"
+    (RES / f"{name}.json").write_text(json.dumps(dict(summary=rows, differences=diffs, evasion=evasion,
                                           invariance=same.reset_index().to_dict("records")), indent=1), encoding="utf-8")
-    pd.json_normalize(rows).to_csv(RES / "independent.csv", index=False)
+    pd.json_normalize(rows).to_csv(RES / f"{name}.csv", index=False)
 
 
 if __name__ == "__main__":
